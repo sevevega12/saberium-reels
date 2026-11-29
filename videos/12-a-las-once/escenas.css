@@ -1,0 +1,59 @@
+/* 12 · A las once de la noche */
+#stage{background:#04051C}
+.room{left:-60px;top:-60px;width:1200px;height:2040px}
+.room .sky{left:100px;top:390px;width:1000px;height:910px}
+.room .blds{left:100px;top:470px;width:1000px;height:830px;overflow:hidden}
+.room .bld{background:linear-gradient(180deg,#0d1236,#070a22);border-radius:4px 4px 0 0;box-shadow:inset 0 0 0 2px rgba(156,200,255,.05)}
+.room .wn{width:26px;height:38px;border-radius:2px;background:#ffd9a0;box-shadow:0 0 14px rgba(255,200,130,.6)}
+.room .lamp{left:640px;top:330px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(190,215,255,.75),rgba(110,150,255,.25) 30%,transparent 65%);filter:blur(6px)}
+.room .pole{left:946px;top:640px;width:12px;height:640px;background:linear-gradient(180deg,#1a2050,#0a0d28);filter:blur(2px)}
+.room .street{left:100px;top:1110px;width:1000px;height:190px;background:linear-gradient(180deg,#0c1236,#05071a),radial-gradient(ellipse 30% 40% at 85% 0,rgba(156,200,255,.4),transparent);filter:blur(1px)}
+.room .carl{top:1150px;width:90px;height:14px;border-radius:7px;background:#ff5a4a;box-shadow:0 0 30px 10px rgba(255,80,60,.55);filter:blur(3px)}
+.room .carl:nth-of-type(2n){background:#e9f1ff;box-shadow:0 0 30px 10px rgba(220,235,255,.6)}
+.room .inside{left:100px;top:390px;width:1000px;height:910px;border-radius:4px;box-shadow:0 0 0 1800px #060719,inset 0 0 120px 30px rgba(3,4,18,.85)}
+.room .frame{background:linear-gradient(90deg,#141a3e,#0a0d26 60%,#151b42);box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.room .f1{left:80px;top:370px;width:1040px;height:28px}
+.room .f2{left:60px;top:1296px;width:1080px;height:44px;background:linear-gradient(180deg,#1d2452,#090b22)}
+.room .f3{left:428px;top:390px;width:22px;height:910px}
+.room .f4{left:762px;top:390px;width:22px;height:910px}
+.room .f5{left:100px;top:600px;width:1000px;height:16px}
+.room .refl{left:100px;top:390px;width:1000px;height:910px;background:linear-gradient(115deg,transparent 30%,rgba(156,200,255,.07) 38%,transparent 46%,transparent 70%,rgba(156,200,255,.05) 76%,transparent 82%)}
+.room .neon{left:340px;top:1110px;width:520px;height:160px;text-align:center;font:italic 600 128px/150px 'Lora',serif}
+.room .chain{width:3px;height:120px;top:1000px;background:repeating-linear-gradient(180deg,#3a4270 0 6px,transparent 6px 10px)}
+.room .c1{left:450px}.room .c2{left:750px}
+.room .floor{left:0;top:1340px;width:1200px;height:700px;background:linear-gradient(180deg,#0b0e2c,#04051a 70%)}
+.room .beam{left:60px;top:1340px;width:1080px;height:520px;background:linear-gradient(180deg,rgba(156,200,255,.32),transparent 80%);clip-path:polygon(4% 0,96% 0,120% 100%,-20% 100%);filter:blur(8px)}
+.room .chair{left:-70px;top:1330px;width:330px;height:760px;border-radius:60px 60px 0 0;background:linear-gradient(160deg,#151a40,#05061a);filter:blur(10px);opacity:.95}
+.room .chair2{left:880px;top:1420px;width:420px;height:620px;border-radius:40px;background:linear-gradient(200deg,#121738,#04051a);filter:blur(14px);opacity:.9}
+.room .counter{left:-20px;top:1800px;width:1240px;height:300px;background:linear-gradient(180deg,#2a2f5c 0,#11143a 6%,#070820);box-shadow:0 -2px 0 rgba(156,200,255,.25)}
+
+.qcard{left:110px;top:770px;width:860px;height:250px;border-radius:34px;transform-origin:50% 0}
+.qcard .hd{left:46px;top:32px;width:760px;height:30px}
+.qcard .dot{left:0;top:6px;width:16px;height:16px;border-radius:50%;background:#9CC8FF;box-shadow:0 0 14px #9CC8FF}
+.qcard .lab{left:30px;top:2px}
+.qcard .q{left:46px;top:76px;font:700 72px/96px 'Poppins';color:#fff;white-space:nowrap;letter-spacing:-1px}
+.qcard .caret{top:92px;width:5px;height:66px;background:#9CC8FF}
+.qcard .strike{left:36px;top:126px;height:8px;border-radius:4px;background:#9CC8FF;box-shadow:0 0 18px rgba(156,200,255,.8);width:0}
+.qcard .st{right:46px;top:186px;font:700 24px 'DejaVu Sans Mono',monospace;letter-spacing:4px;white-space:nowrap}
+
+.big{left:0;top:770px;width:1080px;height:300px;text-align:center;white-space:nowrap;font:italic 600 215px/300px 'Lora',serif;color:#fff;text-shadow:0 10px 60px rgba(4,5,28,.9),0 0 40px rgba(156,200,255,.35)}
+.big span{position:relative !important;display:inline-block;margin:0 22px}
+.big .b2{color:#9CC8FF}
+.uline{left:460px;top:1070px;height:10px;border-radius:5px;background:#9CC8FF;box-shadow:0 0 24px rgba(156,200,255,.9);width:0}
+
+.lapglow{left:140px;top:380px;width:800px;height:520px;border-radius:50%;background:radial-gradient(ellipse,rgba(110,140,255,.35),transparent 65%);filter:blur(30px)}
+.apanel{left:90px;top:790px;width:900px;height:432px;border-radius:34px}
+.apanel .hd{left:40px;top:26px;width:820px;height:34px}
+.apanel .dot{left:0;top:7px;width:16px;height:16px;border-radius:50%;background:#59e39a;box-shadow:0 0 14px #59e39a}
+.apanel .lab{left:30px;top:4px}
+.apanel .time{right:0;top:0;font:700 30px 'DejaVu Sans Mono',monospace;color:#fff;white-space:nowrap}
+.apanel .bq{right:40px;top:78px;padding:8px 28px;border-radius:28px 28px 8px 28px;background:#0A22F1;font:600 38px/52px 'Poppins';color:#fff;white-space:nowrap;box-shadow:0 10px 30px rgba(10,34,241,.45)}
+.apanel .ba{left:40px;top:156px;padding:8px 28px;border-radius:28px 28px 28px 8px;background:#eef3ff;font:600 38px/52px 'Poppins';color:#04051C;white-space:nowrap;transform-origin:0 50%}
+.apanel .row{left:40px;width:820px;height:52px;font:600 36px/52px 'Poppins';color:#fff;white-space:nowrap}
+.apanel .row b{position:relative !important;display:inline-block;width:200px;font:700 22px/52px 'DejaVu Sans Mono',monospace;letter-spacing:4px;color:#9CC8FF;vertical-align:top}
+.apanel .row span{position:relative !important;display:inline-block}
+.apanel .r1,.apanel .row:nth-of-type(1){}
+.apanel .chipH{position:relative !important;display:inline-block;margin-right:14px;padding:0 20px;border-radius:14px;font:700 32px/48px 'DejaVu Sans Mono',monospace;background:rgba(156,200,255,.14);box-shadow:inset 0 0 0 2px rgba(156,200,255,.45);color:#fff;vertical-align:top;margin-top:2px}
+.apanel .chipH.on{background:#9CC8FF;color:#04051C}
+.apanel .btn{left:40px;top:354px;width:820px;height:58px;border-radius:29px;background:#0A22F1;box-shadow:0 0 0 2px #9CC8FF,0 12px 30px rgba(10,34,241,.6);text-align:center;font:700 32px/58px 'Poppins';color:#fff;white-space:nowrap}
+.apanel .r1{top:236px}.apanel .r2{top:294px}

@@ -1,0 +1,688 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "A las once de la noche alguien te preguntó si tenías hueco mañana.",
+   "start": 0.15,
+   "end": 3.42,
+   "words": [
+    {
+     "w": "A",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.31
+    },
+    {
+     "w": "las",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.31,
+     "end": 0.47
+    },
+    {
+     "w": "once",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.47,
+     "end": 0.749
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.749,
+     "end": 0.91
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.91,
+     "end": 1.07
+    },
+    {
+     "w": "noche",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.07,
+     "end": 1.349
+    },
+    {
+     "w": "alguien",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.349,
+     "end": 1.628
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.628,
+     "end": 1.788
+    },
+    {
+     "w": "preguntó",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.788,
+     "end": 2.186
+    },
+    {
+     "w": "si",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.186,
+     "end": 2.346
+    },
+    {
+     "w": "tenías",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.346,
+     "end": 2.743
+    },
+    {
+     "w": "hueco",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 2.743,
+     "end": 3.022
+    },
+    {
+     "w": "mañana.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.022,
+     "end": 3.42
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Tú dormías, y el mensaje se quedó ahí hasta las diez.",
+   "start": 4.913,
+   "end": 8.23,
+   "words": [
+    {
+     "w": "Tú",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.913,
+     "end": 5.112
+    },
+    {
+     "w": "dormías,",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.112,
+     "end": 5.603
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.36,
+     "end": 6.507
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.507,
+     "end": 6.654
+    },
+    {
+     "w": "mensaje",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.654,
+     "end": 7.019
+    },
+    {
+     "w": "se",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 7.019,
+     "end": 7.167
+    },
+    {
+     "w": "quedó",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 7.167,
+     "end": 7.423
+    },
+    {
+     "w": "ahí",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 7.423,
+     "end": 7.679
+    },
+    {
+     "w": "hasta",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 7.679,
+     "end": 7.935
+    },
+    {
+     "w": "las",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 7.935,
+     "end": 8.082
+    },
+    {
+     "w": "diez.",
+     "screen": 1,
+     "row": 2,
+     "style": "nuance",
+     "start": 8.082,
+     "end": 8.23
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Para entonces ya lo había resuelto por su cuenta, porque quien pregunta de noche quiere respuesta de noche.",
+   "start": 9.763,
+   "end": 15.76,
+   "words": [
+    {
+     "w": "Para",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 9.763,
+     "end": 10.03
+    },
+    {
+     "w": "entonces",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 10.03,
+     "end": 10.411
+    },
+    {
+     "w": "ya",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 10.411,
+     "end": 10.565
+    },
+    {
+     "w": "lo",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 10.565,
+     "end": 10.718
+    },
+    {
+     "w": "había",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 10.718,
+     "end": 11.099
+    },
+    {
+     "w": "resuelto",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 11.099,
+     "end": 11.479
+    },
+    {
+     "w": "por",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 11.479,
+     "end": 11.633
+    },
+    {
+     "w": "su",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 11.633,
+     "end": 11.786
+    },
+    {
+     "w": "cuenta,",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 11.786,
+     "end": 12.053
+    },
+    {
+     "w": "porque",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 12.81,
+     "end": 13.154
+    },
+    {
+     "w": "quien",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.154,
+     "end": 13.351
+    },
+    {
+     "w": "pregunta",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.351,
+     "end": 13.842
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 13.842,
+     "end": 14.039
+    },
+    {
+     "w": "noche",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 14.039,
+     "end": 14.383
+    },
+    {
+     "w": "quiere",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 14.383,
+     "end": 14.728
+    },
+    {
+     "w": "respuesta",
+     "screen": 2,
+     "row": 0,
+     "style": "key",
+     "start": 14.728,
+     "end": 15.218
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 15.218,
+     "end": 15.416
+    },
+    {
+     "w": "noche.",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 15.416,
+     "end": 15.76
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Un asistente en tu web contesta al momento: horarios, huecos y cómo reservar, aunque tú estés durmiendo.",
+   "start": 17.723,
+   "end": 24.807,
+   "words": [
+    {
+     "w": "Un",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.723,
+     "end": 17.883
+    },
+    {
+     "w": "asistente",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.883,
+     "end": 18.396
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.396,
+     "end": 18.555
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.555,
+     "end": 18.715
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.715,
+     "end": 18.903
+    },
+    {
+     "w": "contesta",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 18.903,
+     "end": 19.299
+    },
+    {
+     "w": "al",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 19.299,
+     "end": 19.458
+    },
+    {
+     "w": "momento:",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 19.458,
+     "end": 19.853
+    },
+    {
+     "w": "horarios,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 20.68,
+     "end": 21.21
+    },
+    {
+     "w": "huecos",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 21.21,
+     "end": 21.583
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 21.583,
+     "end": 21.797
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 21.797,
+     "end": 22.169
+    },
+    {
+     "w": "reservar,",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 22.169,
+     "end": 22.7
+    },
+    {
+     "w": "aunque",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.487,
+     "end": 23.817
+    },
+    {
+     "w": "tú",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.817,
+     "end": 24.006
+    },
+    {
+     "w": "estés",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 24.006,
+     "end": 24.336
+    },
+    {
+     "w": "durmiendo.",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 24.336,
+     "end": 24.807
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 26.19,
+   "end": 29.47,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 26.19,
+     "end": 26.634
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 26.634,
+     "end": 26.846
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.846,
+     "end": 27.025
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.025,
+     "end": 27.204
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.204,
+     "end": 27.78
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 27.78,
+     "end": 28.092
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.092,
+     "end": 28.403
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.403,
+     "end": 28.98
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.98,
+     "end": 29.159
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.159,
+     "end": 29.47
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 23.249,
+  "segments_found": 9,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.07,
+    "src_end": 3.34,
+    "start": 0.15,
+    "end": 3.42,
+    "text": "A las once de la noche alguien te preguntó si tenías hueco mañana."
+   },
+   {
+    "line": 2,
+    "src_start": 3.84,
+    "src_end": 4.53,
+    "start": 4.913,
+    "end": 5.603,
+    "text": "Tú dormías,"
+   },
+   {
+    "line": 2,
+    "src_start": 4.75,
+    "src_end": 6.62,
+    "start": 6.36,
+    "end": 8.23,
+    "text": "y el mensaje se quedó ahí hasta las diez."
+   },
+   {
+    "line": 3,
+    "src_start": 7.16,
+    "src_end": 9.45,
+    "start": 9.763,
+    "end": 12.053,
+    "text": "Para entonces ya lo había resuelto por su cuenta,"
+   },
+   {
+    "line": 3,
+    "src_start": 9.68,
+    "src_end": 12.63,
+    "start": 12.81,
+    "end": 15.76,
+    "text": "porque quien pregunta de noche quiere respuesta de noche."
+   },
+   {
+    "line": 4,
+    "src_start": 13.3,
+    "src_end": 15.43,
+    "start": 17.723,
+    "end": 19.853,
+    "text": "Un asistente en tu web contesta al momento:"
+   },
+   {
+    "line": 4,
+    "src_start": 15.76,
+    "src_end": 17.78,
+    "start": 20.68,
+    "end": 22.7,
+    "text": "horarios, huecos y cómo reservar,"
+   },
+   {
+    "line": 4,
+    "src_start": 18.07,
+    "src_end": 19.39,
+    "start": 23.487,
+    "end": 24.807,
+    "text": "aunque tú estés durmiendo."
+   },
+   {
+    "line": 5,
+    "src_start": 19.78,
+    "src_end": 20.436,
+    "start": 26.19,
+    "end": 26.846,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 20.436,
+    "src_end": 23.06,
+    "start": 26.846,
+    "end": 29.47,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 32.07
+}

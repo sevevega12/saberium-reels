@@ -257,3 +257,35 @@ Piezas.Manuscrito = function (g, o = {}) {
 };
 
 window.Piezas = Piezas;
+
+// ---------- big digital clock with rolling digits (hh:mm) ----------
+// First used in 12 · A las once de la noche.
+// Piezas.RelojGrande(parent,{x,y,size}) ; .update(v, speed, t)
+//   v = minutes since midnight (may pass 1440: it wraps), speed = minutes per second
+//   (for the motion blur when the clock runs fast). The colon blinks with t.
+Piezas.RelojGrande = function (parent, o = {}) {
+  const s = o.size || 220, lh = Math.round(s * 1.08), cw = Math.round(s * 0.62);
+  const root = el('div', 'relojg txt', parent); root.dataset.text = 'reloj';
+  css(root, { left: (o.x ?? 140) + 'px', top: (o.y ?? 460) + 'px', width: cw * 5 + 'px', height: lh + 'px', fontSize: s + 'px', lineHeight: lh + 'px' });
+  const strip = (x, n) => {
+    const w = el('div', 'rg-win', root); css(w, { left: x + 'px', top: 0, width: cw * 2 + 'px', height: lh + 'px' });
+    const st = el('div', 'rg-strip', w);
+    for (let i = 0; i <= n; i++) { const b = el('b', '', st, String(i % n).padStart(2, '0')); css(b, { left: 0, top: i * lh + 'px', width: cw * 2 + 'px' }); }
+    return st;
+  };
+  const hs = strip(0, 24), colon = el('div', 'rg-colon', root, ':'), ms = strip(cw * 3, 60);
+  css(colon, { left: cw * 2 + 'px', top: 0, width: cw + 'px', height: lh + 'px' });
+  return { el: root, lh,
+    update(v, speed = 0, t = 0) {
+      v = ((v % 1440) + 1440) % 1440;
+      const m = v % 60, h = Math.floor(v / 60);
+      const fast = clamp(speed / 60);
+      const hf = lerp(clamp(m - 59), m / 60, fast);
+      hs.style.transform = `translateY(${-(h + hf) * lh}px)`;
+      ms.style.transform = `translateY(${-m * lh}px)`;
+      const bl = Math.min(14, speed / 25);
+      ms.style.filter = bl > 0.3 ? `blur(${bl}px)` : '';
+      hs.style.filter = bl > 0.3 ? `blur(${bl * 0.35}px)` : '';
+      colon.style.opacity = speed > 2 ? 1 : (Math.floor(t * 2) % 2 ? 0.35 : 1);
+    } };
+};

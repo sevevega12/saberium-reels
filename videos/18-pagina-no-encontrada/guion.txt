@@ -1,0 +1,9 @@
+# 18 · Página no encontrada. Publicación prevista: sábado 5 de diciembre de 2026.
+duracion: 33
+voz: voz.mp3
+1 | Un cliente pulsó / «Pide [cita]» en tu web | y le salió / «Página no *encontrada*».
+2 | El enlace lleva / a una página [borrada] / hace meses, | y nadie lo notó: | tú nunca pides cita / en tu *propia* web.
+3 +0.3 | Él no sabe / que es un [fallo]: | piensa que ya no das citas, | o que el negocio / ha *cerrado*.
+4 | Por eso, / en una web cuidada / se prueba cada [botón], | y si algo se rompe, | te lo arreglamos *gratis*.
+5 | Comenta [WEB],
+5 | y te enseñamos *gratis* / cómo quedaría la tuya.

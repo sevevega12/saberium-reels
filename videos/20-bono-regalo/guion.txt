@@ -1,0 +1,9 @@
+# 20 · Bono regalo. Publicación prevista: lunes 7 de diciembre de 2026.
+duracion: 32
+voz: voz.mp3
+1 | Cómo vender / bonos [regalo] / esta Navidad | sin estar detrás / del *mostrador*.
+2 | Alguien quiere regalar / una sesión en tu centro, | pero es domingo por la noche, | vive en otra [ciudad] | o quiere que sea *sorpresa*.
+3 +0.3 | Si tu web / no vende bonos, | acaba regalando / [otra] cosa.
+4 | Con la tienda / en tu web, | elige el bono, / lo paga | y le llega por [correo], | listo para imprimir / o reenviar, / a *cualquier* hora.
+5 | Comenta [WEB],
+5 | y te enseñamos *gratis* / cómo quedaría la tuya.

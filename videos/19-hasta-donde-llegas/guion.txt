@@ -1,0 +1,9 @@
+# 19 · Hasta dónde llegas. Publicación prevista: domingo 6 de diciembre de 2026.
+duracion: 30
+voz: voz.mp3
+1 | Alguien vive / a quince minutos de ti | y necesita / un [electricista] *hoy*.
+2 | Entra en tu web, / la recorre entera | y no encuentra / si trabajas en su [pueblo] | o solo en la *ciudad*.
+3 +0.3 | Y como no quiere / hacerte perder el tiempo, | ni siquiera te [llama] / para *preguntarlo*.
+4 | Una web que dice claro, / pueblo a pueblo, | hasta dónde [llegas], | para que te llame / sin *dudar*.
+5 | Comenta [WEB],
+5 | y te enseñamos *gratis* / cómo quedaría la tuya.

@@ -1,0 +1,9 @@
+# 16 · Caso abierto. Publicación prevista: jueves 3 de diciembre de 2026.
+duracion: 33
+voz: voz.mp3
+1 | Caso [abierto]: | alguien empezó a pedirte / presupuesto | y nunca lo *envió*.
+2 | Tres sospechosos: | doce campos / que rellenar, | un botón de enviar / escondido abajo | y, el más [importante], | le pedías el DNI / antes de contarte *nada*.
+3 +0.3 | Nadie da su DNI / a un desconocido / por una [reforma], | así que cerró la página / a *mitad*.
+4 | La solución: / un formulario [corto], | con nombre, teléfono / y qué necesita, | y el resto / lo hablas tú / con *él*.
+5 | Comenta [WEB],
+5 | y te enseñamos *gratis* / cómo quedaría la tuya.

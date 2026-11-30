@@ -1,0 +1,9 @@
+# 17 · Gris claro. Publicación prevista: viernes 4 de diciembre de 2026.
+duracion: 32
+voz: voz.mp3
+1 | Si tus clientes / pasan de los [sesenta], | mira el *gris* / de tu web.
+2 | Letra fina, / gris claro sobre blanco / y [pequeña]: | queda elegante / en el ordenador / de quien la *diseñó*.
+3 +0.3 | Pero tu cliente / la lee en el móvil, | con el sol de frente / y sin las [gafas], | y no distingue / ni tu *teléfono*.
+4 | Una web pensada / para ellos | usa letra [grande], / contraste fuerte | y botones que se pulsan / sin *apuntar*.
+5 | Comenta [WEB],
+5 | y te enseñamos *gratis* / cómo quedaría la tuya.

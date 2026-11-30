@@ -1,7 +1,7 @@
 # 19 · Hasta dónde llegas
 
 - **Publicación:** domingo 6 de diciembre de 2026
-- **Estado:** guion pendiente (escrito por la tarea de estrategia el 30 de noviembre)
+- **Estado:** guion aprobado por Seve el 30 de noviembre
 - **Problema:** La web no dice en qué zonas trabaja el negocio y el cliente de fuera no se atreve a llamar
 - **Solución:** Web que dice claro, pueblo a pueblo, hasta dónde llega el negocio
 - **Gancho:** en mitad de la acción · **Cuerpo:** historia con monigote

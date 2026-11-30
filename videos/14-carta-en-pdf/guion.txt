@@ -1,9 +1,9 @@
 # 14 · Carta en PDF. Publicación prevista: martes 1 de diciembre de 2026.
 duracion: 33
 voz: voz.mp3
-1 | Un cliente está / en la puerta / de tu [restaurante], | ampliando tu carta / con dos *dedos*.
-2 | Tu carta es un [PDF] / para imprimir: | letra *diminuta* | y una página que hay que arrastrar / de lado a lado.
-3 +0.3 | Pero lo peor / es otra cosa: | si no encuentra / los [alérgenos] de un plato, | no lo *pide*.
-4 | Una carta / dentro de tu web | se lee en el móvil / sin [ampliar], | con los alérgenos / de cada plato / a la *vista*.
+1 | Un cliente está / en su [casa], | decidiendo dónde cenar, | y no consigue ver / tu *carta*.
+2 | La busca en tu web / y es un [PDF] / para imprimir: | letra *diminuta* | y una página que hay que arrastrar / de lado a lado.
+3 +0.3 | Así que no sabe / qué tienes / ni cuánto le va a [costar], | y esa noche / ya no cuenta *contigo*.
+4 | Una carta / dentro de tu web | se lee en el móvil / sin [ampliar], | plato a plato, / con precios y alérgenos / a la *vista*.
 5 | Comenta [WEB],
 5 | y te enseñamos *gratis* / cómo quedaría la tuya.

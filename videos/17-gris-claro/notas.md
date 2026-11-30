@@ -1,7 +1,7 @@
 # 17 · Gris claro
 
 - **Publicación:** viernes 4 de diciembre de 2026
-- **Estado:** guion pendiente (escrito por la tarea de estrategia el 30 de noviembre)
+- **Estado:** guion aprobado por Seve el 30 de noviembre
 - **Problema:** Letra pequeña, fina y gris claro: los clientes mayores no la leen en el móvil
 - **Solución:** Web legible para clientes mayores: letra grande, contraste fuerte y botones que se pulsan sin apuntar
 - **Gancho:** espectador nombrado · **Cuerpo:** comparación en pantalla partida

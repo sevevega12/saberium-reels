@@ -1,15 +1,15 @@
 # 14 · Carta en PDF
 
 - **Publicación:** martes 1 de diciembre de 2026
-- **Estado:** guion pendiente (escrito por la tarea de estrategia el 30 de noviembre)
-- **Problema:** La carta del restaurante es un PDF para imprimir: en el móvil hay que ampliar y arrastrar, y los alérgenos no se encuentran
+- **Estado:** guion aprobado por Seve el 30 de noviembre
+- **Problema:** El cliente está en casa decidiendo dónde cenar y no consigue ver la carta: es un PDF para imprimir que en el móvil hay que ampliar y arrastrar
 - **Solución:** Carta dentro de la web, que se lee en el móvil sin ampliar, plato a plato y con los alérgenos a la vista
 - **Gancho:** en mitad de la acción · **Cuerpo:** punto de vista del cliente en el móvil
 - **E de valor:** emocionar
-- **Metáfora u objeto:** Carta de papel plegada en una pizarra de la puerta frente al PDF diminuto del móvil
-- **Mundo visual:** Terraza de restaurante una noche de invierno: estufa de exterior encendida, pizarra junto a la puerta, vaho en el cristal
+- **Metáfora u objeto:** Carta de papel que no cabe en la pantalla del móvil
+- **Mundo visual:** Cocina de casa al anochecer: encimera, nevera con imanes, luz cálida de la campana
 - **Pieza protagonista:** Móvil en mano con un PDF diminuto que los dedos amplían y arrastran
-- **Voz (84 palabras):** Un cliente está en la puerta de tu restaurante, ampliando tu carta con dos dedos. Tu carta es un PDF para imprimir: letra diminuta y una página que hay que arrastrar de lado a lado. Pero lo peor es otra cosa: si no encuentra los alérgenos de un plato, no lo pide. Una carta dentro de tu web se lee en el móvil sin ampliar, con los alérgenos de cada plato a la vista. Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.
+- **Voz (91 palabras):** Un cliente está en su casa, decidiendo dónde cenar, y no consigue ver tu carta. La busca en tu web y es un PDF para imprimir: letra diminuta y una página que hay que arrastrar de lado a lado. Así que no sabe qué tienes ni cuánto le va a costar, y esa noche ya no cuenta contigo. Una carta dentro de tu web se lee en el móvil sin ampliar, plato a plato, con precios y alérgenos a la vista. Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.
 
 ## Gancho en tres capas
 
@@ -36,3 +36,6 @@ Ganchos alternativos (por si Seve prefiere otro):
 ¿Se lee tu carta en el móvil sin ampliar?
 
 #restaurante #hosteleria #cartadigital #alergenos #paginaweb
+
+
+> Cambio de Seve (30 de noviembre): el cliente no está en la puerta del restaurante, está en su casa y no consigue ver la carta. El guion gráfico de arriba hay que adaptarlo: primer fotograma en casa, móvil en mano, PDF diminuto.

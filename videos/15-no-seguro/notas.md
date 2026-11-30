@@ -1,7 +1,7 @@
 # 15 · No seguro
 
 - **Publicación:** miércoles 2 de diciembre de 2026
-- **Estado:** guion pendiente (escrito por la tarea de estrategia el 30 de noviembre)
+- **Estado:** guion aprobado por Seve el 30 de noviembre
 - **Problema:** La web no tiene certificado de seguridad y el navegador avisa con «No seguro» junto a la dirección
 - **Solución:** Web con certificado de seguridad desde el primer día: aparece el candado y el aviso desaparece
 - **Gancho:** tensión visual · **Cuerpo:** antes y después con una web real

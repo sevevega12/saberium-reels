@@ -1,7 +1,7 @@
 # 18 · Página no encontrada
 
 - **Publicación:** sábado 5 de diciembre de 2026
-- **Estado:** guion pendiente (escrito por la tarea de estrategia el 30 de noviembre)
+- **Estado:** guion aprobado por Seve el 30 de noviembre
 - **Problema:** Un botón importante lleva a una página que ya no existe y nadie se ha dado cuenta
 - **Solución:** Web cuidada: cada botón se prueba y, si algo se rompe, Saberium lo arregla gratis
 - **Gancho:** en mitad de la acción · **Cuerpo:** historia con objeto

@@ -1,7 +1,7 @@
 # 16 · Caso abierto
 
 - **Publicación:** jueves 3 de diciembre de 2026
-- **Estado:** guion pendiente (escrito por la tarea de estrategia el 30 de noviembre)
+- **Estado:** guion aprobado por Seve el 30 de noviembre
 - **Problema:** El formulario de presupuesto es tan largo y pide tantos datos que el cliente lo abandona a medias
 - **Solución:** Formulario corto: nombre, teléfono y qué necesita; el resto se habla después
 - **Gancho:** investigador · **Cuerpo:** lista de N cosas con la más importante al final

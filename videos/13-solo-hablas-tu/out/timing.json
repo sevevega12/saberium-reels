@@ -1,0 +1,688 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Tus clientes hablan bien de ti. En tu web no lo dice nadie.",
+   "start": 0.15,
+   "end": 4.392,
+   "words": [
+    {
+     "w": "Tus",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.377
+    },
+    {
+     "w": "clientes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.377,
+     "end": 0.773
+    },
+    {
+     "w": "hablan",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.773,
+     "end": 1.168
+    },
+    {
+     "w": "bien",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.168,
+     "end": 1.396
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.396,
+     "end": 1.623
+    },
+    {
+     "w": "ti.",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.623,
+     "end": 1.85
+    },
+    {
+     "w": "En",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.792,
+     "end": 2.977
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.977,
+     "end": 3.162
+    },
+    {
+     "w": "web",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 3.162,
+     "end": 3.381
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.381,
+     "end": 3.565
+    },
+    {
+     "w": "lo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.565,
+     "end": 3.75
+    },
+    {
+     "w": "dice",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.75,
+     "end": 4.071
+    },
+    {
+     "w": "nadie.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 4.071,
+     "end": 4.392
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Solo hablas tú, con las palabras de siempre: «calidad», «confianza», «trato cercano».",
+   "start": 5.588,
+   "end": 11.23,
+   "words": [
+    {
+     "w": "Solo",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.588,
+     "end": 5.872
+    },
+    {
+     "w": "hablas",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.872,
+     "end": 6.155
+    },
+    {
+     "w": "tú,",
+     "screen": 0,
+     "row": 0,
+     "style": "nuance",
+     "start": 6.155,
+     "end": 6.318
+    },
+    {
+     "w": "con",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.08,
+     "end": 7.333
+    },
+    {
+     "w": "las",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.333,
+     "end": 7.586
+    },
+    {
+     "w": "palabras",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.586,
+     "end": 8.214
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.214,
+     "end": 8.467
+    },
+    {
+     "w": "siempre:",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.467,
+     "end": 8.907
+    },
+    {
+     "w": "«calidad»,",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 8.907,
+     "end": 9.535
+    },
+    {
+     "w": "«confianza»,",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 9.535,
+     "end": 10.163
+    },
+    {
+     "w": "«trato",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 10.163,
+     "end": 10.603
+    },
+    {
+     "w": "cercano».",
+     "screen": 2,
+     "row": 2,
+     "style": "key",
+     "start": 10.603,
+     "end": 11.23
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Y quien no te conoce cree antes a otro cliente que a lo que dices de ti mismo.",
+   "start": 12.535,
+   "end": 16.375,
+   "words": [
+    {
+     "w": "Y",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.535,
+     "end": 12.695
+    },
+    {
+     "w": "quien",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.695,
+     "end": 12.856
+    },
+    {
+     "w": "no",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.856,
+     "end": 13.016
+    },
+    {
+     "w": "te",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.016,
+     "end": 13.177
+    },
+    {
+     "w": "conoce",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.177,
+     "end": 13.575
+    },
+    {
+     "w": "cree",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.575,
+     "end": 13.855
+    },
+    {
+     "w": "antes",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.855,
+     "end": 14.134
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.134,
+     "end": 14.295
+    },
+    {
+     "w": "otro",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.295,
+     "end": 14.574
+    },
+    {
+     "w": "cliente",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.574,
+     "end": 14.853
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.853,
+     "end": 15.014
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.014,
+     "end": 15.174
+    },
+    {
+     "w": "lo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.174,
+     "end": 15.335
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.335,
+     "end": 15.495
+    },
+    {
+     "w": "dices",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.495,
+     "end": 15.775
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.775,
+     "end": 15.935
+    },
+    {
+     "w": "ti",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.935,
+     "end": 16.096
+    },
+    {
+     "w": "mismo.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 16.096,
+     "end": 16.375
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Una web que enseña opiniones reales, con nombre y con tu permiso, y fotos de trabajos terminados.",
+   "start": 17.72,
+   "end": 23.483,
+   "words": [
+    {
+     "w": "Una",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.72,
+     "end": 18.02
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 18.02,
+     "end": 18.225
+    },
+    {
+     "w": "que",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.225,
+     "end": 18.398
+    },
+    {
+     "w": "enseña",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.398,
+     "end": 18.826
+    },
+    {
+     "w": "opiniones",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 18.826,
+     "end": 19.382
+    },
+    {
+     "w": "reales,",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 19.382,
+     "end": 19.811
+    },
+    {
+     "w": "con",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.811,
+     "end": 19.983
+    },
+    {
+     "w": "nombre",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.983,
+     "end": 20.284
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.284,
+     "end": 20.456
+    },
+    {
+     "w": "con",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.456,
+     "end": 20.629
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.629,
+     "end": 20.802
+    },
+    {
+     "w": "permiso,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.802,
+     "end": 21.23
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 21.903,
+     "end": 22.07
+    },
+    {
+     "w": "fotos",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 22.07,
+     "end": 22.361
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 22.361,
+     "end": 22.528
+    },
+    {
+     "w": "trabajos",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 22.528,
+     "end": 22.943
+    },
+    {
+     "w": "terminados.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 22.943,
+     "end": 23.483
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 24.858,
+   "end": 28.46,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 24.858,
+     "end": 25.298
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 25.298,
+     "end": 25.508
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.18,
+     "end": 26.336
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.336,
+     "end": 26.491
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.491,
+     "end": 26.992
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 26.992,
+     "end": 27.263
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 27.263,
+     "end": 27.534
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 27.534,
+     "end": 28.034
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.034,
+     "end": 28.19
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.19,
+     "end": 28.46
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 23.562,
+  "segments_found": 9,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.08,
+    "src_end": 1.78,
+    "start": 0.15,
+    "end": 1.85,
+    "text": "Tus clientes hablan bien de ti."
+   },
+   {
+    "line": 1,
+    "src_start": 2.31,
+    "src_end": 3.91,
+    "start": 2.792,
+    "end": 4.393,
+    "text": "En tu web no lo dice nadie."
+   },
+   {
+    "line": 2,
+    "src_start": 4.28,
+    "src_end": 5.01,
+    "start": 5.588,
+    "end": 6.318,
+    "text": "Solo hablas tú,"
+   },
+   {
+    "line": 2,
+    "src_start": 5.36,
+    "src_end": 9.51,
+    "start": 7.08,
+    "end": 11.23,
+    "text": "con las palabras de siempre: «calidad», «confianza», «trato cercano»."
+   },
+   {
+    "line": 3,
+    "src_start": 9.99,
+    "src_end": 13.83,
+    "start": 12.535,
+    "end": 16.375,
+    "text": "Y quien no te conoce cree antes a otro cliente que a lo que dices de ti mismo."
+   },
+   {
+    "line": 4,
+    "src_start": 14.35,
+    "src_end": 17.86,
+    "start": 17.72,
+    "end": 21.23,
+    "text": "Una web que enseña opiniones reales, con nombre y con tu permiso,"
+   },
+   {
+    "line": 4,
+    "src_start": 18.12,
+    "src_end": 19.7,
+    "start": 21.903,
+    "end": 23.483,
+    "text": "y fotos de trabajos terminados."
+   },
+   {
+    "line": 5,
+    "src_start": 20.25,
+    "src_end": 20.9,
+    "start": 24.858,
+    "end": 25.508,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 21.1,
+    "src_end": 23.38,
+    "start": 26.18,
+    "end": 28.46,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 31.06
+}

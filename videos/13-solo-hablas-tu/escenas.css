@@ -1,0 +1,73 @@
+/* 13 · Solo hablas tú */
+#stage{background:#0b0910}
+
+/* the hall */
+.hall{left:-60px;top:-60px;width:1200px;height:2040px}
+.hall .wall{left:0;top:0;width:1200px;height:2040px;
+  background:radial-gradient(ellipse 55% 35% at 78% 22%,rgba(255,178,96,.42),transparent 70%),
+             radial-gradient(ellipse 80% 60% at 40% 60%,#1a1530,#07061a 80%),linear-gradient(180deg,#2a1c14,#0a0814)}
+.hall .door{left:40px;top:120px;width:360px;height:1180px;border-radius:8px;background:linear-gradient(180deg,#2b1d14,#140d09);box-shadow:inset 0 0 0 14px #3a2618,0 0 60px rgba(0,0,0,.6);filter:blur(3px)}
+.hall .door .pane{left:50px;top:60px;width:260px;height:640px;border-radius:4px;background:linear-gradient(170deg,rgba(255,214,160,.55),rgba(160,170,220,.25) 60%,rgba(60,70,130,.3));filter:blur(6px)}
+.hall .door .handle{left:300px;top:760px;width:40px;height:16px;border-radius:8px;background:#d8b46a;box-shadow:0 0 18px rgba(255,200,120,.6)}
+.hall .wains{left:0;top:1320px;width:1200px;height:720px;background:linear-gradient(180deg,#3a2416,#1a0f0a 60%,#0c0807);box-shadow:inset 0 10px 0 #4d3120,inset 0 14px 30px rgba(0,0,0,.6)}
+.hall .panel{top:1400px;width:170px;height:520px;border-radius:6px;box-shadow:inset 0 0 0 6px rgba(0,0,0,.35),inset 0 0 0 9px rgba(255,190,120,.08);filter:blur(1.5px)}
+.hall .coat{left:880px;top:300px;width:300px;height:900px;border-radius:140px 140px 40px 40px;background:linear-gradient(170deg,#2a2440,#0d0b1c);filter:blur(16px);opacity:.85}
+.hall .plant{left:-40px;top:1050px;width:340px;height:420px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#1d3a26,#0a140c 70%);filter:blur(18px);opacity:.8}
+.hall .shaft{top:-200px;width:420px;height:2400px;transform-origin:50% 0;background:linear-gradient(180deg,rgba(255,196,120,.26),rgba(255,170,90,.08) 60%,transparent);filter:blur(24px)}
+.hall .s1{left:640px;transform:rotate(24deg)}
+.hall .s2{left:860px;width:240px;transform:rotate(24deg);opacity:.7}
+.hall .floorglow{left:300px;top:1500px;width:900px;height:420px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,170,90,.22),transparent 70%);filter:blur(20px)}
+.hall .dust i{border-radius:50%;background:radial-gradient(circle,rgba(255,226,170,.95),rgba(255,200,130,0) 70%)}
+
+/* lectern and book */
+.lectern{left:150px;top:1180px;width:780px;height:600px;clip-path:polygon(6% 0,94% 0,74% 100%,26% 100%);
+  background:linear-gradient(90deg,#2a170c,#5a3519 30%,#6b4020 50%,#4a2a14 70%,#20110a);box-shadow:inset 0 30px 40px rgba(0,0,0,.5)}
+.book{transform-origin:50% 50%}
+.book .cover{left:-22px;top:-14px;width:1044px;height:712px;border-radius:14px;background:linear-gradient(160deg,#16206a,#0a1040 60%,#060a2a);box-shadow:0 40px 80px rgba(0,0,0,.7),0 0 0 2px rgba(156,200,255,.15)}
+.book .page{top:0;width:500px;height:680px;overflow:hidden;background:#f1e8d6}
+.book .left{left:0;border-radius:6px 0 0 6px;background:linear-gradient(90deg,#e9dec8,#f6eedd 30%,#efe4cf 85%,#cdbf9f)}
+.book .right{left:500px;border-radius:0 6px 6px 0;background:linear-gradient(90deg,#cdbf9f,#efe4cf 15%,#f7efdf 70%,#e6dac2)}
+.book .page:after{content:'';position:absolute;left:0;top:0;right:0;bottom:0;background:linear-gradient(115deg,rgba(255,200,130,.20),transparent 45%,rgba(20,20,60,.10))}
+.book .rule{left:40px;right:40px;height:2px;background:rgba(80,110,170,.22)}
+.book .head{left:0;width:500px;top:56px;text-align:center;font:italic 500 46px 'Lora';color:#3a2f22;white-space:nowrap}
+.book .folio{left:0;width:500px;top:620px;text-align:center;font:400 22px 'Lora';color:#8a7a60;white-space:nowrap}
+.book .gutter{left:440px;top:0;width:120px;height:680px;background:linear-gradient(90deg,transparent,rgba(60,40,20,.28) 45%,rgba(30,20,10,.45) 50%,rgba(60,40,20,.25) 55%,transparent)}
+.book .ribbon{left:486px;top:600px;width:28px;height:110px;background:linear-gradient(90deg,#0a22f1,#3d55ff,#0a1aa8);clip-path:polygon(0 0,100% 0,100% 100%,50% 88%,0 100%);box-shadow:0 10px 20px rgba(0,0,0,.5)}
+.book .dim{left:0;top:0;width:500px;height:680px;background:rgba(14,14,32,.55);opacity:0}
+.book .glowR{left:-60px;top:0;width:620px;height:680px;background:radial-gradient(ellipse at 50% 50%,rgba(255,214,150,.45),transparent 70%);mix-blend-mode:soft-light;opacity:0}
+.impr{font:800 46px/56px 'Poppins';letter-spacing:3px;color:#0A22F1;white-space:nowrap;padding:6px 22px;border:5px solid #0A22F1;border-radius:10px;opacity:0;
+  -webkit-mask-image:radial-gradient(circle at 30% 40%,#000 60%,rgba(0,0,0,.65) 100%),repeating-linear-gradient(17deg,#000 0 3px,rgba(0,0,0,.75) 3px 5px);-webkit-mask-composite:source-in;mix-blend-mode:multiply}
+
+.tag{height:64px;width:420px;border-radius:32px}
+.tag .lab{left:0;width:420px;top:19px;text-align:center;font-size:24px;letter-spacing:3.5px}
+.count{left:250px;top:410px;width:580px;height:120px;border-radius:28px;opacity:0}
+.count .lab{left:36px;top:50px;font-size:24px}
+.count .num{left:470px;top:8px;font-size:86px;color:#9CC8FF}
+.pen{left:0;top:0;width:120px;height:640px;transform-origin:60px 628px;filter:drop-shadow(0 30px 30px rgba(0,0,0,.6))}
+.drop{left:0;top:0;width:14px;height:18px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 35% 35%,#5a6ad0,#0a0f3a);box-shadow:0 0 6px rgba(10,34,241,.6)}
+.stamp{left:0;top:0;width:320px;height:330px;opacity:0;filter:drop-shadow(0 40px 30px rgba(0,0,0,.6))}
+.stamp .knob{left:110px;top:0;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d79a5a,#7a4520 60%,#3a1e0c)}
+.stamp .neck{left:135px;top:80px;width:50px;height:120px;background:linear-gradient(90deg,#5a3418,#b77a42,#5a3418)}
+.stamp .block{left:0;top:200px;width:320px;height:96px;border-radius:10px;background:linear-gradient(180deg,#c48a50,#8a5428 60%,#5a3418);box-shadow:inset 0 3px 0 rgba(255,220,170,.4)}
+.stamp .rubber{left:10px;top:296px;width:300px;height:30px;border-radius:0 0 6px 6px;background:linear-gradient(180deg,#1a1d3a,#0a22f1)}
+.qb{left:0;top:0;border-radius:44px 44px 44px 10px;background:linear-gradient(160deg,rgba(255,226,180,.85),rgba(255,196,130,.55));box-shadow:0 20px 40px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.6);opacity:0}
+.qb svg{left:50%;top:50%;transform:translate(-50%,-50%)}
+
+/* solution */
+.browser{border-radius:22px;overflow:hidden;background:#0a0d2a;box-shadow:0 40px 90px rgba(1,2,18,.75),0 0 0 2px rgba(156,200,255,.3);opacity:0}
+.browser .bbar{left:0;top:0;right:0;height:44px;background:linear-gradient(180deg,#1c2258,#11163e)}
+.browser .dot{top:15px;width:14px;height:14px;border-radius:50%;background:rgba(156,200,255,.5)}
+.browser .url{left:110px;top:9px;font:400 20px/26px 'DejaVu Sans Mono',monospace;color:#cfe0ff;white-space:nowrap;background:rgba(4,5,28,.5);padding:0 16px;border-radius:13px}
+.browser .bscreen{left:0;top:44px;right:0;bottom:0;overflow:hidden}
+.browser .bscreen img{left:0;top:0;width:100%;transform-origin:50% 0}
+.browser .paper{left:0;top:0;right:0;bottom:0;background:linear-gradient(90deg,#cdbf9f,#efe4cf 15%,#f7efdf 70%,#e6dac2)}
+.opi{width:860px;height:150px;border-radius:26px;opacity:0}
+.opi .av{left:30px;top:30px;width:64px;height:64px;border-radius:50%;background:rgba(10,34,241,.6);overflow:hidden}
+.opi .nm{left:118px;top:40px;height:22px;border-radius:11px}
+.opi .nmtag{left:380px;top:36px;font:700 20px 'DejaVu Sans Mono',monospace;letter-spacing:4px;color:#9CC8FF;white-space:nowrap;opacity:0}
+.opi .bar{left:118px;height:10px;border-radius:5px;background:rgba(255,255,255,.28)}
+.opi .qm{left:770px;top:26px}
+.permiso{left:600px;top:1060px;font:800 34px/44px 'Poppins';letter-spacing:3px;color:#9CC8FF;white-space:nowrap;padding:6px 18px;border:4px solid #9CC8FF;border-radius:10px;opacity:0;background:rgba(4,5,28,.45)}
+.tile{width:260px;height:200px;border-radius:18px;background-repeat:no-repeat;box-shadow:0 26px 50px rgba(1,2,18,.7),0 0 0 2px rgba(156,200,255,.35);opacity:0}
+.tiletag{left:240px;top:1218px;width:600px;height:64px;border-radius:32px;opacity:0}
+.tiletag .lab{left:0;width:600px;top:19px;text-align:center;font-size:26px}

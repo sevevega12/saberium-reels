@@ -2,7 +2,7 @@
 duracion: 33
 voz: voz.mp3
 1 | Un cliente está / en su [casa], | decidiendo dónde cenar, | y no consigue ver / tu *carta*.
-2 | La busca en tu web / y es un [PDF] / para imprimir: | letra *diminuta* | y una página que hay que arrastrar / de lado a lado.
+2 | La busca en tu web / y es un [PDF] / para imprimir: | letra *diminuta* | y una página / que hay que arrastrar / de lado a lado.
 3 +0.3 | Así que no sabe / qué tienes / ni cuánto le va a [costar], | y esa noche / ya no cuenta *contigo*.
 4 | Una carta / dentro de tu web | se lee en el móvil / sin [ampliar], | plato a plato, / con precios y alérgenos / a la *vista*.
 5 | Comenta [WEB],

@@ -39,3 +39,18 @@ Ganchos alternativos (por si Seve prefiere otro):
 
 
 > Cambio de Seve (30 de noviembre): el cliente no está en la puerta del restaurante, está en su casa y no consigue ver la carta. El guion gráfico de arriba hay que adaptarlo: primer fotograma en casa, móvil en mano, PDF diminuto.
+
+## Guion gráfico definitivo (montaje del 1 de diciembre)
+
+Anclas sacadas de la voz (`out/timing.json`): voz de 27,4 s en 10 tramos, repartida en 33 s. Mundo: cocina de casa a las 21:14, ventana con el último cielo naranja y edificios con luces, campana con luz cálida, nevera con imanes, estante con botes y encimera de madera, todo desenfocado detrás del móvil.
+
+1. **0,0 s · Gancho (`L(1)`).** Primer fotograma: el móvil en mano, muy cerca, con `carta_A4_imprimir.pdf` abierto y dos huellas de luz ya separándose (pellizco). El panel de cristal «GESTOS» ya marca 03. Rebote del zoom y segundo pellizco en «no» (`W(1,'no')`).
+2. **5,4 s · «La busca en tu web» (`L(2)`).** El PDF vuelve a verse entero, diminuto. En «web» se ilumina el nombre del archivo; en «imprimir» las marcas de corte de la hoja se encienden en azul y entra el cristal «FORMATO · A4 · para imprimir».
+3. **8,6 s · «letra diminuta».** Una lupa sobre la hoja: la letra ampliada sale borrosa.
+4. **9,5 s · «arrastrar de lado a lado».** Pellizco y cuatro arrastres a izquierda y derecha (huella de un dedo). El contador sube con cada gesto, sin saltos.
+5. **13,3 s · Línea 3.** Zoom fuerte sobre los principales: la letra se pixela; en «cuánto» la hoja se desliza a la columna de precios, cortada. Contador en 12.
+6. **16,6 s · «esa noche ya no cuenta contigo».** La cocina se oscurece, el reloj pasa de 21:14 a 21:32 y en «contigo» el móvil se bloquea (pantalla de bloqueo con la hora) y cae un poco.
+7. **19,6 s · Solución (`L(4)`).** El móvil se desbloquea, la hoja A4 vuelve y crece hasta convertirse en la carta dentro de la web (inventada y genérica). En «ampliar» el contador rueda hasta 00 «sin ampliar». Los platos entran uno a uno en «plato a plato», los precios se acercan a su valor en «precios» y los iconos de alérgenos aparecen en «alérgenos».
+8. **27,0 s · Cierre.** Velo oscuro, «Comenta WEB…» y tarjeta final del motor.
+
+Enlaces por transformación: la hoja A4 del PDF → la carta de la web; el contador de gestos sube con el problema y vuelve a cero con la solución. Sin cortes secos. Sin web real de Saberium: ninguna de las tres es un restaurante, así que la carta es inventada.

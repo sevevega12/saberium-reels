@@ -1,0 +1,832 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Un cliente está en su casa, decidiendo dónde cenar, y no consigue ver tu carta.",
+   "start": 0.15,
+   "end": 4.61,
+   "words": [
+    {
+     "w": "Un",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.343
+    },
+    {
+     "w": "cliente",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.343,
+     "end": 0.678
+    },
+    {
+     "w": "está",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.678,
+     "end": 1.013
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.013,
+     "end": 1.206
+    },
+    {
+     "w": "su",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.206,
+     "end": 1.399
+    },
+    {
+     "w": "casa,",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.399,
+     "end": 1.734
+    },
+    {
+     "w": "decidiendo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.734,
+     "end": 2.355
+    },
+    {
+     "w": "dónde",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.355,
+     "end": 2.69
+    },
+    {
+     "w": "cenar,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.69,
+     "end": 3.026
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.026,
+     "end": 3.218
+    },
+    {
+     "w": "no",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.218,
+     "end": 3.411
+    },
+    {
+     "w": "consigue",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.411,
+     "end": 3.889
+    },
+    {
+     "w": "ver",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.889,
+     "end": 4.082
+    },
+    {
+     "w": "tu",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 4.082,
+     "end": 4.275
+    },
+    {
+     "w": "carta.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 4.275,
+     "end": 4.61
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "La busca en tu web y es un PDF para imprimir: letra diminuta y una página que hay que arrastrar de lado a lado.",
+   "start": 5.69,
+   "end": 12.24,
+   "words": [
+    {
+     "w": "La",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.69,
+     "end": 5.876
+    },
+    {
+     "w": "busca",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.876,
+     "end": 6.199
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.199,
+     "end": 6.384
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.384,
+     "end": 6.57
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.57,
+     "end": 6.79
+    },
+    {
+     "w": "y",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.79,
+     "end": 6.975
+    },
+    {
+     "w": "es",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.975,
+     "end": 7.161
+    },
+    {
+     "w": "un",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 7.161,
+     "end": 7.346
+    },
+    {
+     "w": "PDF",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 7.346,
+     "end": 7.532
+    },
+    {
+     "w": "para",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 7.532,
+     "end": 7.855
+    },
+    {
+     "w": "imprimir:",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 7.855,
+     "end": 8.315
+    },
+    {
+     "w": "letra",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 8.315,
+     "end": 8.639
+    },
+    {
+     "w": "diminuta",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 8.639,
+     "end": 9.236
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.236,
+     "end": 9.422
+    },
+    {
+     "w": "una",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.422,
+     "end": 9.745
+    },
+    {
+     "w": "página",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.745,
+     "end": 10.206
+    },
+    {
+     "w": "que",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 10.206,
+     "end": 10.391
+    },
+    {
+     "w": "hay",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 10.391,
+     "end": 10.577
+    },
+    {
+     "w": "que",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 10.577,
+     "end": 10.762
+    },
+    {
+     "w": "arrastrar",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 10.762,
+     "end": 11.223
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 11.223,
+     "end": 11.408
+    },
+    {
+     "w": "lado",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 11.408,
+     "end": 11.731
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 11.731,
+     "end": 11.917
+    },
+    {
+     "w": "lado.",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 11.917,
+     "end": 12.24
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Así que no sabe qué tienes ni cuánto le va a costar, y esa noche ya no cuenta contigo.",
+   "start": 13.5,
+   "end": 18.72,
+   "words": [
+    {
+     "w": "Así",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.5,
+     "end": 13.844
+    },
+    {
+     "w": "que",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.844,
+     "end": 14.042
+    },
+    {
+     "w": "no",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 14.042,
+     "end": 14.239
+    },
+    {
+     "w": "sabe",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 14.239,
+     "end": 14.584
+    },
+    {
+     "w": "qué",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 14.584,
+     "end": 14.781
+    },
+    {
+     "w": "tienes",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 14.781,
+     "end": 15.125
+    },
+    {
+     "w": "ni",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 15.125,
+     "end": 15.323
+    },
+    {
+     "w": "cuánto",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 15.323,
+     "end": 15.667
+    },
+    {
+     "w": "le",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 15.667,
+     "end": 15.865
+    },
+    {
+     "w": "va",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 15.865,
+     "end": 16.062
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 16.062,
+     "end": 16.26
+    },
+    {
+     "w": "costar,",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 16.26,
+     "end": 16.604
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.604,
+     "end": 16.802
+    },
+    {
+     "w": "esa",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.802,
+     "end": 17.146
+    },
+    {
+     "w": "noche",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 17.146,
+     "end": 17.49
+    },
+    {
+     "w": "ya",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.49,
+     "end": 17.688
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.688,
+     "end": 17.885
+    },
+    {
+     "w": "cuenta",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.885,
+     "end": 18.229
+    },
+    {
+     "w": "contigo.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 18.229,
+     "end": 18.72
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Una carta dentro de tu web se lee en el móvil sin ampliar, plato a plato, con precios y alérgenos a la vista.",
+   "start": 20.04,
+   "end": 25.93,
+   "words": [
+    {
+     "w": "Una",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.04,
+     "end": 20.352
+    },
+    {
+     "w": "carta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.352,
+     "end": 20.665
+    },
+    {
+     "w": "dentro",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.665,
+     "end": 20.977
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.977,
+     "end": 21.157
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 21.157,
+     "end": 21.336
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 21.336,
+     "end": 21.549
+    },
+    {
+     "w": "se",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.549,
+     "end": 21.729
+    },
+    {
+     "w": "lee",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.729,
+     "end": 22.041
+    },
+    {
+     "w": "en",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.041,
+     "end": 22.22
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.22,
+     "end": 22.4
+    },
+    {
+     "w": "móvil",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.4,
+     "end": 22.712
+    },
+    {
+     "w": "sin",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 22.712,
+     "end": 22.892
+    },
+    {
+     "w": "ampliar,",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 22.892,
+     "end": 23.204
+    },
+    {
+     "w": "plato",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.204,
+     "end": 23.517
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.517,
+     "end": 23.696
+    },
+    {
+     "w": "plato,",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.696,
+     "end": 24.009
+    },
+    {
+     "w": "con",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.009,
+     "end": 24.188
+    },
+    {
+     "w": "precios",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.188,
+     "end": 24.501
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.501,
+     "end": 24.68
+    },
+    {
+     "w": "alérgenos",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.68,
+     "end": 25.259
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 25.259,
+     "end": 25.438
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 25.438,
+     "end": 25.618
+    },
+    {
+     "w": "vista.",
+     "screen": 2,
+     "row": 2,
+     "style": "nuance",
+     "start": 25.618,
+     "end": 25.93
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 27.25,
+   "end": 30.4,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 27.25,
+     "end": 27.676
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 27.676,
+     "end": 27.88
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.88,
+     "end": 28.052
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 28.052,
+     "end": 28.224
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 28.224,
+     "end": 28.777
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 28.777,
+     "end": 29.076
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.076,
+     "end": 29.375
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.375,
+     "end": 29.929
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.929,
+     "end": 30.101
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.101,
+     "end": 30.4
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 27.402,
+  "segments_found": 10,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.06,
+    "src_end": 4.52,
+    "start": 0.15,
+    "end": 4.61,
+    "text": "Un cliente está en su casa, decidiendo dónde cenar, y no consigue ver tu carta."
+   },
+   {
+    "line": 2,
+    "src_start": 4.9,
+    "src_end": 11.45,
+    "start": 5.69,
+    "end": 12.24,
+    "text": "La busca en tu web y es un PDF para imprimir: letra diminuta y una página que hay que arrastrar de lado a lado."
+   },
+   {
+    "line": 3,
+    "src_start": 11.71,
+    "src_end": 16.93,
+    "start": 13.5,
+    "end": 18.72,
+    "text": "Así que no sabe qué tienes ni cuánto le va a costar, y esa noche ya no cuenta contigo."
+   },
+   {
+    "line": 4,
+    "src_start": 17.55,
+    "src_end": 23.44,
+    "start": 20.04,
+    "end": 25.93,
+    "text": "Una carta dentro de tu web se lee en el móvil sin ampliar, plato a plato, con precios y alérgenos a la vista."
+   },
+   {
+    "line": 5,
+    "src_start": 24.06,
+    "src_end": 24.69,
+    "start": 27.25,
+    "end": 27.88,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 24.69,
+    "src_end": 27.21,
+    "start": 27.88,
+    "end": 30.4,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 33.0
+}

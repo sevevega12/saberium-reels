@@ -1,0 +1,98 @@
+/* 14 · Carta en PDF · cocina de casa al anochecer */
+#stage{background:#0b0810}
+.kit{left:-60px;top:-60px;width:1200px;height:2040px}
+.kit .wall{left:0;top:0;width:1200px;height:2040px;
+  background:radial-gradient(ellipse 55% 35% at 78% 14%,#4a2c16,transparent 70%),radial-gradient(ellipse 80% 55% at 50% 50%,#1a1430,#0b0810 78%)}
+.kit .tiles{left:0;top:0;width:1200px;height:1480px;opacity:.55;filter:blur(1.5px);
+  background:repeating-linear-gradient(0deg,rgba(255,214,170,.07) 0 3px,transparent 3px 64px),repeating-linear-gradient(90deg,rgba(255,214,170,.05) 0 3px,transparent 3px 128px);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%,#000 85%,transparent)}
+.kit .win{left:60px;top:150px;width:430px;height:640px;border-radius:10px;overflow:hidden;filter:blur(3px);
+  box-shadow:0 0 0 14px #1d1620,0 0 0 16px rgba(255,200,150,.12)}
+.kit .sky{left:0;top:0;width:430px;height:640px;background:linear-gradient(180deg,#121a52 0,#2a2a6a 38%,#7a4266 70%,#e58a4c 92%,#f2a560 100%)}
+.kit .city{left:0;top:0;width:430px;height:640px}
+.kit .city b{background:#0d0a18}
+.kit .city i{width:7px;height:9px;background:#ffcf86;box-shadow:0 0 6px rgba(255,190,110,.8)}
+.kit .bars{left:0;top:0;width:430px;height:640px;background:linear-gradient(90deg,transparent 212px,#1d1620 212px 220px,transparent 220px),linear-gradient(180deg,transparent 316px,#1d1620 316px 324px,transparent 324px)}
+.kit .shelf{left:100px;top:1010px;width:380px;height:14px;border-radius:4px;background:linear-gradient(180deg,#6a4a30,#2a1a10);filter:blur(2.5px)}
+.kit .jar{top:auto;bottom:1030px;width:56px;border-radius:12px 12px 8px 8px;background:linear-gradient(90deg,rgba(255,220,180,.10),rgba(255,220,180,.28) 40%,rgba(255,220,180,.08));box-shadow:inset 0 10px 0 rgba(120,80,50,.6);filter:blur(3px)}
+.kit .fridge{left:930px;top:300px;width:330px;height:1200px;border-radius:26px;filter:blur(4px);
+  background:linear-gradient(90deg,#3a3a46,#9a9aa6 12%,#5d5d6a 40%,#3a3a46 100%);box-shadow:inset 6px 0 0 rgba(255,255,255,.12)}
+.kit .fridge .mag{width:46px;height:46px;border-radius:50%;box-shadow:0 6px 12px rgba(0,0,0,.5)}
+.kit .fridge .note{width:110px;height:130px;border-radius:3px;transform:rotate(6deg);opacity:.75}
+.kit .hood{left:600px;top:-80px;width:760px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,186,110,.55),rgba(255,150,70,.15) 45%,transparent 70%);filter:blur(12px)}
+.kit .cone{left:620px;top:120px;width:520px;height:1300px;transform:rotate(8deg);transform-origin:50% 0;background:linear-gradient(180deg,rgba(255,190,120,.16),transparent 75%);filter:blur(30px)}
+.kit .top{left:0;top:1440px;width:1200px;height:600px;background:linear-gradient(180deg,#5a3a22 0,#3a2414 18%,#1a0f08 100%)}
+.kit .top::after{content:'';position:absolute;left:0;top:0;width:1200px;height:600px;opacity:.35;
+  background:repeating-linear-gradient(176deg,rgba(255,220,180,.08) 0 3px,transparent 3px 26px)}
+.kit .edge{left:0;top:1436px;width:1200px;height:6px;background:linear-gradient(90deg,transparent,rgba(255,210,160,.55) 30%,rgba(255,210,160,.25) 70%,transparent)}
+.kit .mug{left:60px;top:1290px;width:170px;height:190px;border-radius:14px 14px 40px 40px;background:linear-gradient(90deg,#1e2a5c,#3a4a8c 40%,#141c40);filter:blur(7px)}
+.kit .board{left:760px;top:1480px;width:420px;height:120px;border-radius:20px;background:linear-gradient(180deg,#a87848,#6a4626);transform:rotate(-4deg);filter:blur(6px);opacity:.8}
+.kit .bokeh i{border-radius:50%}
+.dim{left:0;top:0;width:1080px;height:1920px;background:#04030c;opacity:0}
+
+/* phone screen layers */
+.scrX{background:#2a2c33}
+.viewer{left:0;top:0;width:596px;height:1267px;background:linear-gradient(180deg,#34363e,#24262c)}
+.parea{left:0;top:0;width:596px;height:1267px;overflow:hidden}
+.vbar{left:0;top:0;width:596px;height:150px;background:rgba(22,23,28,.94);box-shadow:0 2px 0 rgba(255,255,255,.06)}
+.vback{left:34px;top:96px}
+.vname{left:76px;top:88px;padding:2px 14px;border-radius:10px;font:500 25px/36px 'Inter',sans-serif;color:#e6e8ee;white-space:nowrap}
+.vpage{right:30px;top:92px;font:500 22px/30px 'Inter',sans-serif;color:#9aa0ad;white-space:nowrap}
+
+.pg{left:0;top:0;width:1240px;height:1754px;transform-origin:0 0;background:#ebe6da;
+  box-shadow:0 10px 40px rgba(0,0,0,.55);color:#2a2620;font-family:'Lora',serif}
+.pg .crop{width:40px;height:40px;border:0 solid #555}
+.pg .crop.tl{left:40px;top:40px;border-left-width:3px;border-top-width:3px}
+.pg .crop.tr{right:40px;top:40px;border-right-width:3px;border-top-width:3px}
+.pg .crop.bl{left:40px;bottom:40px;border-left-width:3px;border-bottom-width:3px}
+.pg .crop.br{right:40px;bottom:40px;border-right-width:3px;border-bottom-width:3px}
+.pg.marks .crop{border-color:#0A22F1;box-shadow:0 0 0 6px rgba(156,200,255,.5)}
+.pg .pt{left:0;width:1240px;top:110px;text-align:center;font:italic 600 110px/130px 'Lora',serif}
+.pg .ps{left:0;width:1240px;top:250px;text-align:center;font:700 26px 'DejaVu Sans Mono',monospace;letter-spacing:10px;color:#6a6052}
+.pg .prule{left:420px;top:310px;width:400px;height:3px;background:#8a7a62}
+.pg .psec{font:700 34px 'Poppins',sans-serif;letter-spacing:6px;color:#2a2620;white-space:nowrap}
+.pg .prow{width:470px;height:96px}
+.pg .pn{left:0;top:0;font:600 28px/38px 'Lora',serif;white-space:nowrap;max-width:390px;overflow:hidden}
+.pg .pp{right:0;top:0;font:700 28px/38px 'Poppins',sans-serif}
+.pg .pd{left:0;top:42px;font:italic 400 21px/30px 'Lora',serif;color:#7a705f;white-space:nowrap}
+.pg .pf{left:110px;top:1630px;width:1020px;text-align:center;font:400 20px 'Lora',serif;color:#6a6052}
+
+.lens{left:40px;top:370px;width:300px;height:300px;border-radius:50%;overflow:hidden;opacity:0;z-index:5;
+  box-shadow:0 0 0 8px rgba(20,22,40,.9),0 0 0 10px rgba(156,200,255,.7),0 30px 60px rgba(0,0,0,.6)}
+.lensPg{filter:blur(1.4px) contrast(.85)}
+
+.tap{width:90px;height:90px;border-radius:50%;opacity:0;z-index:8;
+  background:radial-gradient(circle,rgba(255,255,255,.55),rgba(255,255,255,.18) 55%,transparent 70%);box-shadow:0 0 0 3px rgba(156,200,255,.65)}
+.tap i{left:30px;top:30px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.9)}
+
+.lock{left:0;top:0;width:596px;height:1267px;opacity:0;z-index:6}
+.lwall{left:0;top:0;width:596px;height:1267px;background:radial-gradient(ellipse 90% 60% at 30% 25%,#1d2a8a,#0a0f3a 60%,#04051C)}
+.lclock{left:0;width:596px;top:150px;text-align:center;font:300 150px/170px 'Poppins',sans-serif;color:#fff;letter-spacing:-4px}
+.ldate{left:0;width:596px;top:330px;text-align:center;font:500 30px 'Poppins',sans-serif;color:#cfe0ff}
+
+.menu{left:0;top:0;width:596px;height:1267px;background:linear-gradient(180deg,#f1ebdf,#e9e1d1);opacity:0;z-index:7;transform-origin:50% 35%}
+.mhd{left:0;top:0;width:596px;height:240px;background:linear-gradient(160deg,#0A22F1,#061390);}
+.mkick{left:40px;top:96px;font:700 19px 'DejaVu Sans Mono',monospace;letter-spacing:4px;color:#9CC8FF;white-space:nowrap}
+.mtit{left:38px;top:130px;font:italic 600 60px/80px 'Lora',serif;color:#fff;white-space:nowrap}
+.mtabs{left:0;top:240px;width:596px;height:60px}
+.mtab{position:relative !important;display:inline-block;margin:12px 0 0 14px;padding:0 16px;height:40px;border-radius:20px;font:600 21px/40px 'Poppins';color:#3a3f5c;background:rgba(10,34,241,.07)}
+.mtab:first-child{margin-left:30px}
+.mtab.on{background:#04051C;color:#fff}
+.mcard{left:22px;width:552px;height:138px;border-radius:22px;background:#fffdf8;box-shadow:0 6px 18px rgba(40,30,10,.12),inset 0 0 0 1px rgba(60,50,30,.08)}
+.mn{left:24px;top:14px;width:380px;font:700 27px/34px 'Poppins';color:#04051C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.md{left:24px;top:50px;font:400 19px/26px 'Inter',sans-serif;color:#6a6f86;white-space:nowrap}
+.mp{right:22px;top:14px;font:700 27px/34px 'Poppins';color:#9aa0b5;white-space:nowrap}
+.mp.on{color:#0A22F1}
+.mal{left:24px;top:86px;width:520px;height:40px}
+.mic{top:0;width:108px;height:40px;opacity:0;transform-origin:20px 20px}
+.mic .ico{left:0;top:2px;width:36px;height:36px;border-radius:50%;background:#e4ecff;color:#0A22F1}
+.mic .ico svg{left:6px;top:6px}
+.mic .icl{left:42px;top:7px;font:600 17px/26px 'Inter',sans-serif;color:#3a3f5c;white-space:nowrap}
+
+.sbar{left:0;top:0;width:596px;height:70px;z-index:9}
+.stime{left:58px;top:26px;font:600 25px 'Inter',sans-serif;color:#fff;white-space:nowrap}
+.sbat{right:44px;top:28px}
+
+.a4{left:40px;top:470px;width:420px;height:150px;border-radius:24px}
+.a4 .lab{left:32px;top:28px}
+.a4v{left:30px;top:64px;font:700 36px/56px 'Poppins';color:#fff;white-space:nowrap}

@@ -1,6 +1,6 @@
 # Saberium · Instrucciones del bucle de vídeos
 
-Última actualización: 19 de noviembre de 2026 (añadido lo aprendido del vídeo de estrategias de Robert McKeaveney: pregunta y respuesta, las 3 E, línea base, formatos prestados y republicar ganadores). Recoge todo lo decidido del 16 al 19 de noviembre, incluido el plan de automatización. Quien retome este trabajo, persona o tarea programada, debe leer este documento entero antes de hacer nada.
+Última actualización: 1 de diciembre de 2026 (los vídeos se publican sin aprobación de Seve si el control no da errores; antes, 19 de noviembre: añadido lo aprendido del vídeo de estrategias de Robert McKeaveney: pregunta y respuesta, las 3 E, línea base, formatos prestados y republicar ganadores). Recoge todo lo decidido del 16 al 19 de noviembre, incluido el plan de automatización. Quien retome este trabajo, persona o tarea programada, debe leer este documento entero antes de hacer nada.
 
 Hay dos copias idénticas: `claude/saberium-instrucciones.md` en el proyecto «Seve» y `docs/instrucciones.md` en el repositorio `sevevega12/saberium-reels`. Las tareas programadas leen la del repositorio. Si se cambia una, se cambia la otra en el mismo momento.
 
@@ -14,7 +14,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 
 - **Ritmo:** un vídeo al día. Nunca más de uno.
 - **Duración: de 28 a 35 segundos.** La voz tiene de 70 a 85 palabras contando la frase de cierre. Cinco frases como máximo: gancho, problema, consecuencia, solución y cierre. Lo que puede contar la imagen no lo dice la voz.
-- **Nada se publica sin que Seve lo apruebe.** Aprueba los guiones de la semana de una vez y cada vídeo antes de publicarse.
+- **Los vídeos se publican sin que Seve los apruebe** (decidido por Seve el 1 de diciembre de 2026). Seve aprueba los guiones de la semana; cada vídeo montado pasa solo a «vídeo aprobado» si el control automático no da errores y se publica en su fecha a las 14:00. Se le sigue enviando por si quiere pararlo.
 - **Voz:** de mujer, «Sofia - Natural Conversations» de ElevenLabs, el guion entero en un solo MP3. Hace falta un plan de pago (Starter o superior): el gratuito no tiene licencia comercial. Las voces de Higgsfield quedaron descartadas porque sonaban a traducción. Nadie sale en cámara. No se imita la voz de ninguna persona real.
 - **Cierre:** «Comenta WEB y te enseñamos gratis cómo quedaría la tuya». Siempre la misma frase, literal, dicha y escrita.
 - **Tono:** adulto y serio. Nada infantil: sin objetos con cara, sin colores ni rayos de cómic. Los fondos nunca están vacíos; tienen profundidad.
@@ -46,10 +46,10 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 Tres tareas programadas, sin agente jefe ni subagentes. Se pasan el trabajo por el repositorio: `registro.md`, las carpetas `videos/NN-nombre/` y los MP4 de `reels/`.
 
 1. **Estrategia y guiones, los lunes a las 9:12.** Lee las estadísticas de Instagram, compara los vídeos a la misma edad y escribe los 7 guiones de la semana (de martes a lunes). Al menos uno usa un formato prestado de otro nicho (apartado 9) y en la semana se reparten las tres E de valor (apartado 8). Crea sus carpetas con `guion.txt` y `notas.md`, añade las filas al Registro con estado «guion pendiente» y deja el resumen en `semanas/AAAA-MM-DD.md`.
-2. **Producción, cada día a las 10:10.** Coge el guion aprobado con la fecha de publicación más cercana, consigue la voz, monta el vídeo con el motor y lo sube a `reels/`. Estado «vídeo pendiente».
+2. **Producción, cada día a las 10:10.** Coge el guion aprobado con la fecha de publicación más cercana, consigue la voz, monta el vídeo con el motor y lo sube a `reels/`. Estado «vídeo aprobado» si el control automático no da errores; «vídeo pendiente» solo si los da.
 3. **Publicación, cada día a las 14:00.** Si el vídeo del día está en «vídeo aprobado», lo publica con Windsor, lo apunta en el Registro y pasa a «publicado». Si no está aprobado, no hace nada y avisa.
 
-**Estados del Registro:** guion pendiente → guion aprobado → vídeo pendiente → vídeo aprobado → publicado. También: rechazado, aplazado, falta voz. Si Seve aprueba un vídeo sin verlo, la fila queda en «guion aprobado · sin revisión» y la tarea de producción la pasa directamente a «vídeo aprobado» cuando el control automático no da errores (se le sigue enviando por si quiere pararlo).
+**Estados del Registro:** guion pendiente → guion aprobado → vídeo pendiente → vídeo aprobado → publicado. También: rechazado, aplazado, falta voz. Desde el 1 de diciembre todo guion aprobado se trata como «guion aprobado · sin revisión»: la tarea de producción lo pasa directamente a «vídeo aprobado» cuando el control automático no da errores (se le sigue enviando por si quiere pararlo antes de las 14:00).
 
 **Cómo aprueba Seve:** lo dice en cualquier chat del proyecto («apruebo los guiones», «apruebo el 05», «el 07 cámbialo así…»). Ese chat cambia el estado en `registro.md` y lo sube al repositorio. Si Seve pide cambios en un guion, el chat edita `guion.txt` y deja el estado en «guion aprobado» cuando Seve lo confirme. Si pide cambios en un vídeo, el chat vuelve a montarlo con el motor.
 

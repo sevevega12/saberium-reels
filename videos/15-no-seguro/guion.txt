@@ -1,9 +1,13 @@
 # 15 · No seguro. Publicación prevista: miércoles 2 de diciembre de 2026.
-duracion: 32
+duracion: 31
 voz: voz.mp3
-1 | «No [seguro]». | Es lo primero / que lee tu cliente / al abrir tu *web*.
+1 | «No [seguro]».
+1 | Es lo primero / que lee tu cliente / al abrir tu *web*.
 2 | Lo escribe / el propio navegador | cuando tu web no tiene / [certificado] de seguridad, | ese candado pequeño / a la izquierda / de la *dirección*.
-3 +0.3 | Pero quien iba a dejarte / su [teléfono] / en un formulario, | ahora *duda*.
-4 | Mira hoy tu web / desde el móvil: | una web bien hecha / lleva su certificado / desde el primer [día], | y el aviso / *desaparece*.
+3 +0.3 | Pero quien iba a dejarte / su [teléfono] / en un formulario,
+3 | ahora *duda*.
+4 | Mira hoy tu web / desde el móvil:
+4 | una web bien hecha / lleva su certificado / desde el primer [día],
+4 | y el aviso / *desaparece*.
 5 | Comenta [WEB],
 5 | y te enseñamos *gratis* / cómo quedaría la tuya.

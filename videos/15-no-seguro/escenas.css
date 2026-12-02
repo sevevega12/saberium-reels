@@ -1,0 +1,74 @@
+/* 15 · No seguro */
+#stage{background:#05050f}
+
+/* ---------- the door at night ---------- */
+.door{left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+.street{left:-120px;top:-120px;width:1320px;height:2160px;transform-origin:50% 40%}
+.street .sky{left:0;top:0;width:1320px;height:2160px;background:radial-gradient(ellipse 70% 40% at 22% 18%,#3b2410,transparent 70%),radial-gradient(ellipse 80% 60% at 70% 60%,#0b1650,#05050f 75%)}
+.street .farola{left:40px;top:180px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(255,196,110,.75),rgba(255,160,60,.18) 40%,transparent 70%)}
+.street .farolaPost{left:330px;top:500px;width:26px;height:1500px;background:linear-gradient(90deg,#120c08,#2a1f16,#0d0906);opacity:.75}
+.street .sign{left:860px;top:900px;width:420px;height:200px;border-radius:30px;background:radial-gradient(ellipse,rgba(110,150,255,.55),transparent 70%)}
+.street .wetroad{left:0;top:1500px;width:1320px;height:660px;background:linear-gradient(180deg,rgba(255,170,80,.0),rgba(255,170,80,.10) 30%,rgba(20,30,90,.25) 70%,rgba(5,5,15,.6))}
+.street .bk{border-radius:50%}
+.cam{left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.cam .glassTint{left:-400px;top:-400px;width:1900px;height:2800px;background:linear-gradient(115deg,rgba(255,255,255,.035),rgba(255,255,255,0) 30%,rgba(156,200,255,.04) 55%,rgba(255,255,255,0) 70%)}
+.cam .frameV{left:930px;top:-400px;width:110px;height:2800px;background:linear-gradient(90deg,#0b0c14,#3a3f52 18%,#8a91a6 30%,#2b2f3f 46%,#11131c 80%,#05060a);box-shadow:-20px 0 40px rgba(0,0,0,.6)}
+.cam .frameV2{left:-300px;top:-400px;width:110px;height:2800px;background:linear-gradient(90deg,#05060a,#2b2f3f 50%,#11131c)}
+.cam .rail{left:-400px;top:1700px;width:1900px;height:90px;background:linear-gradient(180deg,#8a91a6,#3a3f52 30%,#11131c);box-shadow:0 -14px 40px rgba(0,0,0,.6)}
+.cam .kick{left:-400px;top:1790px;width:1900px;height:500px;background:linear-gradient(180deg,#1a1d2a,#0a0b12)}
+.cam .streak{width:60px;height:1600px;transform:rotate(18deg);background:linear-gradient(180deg,transparent,rgba(255,255,255,.06),transparent);filter:blur(6px)}
+.cam .s1{left:150px;top:200px}.cam .s2{left:470px;top:400px;width:24px}
+.cam .handle{left:700px;top:560px;width:38px;height:860px;border-radius:19px;
+  background:linear-gradient(90deg,#4a2c08,#b98230 22%,#ffe7a6 38%,#d9a94e 52%,#8a5a1e 78%,#3d2405);
+  box-shadow:18px 20px 40px rgba(0,0,0,.65),0 0 30px rgba(255,190,100,.18)}
+.cam .mount{left:690px;width:58px;height:46px;border-radius:12px;background:linear-gradient(90deg,#3d2405,#c9973f 40%,#f5d99a 55%,#6b4310)}
+.cam .m1{top:540px}.cam .m2{top:1396px}
+.cam .loop{left:694px;top:884px;width:50px;height:30px;border-radius:50%;border:8px solid #b9c0cc;border-left-color:#5b6372;border-bottom-color:#7a8291;box-shadow:0 4px 8px rgba(0,0,0,.5)}
+.cam .drop{border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.55),rgba(200,220,255,.12) 40%,rgba(0,0,0,.18) 75%,transparent 80%);box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.candado{filter:drop-shadow(16px 24px 22px rgba(0,0,0,.6)) drop-shadow(0 0 18px rgba(255,190,100,.18))}
+
+/* ---------- address bar ---------- */
+.bar{border-radius:56px;background:linear-gradient(180deg,rgba(22,26,60,.86),rgba(8,10,34,.9));
+  backdrop-filter:blur(16px);box-shadow:0 26px 60px rgba(1,2,18,.7),inset 0 1.5px 0 rgba(255,255,255,.22),inset 0 0 0 1.5px rgba(156,200,255,.28)}
+.bar .slot{left:18px;top:18px;width:76px;height:76px;border-radius:50%;border:3px dashed rgba(255,181,71,.7)}
+.bar .slotLock{left:13px;top:12px;opacity:0}
+.bar .warn{left:112px;top:0;height:112px;width:300px;transform-origin:0 50%}
+.bar .warn .wi{left:0;top:37px}
+.bar .warn .wt{left:52px;top:26px;font:700 42px/60px 'Poppins';color:#FFB547;white-space:nowrap}
+.bar .sep{left:420px;top:30px;width:2px;height:52px;background:rgba(156,200,255,.3)}
+.bar .url{left:444px;top:30px;font:500 38px/52px 'DejaVu Sans Mono',monospace;color:#fff;white-space:nowrap}
+.bar .url .s{position:relative !important;display:inline-block;max-width:0;overflow:hidden;vertical-align:top;font-weight:700}
+.bar .url2{left:112px;font-size:35px;opacity:0}
+.tag{left:180px;top:620px;width:720px;height:76px;border-radius:38px;text-align:center;font:700 26px/76px 'DejaVu Sans Mono',monospace;letter-spacing:5px;color:#FFB547;opacity:0}
+.httpP{left:110px;top:640px;width:860px;height:330px;border-radius:32px;opacity:0}
+.httpP .lab{left:0;width:860px;top:40px;text-align:center;font-size:26px;color:#FFB547}
+.httpP .big{left:0;width:860px;top:96px;height:190px;display:flex;justify-content:center;align-items:center;font:700 150px/190px 'DejaVu Sans Mono',monospace;color:#fff;letter-spacing:-4px}
+.httpP .big span{position:relative !important}
+.httpP .big .gap{display:inline-block;width:92px;height:130px;margin:0 8px;border-radius:14px;border:5px dashed #FFB547;background:rgba(255,181,71,.10)}
+.guide,.lupa{left:0;top:0;width:1080px;height:1920px}
+
+/* ---------- form ---------- */
+.form{left:150px;top:650px;width:780px;height:540px;border-radius:34px;background:linear-gradient(170deg,#fbfbff,#e9ecf7);box-shadow:0 40px 90px rgba(1,2,18,.75),0 0 0 1px rgba(255,255,255,.6);opacity:0}
+.form .ft{left:50px;top:40px;font:700 50px/64px 'Poppins';color:#04051C;white-space:nowrap}
+.form .fl{left:50px;font:700 22px/30px 'DejaVu Sans Mono',monospace;letter-spacing:4px;color:#5a6185;white-space:nowrap}
+.form .l1{top:132px}.form .l2{top:268px}
+.form .fi{left:50px;width:680px;height:84px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 2px #cfd5ea}
+.form .i1{top:166px}.form .i2{top:302px;box-shadow:inset 0 0 0 3px #0A22F1}
+.form .fv{left:30px;top:14px;font:600 40px/56px 'Poppins';color:#04051C;white-space:nowrap;letter-spacing:2px}
+.form .caret{top:18px;width:3px;height:48px;background:#0A22F1}
+.form .send{left:50px;top:426px;width:680px;height:84px;border-radius:42px;background:#0A22F1;text-align:center;font:700 40px/84px 'Poppins';color:#fff;box-shadow:0 14px 30px rgba(10,34,241,.4)}
+.form .finger{left:520px;top:430px;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.75),rgba(255,255,255,.35) 55%,rgba(255,255,255,0) 72%);box-shadow:0 0 0 3px rgba(255,255,255,.55);opacity:0}
+
+/* ---------- phone contents ---------- */
+.mala{left:0;top:0;width:376px;height:809px;background:#efede6}
+.mala .mh{left:30px;top:130px;font:400 30px 'DejaVu Sans',sans-serif;color:#7a7060;white-space:nowrap}
+.mala .mi{left:30px;top:190px;width:316px;height:290px;background:linear-gradient(135deg,#cbc5b8,#a7a092);filter:blur(1px)}
+.mala .ml{left:30px;height:14px;border-radius:3px;background:#cdc8bc}
+.mala .mb{left:30px;top:650px;width:316px;height:64px;border-radius:6px;background:#b9b3a6;text-align:center;font:400 24px/64px 'DejaVu Sans',sans-serif;color:#f6f4ee;white-space:nowrap}
+.mbar{left:14px;top:64px;width:348px;height:44px;border-radius:22px;background:#e6e8f2;box-shadow:inset 0 0 0 1px #cfd3e2}
+.mbar .mlock{left:12px;top:11px;opacity:0}
+.mbar .mwarn{left:16px;top:7px;font:700 18px/30px 'Poppins';color:#c97a00;white-space:nowrap}
+.mbar .murl{left:148px;top:8px;font:500 18px/28px 'DejaVu Sans Mono',monospace;color:#2a2f45;white-space:nowrap}
+
+.fly{left:0;top:0;width:200px;height:200px;filter:drop-shadow(0 0 24px rgba(156,200,255,.9))}
+.flash{left:70px;top:870px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(220,235,255,.9),rgba(156,200,255,.35) 35%,transparent 70%);opacity:0}

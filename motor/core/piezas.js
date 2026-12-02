@@ -289,3 +289,56 @@ Piezas.RelojGrande = function (parent, o = {}) {
       colon.style.opacity = speed > 2 ? 1 : (Math.floor(t * 2) % 2 ? 0.35 : 1);
     } };
 };
+
+// ---------- brass padlock hanging from a chain, that swings and closes ----------
+// First used in 15 · No seguro.
+// Piezas.Candado(parent,{x,y,w,cadena:110,seed}) — x,y is the top of the chain (the pivot).
+// .update(t,{close:t0, kicks:[[t,deg],...], swing:deg0, lift:48, turn:34}) — swings around the pivot with damped
+// oscillation; at `close` the shackle turns back and drops into the body (about 0.35 s).
+// .mini(color) -> small padlock icon (SVG string) to use in an address bar.
+Piezas.Candado = function (parent, o = {}) {
+  const w = o.w || 230, ch = o.cadena ?? 110, H = 330 + ch, sc = w / 220;
+  const root = el('div', 'candado', parent);
+  css(root, { left: (o.x ?? 600) - w / 2 + 'px', top: (o.y ?? 900) + 'px', width: w + 'px', height: H * sc + 'px', transformOrigin: '50% 0' });
+  const id = 'cd' + Math.floor((o.seed || 1) * 1000 + Math.random() * 1000);
+  let links = '';
+  for (let y = -6, i = 0; y < ch + 10; y += 30, i++) {
+    links += i % 2
+      ? `<rect x="105" y="${y}" width="10" height="40" rx="5" fill="url(#${id}st)"/>`
+      : `<ellipse cx="110" cy="${y + 20}" rx="13" ry="21" fill="none" stroke="url(#${id}st)" stroke-width="8"/>`;
+  }
+  root.innerHTML = `<svg width="${w}" height="${H * sc}" viewBox="0 0 220 ${H}" style="position:absolute;left:0;top:0;overflow:visible">
+  <defs>
+    <linearGradient id="${id}st" x1="0" x2="1"><stop offset="0" stop-color="#5b6372"/><stop offset=".35" stop-color="#eef2f7"/><stop offset=".6" stop-color="#9aa3b2"/><stop offset="1" stop-color="#3d4350"/></linearGradient>
+    <linearGradient id="${id}br" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#fff0c2"/><stop offset=".18" stop-color="#e9bd63"/><stop offset=".55" stop-color="#b98230"/><stop offset=".85" stop-color="#7b4c16"/><stop offset="1" stop-color="#5a360d"/></linearGradient>
+    <linearGradient id="${id}sh" x1="0" x2="1"><stop offset="0" stop-color="rgba(255,255,255,0)"/><stop offset=".5" stop-color="rgba(255,248,220,.55)"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient>
+    <radialGradient id="${id}kh"><stop offset="0" stop-color="#140b02"/><stop offset="1" stop-color="#3b250b"/></radialGradient>
+  </defs>
+  <g class="chain">${links}</g>
+  <g class="lock" transform="translate(0 ${ch})">
+    <g class="shackle"><path d="M52 150 V86 A58 58 0 0 1 168 86 V150" fill="none" stroke="url(#${id}st)" stroke-width="24"/>
+      <path d="M46 150 V86 A64 64 0 0 1 110 22" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="3"/></g>
+    <rect x="16" y="138" width="188" height="176" rx="28" fill="url(#${id}br)"/>
+    <rect x="22" y="144" width="176" height="164" rx="23" fill="none" stroke="rgba(255,236,190,.55)" stroke-width="3"/>
+    <rect x="16" y="168" width="188" height="26" fill="url(#${id}sh)" opacity=".7"/>
+    <path d="M30 262 L80 258 M120 290 L176 284 M40 214 L58 213" stroke="rgba(70,40,8,.35)" stroke-width="1.5"/>
+    <circle cx="40" cy="160" r="5" fill="#7b4c16"/><circle cx="180" cy="160" r="5" fill="#7b4c16"/>
+    <circle cx="110" cy="218" r="17" fill="url(#${id}kh)"/><path d="M101 226 L119 226 L114 262 L106 262 Z" fill="url(#${id}kh)"/>
+    <path d="M93 218 A17 17 0 0 1 127 218" fill="none" stroke="rgba(255,236,190,.6)" stroke-width="2"/>
+  </g></svg>`;
+  const shackle = root.querySelector('.shackle');
+  return { el: root, w, h: H * sc, pivotToBody: (ch + 226) * sc,
+    update(t, s = {}) {
+      // swing: damped oscillation, restarted by kicks
+      let a = 0;
+      const kicks = s.kicks || [[-1, s.swing ?? 8]];
+      kicks.forEach(([t0, deg]) => { if (t >= t0) { const u = t - t0; a += deg * Math.exp(-u * (s.damp ?? 0.35)) * Math.sin(u * 2.6 + 1.2); } });
+      root.style.transform = `rotate(${a}deg)`;
+      // shackle: open = lifted and turned around the right leg
+      const c0 = s.close ?? 1e9;
+      const turn = E.io(seg(t, c0 - 0.35, c0 - 0.1)), drop = E.in2(seg(t, c0 - 0.1, c0));
+      shackle.setAttribute('transform', `translate(0 ${-(s.lift ?? 48) * (1 - drop)}) rotate(${-(s.turn ?? 34) * (1 - turn)} 168 150)`);
+      return a;
+    } };
+};
+Piezas.Candado.mini = (color = '#9CC8FF', s = 40) => `<svg width="${s}" height="${s}" viewBox="0 0 40 40"><path d="M12 18 V13 A8 8 0 0 1 28 13 V18" fill="none" stroke="${color}" stroke-width="4"/><rect x="8" y="17" width="24" height="18" rx="4" fill="${color}"/><circle cx="20" cy="25" r="2.6" fill="#04051C"/></svg>`;

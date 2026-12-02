@@ -1,0 +1,768 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "«No seguro». Es lo primero que lee tu cliente al abrir tu web.",
+   "start": 0.15,
+   "end": 3.92,
+   "words": [
+    {
+     "w": "«No",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.365
+    },
+    {
+     "w": "seguro».",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 0.365,
+     "end": 0.9
+    },
+    {
+     "w": "Es",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.61,
+     "end": 1.765
+    },
+    {
+     "w": "lo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.765,
+     "end": 1.92
+    },
+    {
+     "w": "primero",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.92,
+     "end": 2.305
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.305,
+     "end": 2.46
+    },
+    {
+     "w": "lee",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.46,
+     "end": 2.731
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.731,
+     "end": 2.886
+    },
+    {
+     "w": "cliente",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.886,
+     "end": 3.156
+    },
+    {
+     "w": "al",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 3.156,
+     "end": 3.311
+    },
+    {
+     "w": "abrir",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 3.311,
+     "end": 3.581
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 3.581,
+     "end": 3.736
+    },
+    {
+     "w": "web.",
+     "screen": 1,
+     "row": 2,
+     "style": "nuance",
+     "start": 3.736,
+     "end": 3.92
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Lo escribe el propio navegador cuando tu web no tiene certificado de seguridad, ese candado pequeño a la izquierda de la dirección.",
+   "start": 4.68,
+   "end": 11.38,
+   "words": [
+    {
+     "w": "Lo",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.68,
+     "end": 4.848
+    },
+    {
+     "w": "escribe",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.848,
+     "end": 5.264
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 5.264,
+     "end": 5.431
+    },
+    {
+     "w": "propio",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 5.431,
+     "end": 5.723
+    },
+    {
+     "w": "navegador",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 5.723,
+     "end": 6.263
+    },
+    {
+     "w": "cuando",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.263,
+     "end": 6.555
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.555,
+     "end": 6.723
+    },
+    {
+     "w": "web",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.723,
+     "end": 6.922
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.922,
+     "end": 7.089
+    },
+    {
+     "w": "tiene",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.089,
+     "end": 7.381
+    },
+    {
+     "w": "certificado",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 7.381,
+     "end": 8.046
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.046,
+     "end": 8.213
+    },
+    {
+     "w": "seguridad,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.213,
+     "end": 8.753
+    },
+    {
+     "w": "ese",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 8.753,
+     "end": 9.045
+    },
+    {
+     "w": "candado",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.045,
+     "end": 9.461
+    },
+    {
+     "w": "pequeño",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.461,
+     "end": 9.877
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 9.877,
+     "end": 10.045
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 10.045,
+     "end": 10.213
+    },
+    {
+     "w": "izquierda",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 10.213,
+     "end": 10.629
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 10.629,
+     "end": 10.796
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 10.796,
+     "end": 10.964
+    },
+    {
+     "w": "dirección.",
+     "screen": 2,
+     "row": 2,
+     "style": "nuance",
+     "start": 10.964,
+     "end": 11.38
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Pero quien iba a dejarte su teléfono en un formulario, ahora duda.",
+   "start": 12.66,
+   "end": 16.26,
+   "words": [
+    {
+     "w": "Pero",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.66,
+     "end": 12.906
+    },
+    {
+     "w": "quien",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.906,
+     "end": 13.047
+    },
+    {
+     "w": "iba",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.047,
+     "end": 13.293
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.293,
+     "end": 13.435
+    },
+    {
+     "w": "dejarte",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.435,
+     "end": 13.785
+    },
+    {
+     "w": "su",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.785,
+     "end": 13.927
+    },
+    {
+     "w": "teléfono",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 13.927,
+     "end": 14.382
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.382,
+     "end": 14.523
+    },
+    {
+     "w": "un",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.523,
+     "end": 14.665
+    },
+    {
+     "w": "formulario,",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.665,
+     "end": 15.12
+    },
+    {
+     "w": "ahora",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.6,
+     "end": 15.988
+    },
+    {
+     "w": "duda.",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 15.988,
+     "end": 16.26
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Mira hoy tu web desde el móvil: una web bien hecha lleva su certificado desde el primer día, y el aviso desaparece.",
+   "start": 17.24,
+   "end": 24.32,
+   "words": [
+    {
+     "w": "Mira",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.24,
+     "end": 17.49
+    },
+    {
+     "w": "hoy",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.49,
+     "end": 17.633
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.633,
+     "end": 17.777
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.777,
+     "end": 17.947
+    },
+    {
+     "w": "desde",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 17.947,
+     "end": 18.197
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.197,
+     "end": 18.34
+    },
+    {
+     "w": "móvil:",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.34,
+     "end": 18.59
+    },
+    {
+     "w": "una",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.29,
+     "end": 19.586
+    },
+    {
+     "w": "web",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.586,
+     "end": 19.787
+    },
+    {
+     "w": "bien",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.787,
+     "end": 19.957
+    },
+    {
+     "w": "hecha",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.957,
+     "end": 20.253
+    },
+    {
+     "w": "lleva",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.253,
+     "end": 20.549
+    },
+    {
+     "w": "su",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.549,
+     "end": 20.719
+    },
+    {
+     "w": "certificado",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.719,
+     "end": 21.392
+    },
+    {
+     "w": "desde",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 21.392,
+     "end": 21.688
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 21.688,
+     "end": 21.858
+    },
+    {
+     "w": "primer",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 21.858,
+     "end": 22.154
+    },
+    {
+     "w": "día,",
+     "screen": 1,
+     "row": 2,
+     "style": "key",
+     "start": 22.154,
+     "end": 22.45
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 22.99,
+     "end": 23.147
+    },
+    {
+     "w": "el",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.147,
+     "end": 23.305
+    },
+    {
+     "w": "aviso",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.305,
+     "end": 23.696
+    },
+    {
+     "w": "desaparece.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 23.696,
+     "end": 24.32
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 25.25,
+   "end": 28.43,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 25.25,
+     "end": 25.68
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 25.68,
+     "end": 25.886
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 25.886,
+     "end": 26.059
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.059,
+     "end": 26.233
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.233,
+     "end": 26.792
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 26.792,
+     "end": 27.094
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 27.094,
+     "end": 27.396
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 27.396,
+     "end": 27.955
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 27.955,
+     "end": 28.128
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.128,
+     "end": 28.43
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 25.548,
+  "segments_found": 10,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.05,
+    "src_end": 0.8,
+    "start": 0.15,
+    "end": 0.9,
+    "text": "«No seguro»."
+   },
+   {
+    "line": 1,
+    "src_start": 1.29,
+    "src_end": 3.6,
+    "start": 1.61,
+    "end": 3.92,
+    "text": "Es lo primero que lee tu cliente al abrir tu web."
+   },
+   {
+    "line": 2,
+    "src_start": 3.92,
+    "src_end": 10.62,
+    "start": 4.68,
+    "end": 11.38,
+    "text": "Lo escribe el propio navegador cuando tu web no tiene certificado de seguridad, ese candado pequeño a la izquierda de la dirección."
+   },
+   {
+    "line": 3,
+    "src_start": 11.16,
+    "src_end": 13.62,
+    "start": 12.66,
+    "end": 15.12,
+    "text": "Pero quien iba a dejarte su teléfono en un formulario,"
+   },
+   {
+    "line": 3,
+    "src_start": 13.85,
+    "src_end": 14.51,
+    "start": 15.6,
+    "end": 16.26,
+    "text": "ahora duda."
+   },
+   {
+    "line": 4,
+    "src_start": 15.05,
+    "src_end": 16.4,
+    "start": 17.24,
+    "end": 18.59,
+    "text": "Mira hoy tu web desde el móvil:"
+   },
+   {
+    "line": 4,
+    "src_start": 16.88,
+    "src_end": 20.04,
+    "start": 19.29,
+    "end": 22.45,
+    "text": "una web bien hecha lleva su certificado desde el primer día,"
+   },
+   {
+    "line": 4,
+    "src_start": 20.36,
+    "src_end": 21.69,
+    "start": 22.99,
+    "end": 24.32,
+    "text": "y el aviso desaparece."
+   },
+   {
+    "line": 5,
+    "src_start": 22.18,
+    "src_end": 22.816,
+    "start": 25.25,
+    "end": 25.886,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 22.816,
+    "src_end": 25.36,
+    "start": 25.886,
+    "end": 28.43,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 31.03
+}

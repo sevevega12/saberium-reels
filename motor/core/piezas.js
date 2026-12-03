@@ -342,3 +342,38 @@ Piezas.Candado = function (parent, o = {}) {
     } };
 };
 Piezas.Candado.mini = (color = '#9CC8FF', s = 40) => `<svg width="${s}" height="${s}" viewBox="0 0 40 40"><path d="M12 18 V13 A8 8 0 0 1 28 13 V18" fill="none" stroke="${color}" stroke-width="4"/><rect x="8" y="17" width="24" height="18" rx="4" fill="${color}"/><circle cx="20" cy="25" r="2.6" fill="#04051C"/></svg>`;
+
+// ---------- pin with a red (or blue) head, and a thread between two points ----------
+// First used in 16 · Caso abierto (tablero de corcho con hilo rojo).
+// Piezas.Alfiler(parent,{x,y,color:'rojo'|'azul',size}) -> element
+// Piezas.Hilo(svg,{x1,y1,x2,y2,sag,color,width}) -> {p, update(t,{draw:[t0,d], taut:t, cut:t})}
+//   svg is an <svg> element; draw paints the thread from point 1 to point 2,
+//   taut pulls the sag out and makes it vibrate, cut fades it.
+Piezas.Alfiler = function (parent, o = {}) {
+  const s = o.size || 34, blue = o.color === 'azul';
+  const p = el('div', 'alfiler', parent);
+  css(p, { left: o.x - s / 2 + 'px', top: o.y - s / 2 + 'px', width: s + 'px', height: s + 'px', borderRadius: '50%',
+    background: blue ? 'radial-gradient(circle at 35% 30%,#d9e9ff,#5a8dff 35%,#0A22F1 70%,#020a6a)'
+      : 'radial-gradient(circle at 35% 30%,#ff8a80,#e02a2a 35%,#8e0c10 75%,#4a0306)',
+    boxShadow: '6px 10px 10px rgba(0,0,0,.55),inset -2px -3px 5px rgba(0,0,0,.35)' });
+  const h = el('i', '', p); css(h, { left: s * .2 + 'px', top: s * .15 + 'px', width: s * .3 + 'px', height: s * .2 + 'px', borderRadius: '50%', background: 'rgba(255,255,255,.75)', filter: 'blur(1px)' });
+  return p;
+};
+Piezas.Hilo = function (svg, o = {}) {
+  const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  const { x1, y1, x2, y2 } = o, sag0 = o.sag ?? 40;
+  const d = sag => `M${x1} ${y1} Q ${(x1 + x2) / 2 + sag * .3} ${(y1 + y2) / 2 + sag} ${x2} ${y2}`;
+  p.setAttribute('d', d(sag0)); p.setAttribute('fill', 'none');
+  p.setAttribute('stroke', o.color || '#C3141E'); p.setAttribute('stroke-width', o.width || 5);
+  p.setAttribute('stroke-linecap', 'round'); p.setAttribute('filter', 'drop-shadow(3px 6px 3px rgba(0,0,0,.55))');
+  svg.appendChild(p); const L0 = p.getTotalLength() * 1.05;
+  p.style.strokeDasharray = L0; p.style.strokeDashoffset = L0;
+  return { p, update(t, q = {}) {
+    if (q.draw) p.style.strokeDashoffset = L0 * (1 - E.io(seg(t, q.draw[0], q.draw[0] + (q.draw[1] || .6))));
+    if (q.taut != null) {
+      const tw = t > q.taut ? Math.exp(-(t - q.taut) * 4) : 0;
+      p.setAttribute('d', d(sag0 * (1 - seg(t, q.taut, q.taut + .2)) + Math.sin(t * 40) * 6 * tw));
+    }
+    if (q.cut != null) p.style.opacity = 1 - seg(t, q.cut, q.cut + .5);
+  } };
+};

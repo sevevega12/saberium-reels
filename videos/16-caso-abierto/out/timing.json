@@ -1,0 +1,784 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Caso abierto: alguien empezó a pedirte presupuesto y nunca lo envió.",
+   "start": 0.15,
+   "end": 5.922,
+   "words": [
+    {
+     "w": "Caso",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.455
+    },
+    {
+     "w": "abierto:",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 0.455,
+     "end": 0.89
+    },
+    {
+     "w": "alguien",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.476,
+     "end": 1.93
+    },
+    {
+     "w": "empezó",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.93,
+     "end": 2.577
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.577,
+     "end": 2.838
+    },
+    {
+     "w": "pedirte",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.838,
+     "end": 3.485
+    },
+    {
+     "w": "presupuesto",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.485,
+     "end": 4.326
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 4.932,
+     "end": 5.112
+    },
+    {
+     "w": "nunca",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 5.112,
+     "end": 5.427
+    },
+    {
+     "w": "lo",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 5.427,
+     "end": 5.607
+    },
+    {
+     "w": "envió.",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 5.607,
+     "end": 5.922
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Tres sospechosos: doce campos que rellenar, un botón de enviar escondido abajo y, el más importante, le pedías el DNI antes de contarte nada.",
+   "start": 6.454,
+   "end": 14.593,
+   "words": [
+    {
+     "w": "Tres",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.454,
+     "end": 6.652
+    },
+    {
+     "w": "sospechosos:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.652,
+     "end": 7.291
+    },
+    {
+     "w": "doce",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.291,
+     "end": 7.636
+    },
+    {
+     "w": "campos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.636,
+     "end": 7.982
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 7.982,
+     "end": 8.18
+    },
+    {
+     "w": "rellenar,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.18,
+     "end": 8.672
+    },
+    {
+     "w": "un",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 8.672,
+     "end": 8.871
+    },
+    {
+     "w": "botón",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 8.871,
+     "end": 9.216
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.216,
+     "end": 9.414
+    },
+    {
+     "w": "enviar",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.414,
+     "end": 9.759
+    },
+    {
+     "w": "escondido",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 9.759,
+     "end": 10.399
+    },
+    {
+     "w": "abajo",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 10.399,
+     "end": 10.891
+    },
+    {
+     "w": "y,",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 10.891,
+     "end": 11.089
+    },
+    {
+     "w": "el",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 11.089,
+     "end": 11.288
+    },
+    {
+     "w": "más",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 11.288,
+     "end": 11.486
+    },
+    {
+     "w": "importante,",
+     "screen": 3,
+     "row": 0,
+     "style": "key",
+     "start": 11.486,
+     "end": 12.125
+    },
+    {
+     "w": "le",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 12.125,
+     "end": 12.323
+    },
+    {
+     "w": "pedías",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 12.323,
+     "end": 12.816
+    },
+    {
+     "w": "el",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 12.816,
+     "end": 13.014
+    },
+    {
+     "w": "DNI",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 13.014,
+     "end": 13.212
+    },
+    {
+     "w": "antes",
+     "screen": 4,
+     "row": 1,
+     "style": "plain",
+     "start": 13.212,
+     "end": 13.558
+    },
+    {
+     "w": "de",
+     "screen": 4,
+     "row": 1,
+     "style": "plain",
+     "start": 13.558,
+     "end": 13.756
+    },
+    {
+     "w": "contarte",
+     "screen": 4,
+     "row": 1,
+     "style": "plain",
+     "start": 13.756,
+     "end": 14.248
+    },
+    {
+     "w": "nada.",
+     "screen": 4,
+     "row": 1,
+     "style": "nuance",
+     "start": 14.248,
+     "end": 14.593
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Nadie da su DNI a un desconocido por una reforma, así que cerró la página a mitad.",
+   "start": 15.445,
+   "end": 20.195,
+   "words": [
+    {
+     "w": "Nadie",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 15.445,
+     "end": 15.755
+    },
+    {
+     "w": "da",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 15.755,
+     "end": 15.934
+    },
+    {
+     "w": "su",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 15.934,
+     "end": 16.112
+    },
+    {
+     "w": "DNI",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.112,
+     "end": 16.29
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 16.29,
+     "end": 16.469
+    },
+    {
+     "w": "un",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 16.469,
+     "end": 16.647
+    },
+    {
+     "w": "desconocido",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 16.647,
+     "end": 17.354
+    },
+    {
+     "w": "por",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 17.354,
+     "end": 17.532
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 17.532,
+     "end": 17.843
+    },
+    {
+     "w": "reforma,",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 17.843,
+     "end": 18.285
+    },
+    {
+     "w": "así",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.285,
+     "end": 18.596
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.596,
+     "end": 18.774
+    },
+    {
+     "w": "cerró",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.774,
+     "end": 19.085
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.085,
+     "end": 19.263
+    },
+    {
+     "w": "página",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.263,
+     "end": 19.706
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 19.706,
+     "end": 19.884
+    },
+    {
+     "w": "mitad.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 19.884,
+     "end": 20.195
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "La solución: un formulario corto, con nombre, teléfono y qué necesita, y el resto lo hablas tú con él.",
+   "start": 20.977,
+   "end": 27.659,
+   "words": [
+    {
+     "w": "La",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.977,
+     "end": 21.169
+    },
+    {
+     "w": "solución:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 21.169,
+     "end": 21.647
+    },
+    {
+     "w": "un",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.263,
+     "end": 22.47
+    },
+    {
+     "w": "formulario",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.47,
+     "end": 23.139
+    },
+    {
+     "w": "corto,",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 23.139,
+     "end": 23.501
+    },
+    {
+     "w": "con",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.501,
+     "end": 23.708
+    },
+    {
+     "w": "nombre,",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.708,
+     "end": 24.07
+    },
+    {
+     "w": "teléfono",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 24.07,
+     "end": 24.739
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.739,
+     "end": 24.946
+    },
+    {
+     "w": "qué",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.946,
+     "end": 25.154
+    },
+    {
+     "w": "necesita,",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 25.154,
+     "end": 25.823
+    },
+    {
+     "w": "y",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 26.219,
+     "end": 26.371
+    },
+    {
+     "w": "el",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 26.371,
+     "end": 26.523
+    },
+    {
+     "w": "resto",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 26.523,
+     "end": 26.787
+    },
+    {
+     "w": "lo",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 26.787,
+     "end": 26.939
+    },
+    {
+     "w": "hablas",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 26.939,
+     "end": 27.203
+    },
+    {
+     "w": "tú",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 27.203,
+     "end": 27.355
+    },
+    {
+     "w": "con",
+     "screen": 3,
+     "row": 2,
+     "style": "plain",
+     "start": 27.355,
+     "end": 27.507
+    },
+    {
+     "w": "él.",
+     "screen": 3,
+     "row": 2,
+     "style": "nuance",
+     "start": 27.507,
+     "end": 27.659
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 28.331,
+   "end": 31.401,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 28.331,
+     "end": 28.746
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 28.746,
+     "end": 28.945
+    },
+    {
+     "w": "y",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 28.945,
+     "end": 29.112
+    },
+    {
+     "w": "te",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 29.112,
+     "end": 29.28
+    },
+    {
+     "w": "enseñamos",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 29.28,
+     "end": 29.819
+    },
+    {
+     "w": "gratis",
+     "screen": 0,
+     "row": 0,
+     "style": "nuance",
+     "start": 29.819,
+     "end": 30.111
+    },
+    {
+     "w": "cómo",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 30.111,
+     "end": 30.402
+    },
+    {
+     "w": "quedaría",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 30.402,
+     "end": 30.942
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 30.942,
+     "end": 31.109
+    },
+    {
+     "w": "tuya.",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 31.109,
+     "end": 31.401
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 30.198,
+  "segments_found": 10,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.05,
+    "src_end": 0.79,
+    "start": 0.15,
+    "end": 0.89,
+    "text": "Caso abierto:"
+   },
+   {
+    "line": 1,
+    "src_start": 1.29,
+    "src_end": 4.14,
+    "start": 1.476,
+    "end": 4.326,
+    "text": "alguien empezó a pedirte presupuesto"
+   },
+   {
+    "line": 1,
+    "src_start": 4.66,
+    "src_end": 5.65,
+    "start": 4.932,
+    "end": 5.922,
+    "text": "y nunca lo envió."
+   },
+   {
+    "line": 2,
+    "src_start": 6.01,
+    "src_end": 6.848,
+    "start": 6.454,
+    "end": 7.291,
+    "text": "Tres sospechosos:"
+   },
+   {
+    "line": 2,
+    "src_start": 6.848,
+    "src_end": 14.15,
+    "start": 7.291,
+    "end": 14.593,
+    "text": "doce campos que rellenar, un botón de enviar escondido abajo y, el más importante, le pedías el DNI antes de contarte nada."
+   },
+   {
+    "line": 3,
+    "src_start": 14.53,
+    "src_end": 19.28,
+    "start": 15.445,
+    "end": 20.195,
+    "text": "Nadie da su DNI a un desconocido por una reforma, así que cerró la página a mitad."
+   },
+   {
+    "line": 4,
+    "src_start": 19.89,
+    "src_end": 20.56,
+    "start": 20.977,
+    "end": 21.647,
+    "text": "La solución:"
+   },
+   {
+    "line": 4,
+    "src_start": 21.09,
+    "src_end": 24.65,
+    "start": 22.263,
+    "end": 25.823,
+    "text": "un formulario corto, con nombre, teléfono y qué necesita,"
+   },
+   {
+    "line": 4,
+    "src_start": 24.96,
+    "src_end": 26.4,
+    "start": 26.219,
+    "end": 27.659,
+    "text": "y el resto lo hablas tú con él."
+   },
+   {
+    "line": 5,
+    "src_start": 26.9,
+    "src_end": 29.97,
+    "start": 28.331,
+    "end": 31.401,
+    "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 34.0
+}

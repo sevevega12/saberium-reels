@@ -1,7 +1,7 @@
 # 16 · Caso abierto
 
 - **Publicación:** jueves 3 de diciembre de 2026
-- **Estado:** guion aprobado por Seve el 30 de noviembre
+- **Estado:** guion aprobado por Seve el 30 de noviembre; vídeo montado el 3 de diciembre
 - **Problema:** El formulario de presupuesto es tan largo y pide tantos datos que el cliente lo abandona a medias
 - **Solución:** Formulario corto: nombre, teléfono y qué necesita; el resto se habla después
 - **Gancho:** investigador · **Cuerpo:** lista de N cosas con la más importante al final
@@ -38,3 +38,22 @@ Ganchos alternativos (por si Seve prefiere otro):
 ¿Cuántas casillas tiene tu formulario de presupuesto?
 
 #reformas #negociolocal #presupuesto #paginaweb #autonomos
+
+## Guion gráfico definitivo (montaje, 3 de diciembre)
+
+Voz de 30,2 s ajustada a 34 s (10 tramos de voz, una fila por tramo). «Tres sospechosos» se dice despacio y el motor lo pega al tramo siguiente: `escenas.js` recoloca las palabras de la línea 2 desde el silencio real (7,31–7,66 s de la voz). Un solo sistema: el tablero de corcho del despacho de noche, con la cámara moviéndose por él sin cortes. Primer plano: flexo verde desenfocado arriba a la izquierda; fondo: luz de persiana azulada y lluvia. Rojo = el problema (hilo, sellos, rotulador); azul = la solución (botón, hilo, sello, chincheta).
+
+1. **0 s, `W(1,'Caso')`:** el flexo parpadea y se enciende sobre la ficha «SOLICITUD DE PRESUPUESTO · paso 1 de 3» clavada con un alfiler rojo: «Marta R.» escrito, el resto en blanco y un cursor. **`W(1,'abierto')`:** sello rojo «CASO ABIERTO».
+2. **`W(1,'alguien')`:** el teléfono se teclea «612 48» y se para. **`W(1,'envió')`:** una tira de máquina se escribe debajo: «ÚLTIMO CAMBIO 19:44 · SIN ENVIAR».
+3. **`W(2,'Tres')`:** la cámara se aleja: el tablero entero; entran tres fichas de sospechosos, una a una.
+4. **`W(2,'doce')`:** zoom a la ficha nº 1: doce casillas y un número rojo que sube de 0 a 12; hilo rojo desde la ficha del caso.
+5. **`W(2,'botón')`:** paso a la ficha nº 2: una página que baja hasta un botón «Enviar» diminuto al fondo; círculo de rotulador rojo en «abajo».
+6. **`W(2,'y,')`:** vuelta al tablero; un hilo une las fichas 1 y 2 y otro baja a la nº 3 en «importante».
+7. **`W(2,'le')`:** zoom a la nº 3, «EL PRINCIPAL»: campo «DNI / NIE *», «Obligatorio para continuar», «Paso 1 · antes de saber nada de ti»; círculo rojo en «DNI».
+8. **`W(3,'Nadie')`:** alguien teclea «482» en el campo y lo borra en «desconocido»; el hilo rojo se tensa y vibra en «reforma».
+9. **`W(3,'así')`:** la cámara vuelve a la ficha del caso; en «cerró» se suelta del alfiler, gira y cae fuera del tablero; queda un trozo de papel roto bajo el alfiler y los hilos rojos se apagan.
+10. **`W(4,'La')`:** sube una ficha nueva al mismo alfiler: «PIDE PRESUPUESTO · Tres datos y listo» y botón azul «Enviar». Se rellenan en su palabra: «Marta», «612 384 207», «Reformar el baño».
+11. **`W(4,'resto')`:** el botón se pulsa; la cámara se aleja un poco: las fichas de sospechosos se apagan, aparece clavada una foto de una web real de Saberium (thebarberkingdom.com) y en «hablas» una nota amarilla, «Llamar a Marta · mañana, 10:00», unida con hilo azul. **`W(4,'él')`:** sello azul «CASO CERRADO».
+12. **Cierre:** el tablero se oscurece bajo la frase de cierre y la tarjeta final del motor.
+
+El texto del tablero se apaga antes de llegar al quinto superior o inferior y a los bordes (escena «zonas»), para que la cámara pueda moverse libre sin poner texto bajo la interfaz de Instagram.

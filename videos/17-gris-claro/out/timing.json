@@ -1,0 +1,744 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Si tus clientes pasan de los sesenta, mira el gris de tu web.",
+   "start": 0.15,
+   "end": 3.42,
+   "words": [
+    {
+     "w": "Si",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.344
+    },
+    {
+     "w": "tus",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.344,
+     "end": 0.537
+    },
+    {
+     "w": "clientes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.537,
+     "end": 0.874
+    },
+    {
+     "w": "pasan",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.874,
+     "end": 1.211
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.211,
+     "end": 1.405
+    },
+    {
+     "w": "los",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.405,
+     "end": 1.599
+    },
+    {
+     "w": "sesenta,",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.599,
+     "end": 2.079
+    },
+    {
+     "w": "mira",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.079,
+     "end": 2.416
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.416,
+     "end": 2.61
+    },
+    {
+     "w": "gris",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 2.61,
+     "end": 2.803
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.803,
+     "end": 2.997
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.997,
+     "end": 3.191
+    },
+    {
+     "w": "web.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.191,
+     "end": 3.42
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Letra fina, gris claro sobre blanco y pequeña: queda elegante en el ordenador de quien la diseñó.",
+   "start": 4.893,
+   "end": 10.672,
+   "words": [
+    {
+     "w": "Letra",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.893,
+     "end": 5.241
+    },
+    {
+     "w": "fina,",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.241,
+     "end": 5.59
+    },
+    {
+     "w": "gris",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 5.59,
+     "end": 5.79
+    },
+    {
+     "w": "claro",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 5.79,
+     "end": 6.139
+    },
+    {
+     "w": "sobre",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.139,
+     "end": 6.488
+    },
+    {
+     "w": "blanco",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.488,
+     "end": 6.836
+    },
+    {
+     "w": "y",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 6.836,
+     "end": 7.037
+    },
+    {
+     "w": "pequeña:",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 7.037,
+     "end": 7.534
+    },
+    {
+     "w": "queda",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.534,
+     "end": 7.883
+    },
+    {
+     "w": "elegante",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.883,
+     "end": 8.528
+    },
+    {
+     "w": "en",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.528,
+     "end": 8.729
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.729,
+     "end": 8.929
+    },
+    {
+     "w": "ordenador",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.929,
+     "end": 9.574
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 9.574,
+     "end": 9.775
+    },
+    {
+     "w": "quien",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 9.775,
+     "end": 9.975
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 9.975,
+     "end": 10.175
+    },
+    {
+     "w": "diseñó.",
+     "screen": 1,
+     "row": 2,
+     "style": "nuance",
+     "start": 10.175,
+     "end": 10.672
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Pero tu cliente la lee en el móvil, con el sol de frente y sin las gafas, y no distingue ni tu teléfono.",
+   "start": 12.425,
+   "end": 17.865,
+   "words": [
+    {
+     "w": "Pero",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.425,
+     "end": 12.729
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.729,
+     "end": 12.903
+    },
+    {
+     "w": "cliente",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.903,
+     "end": 13.207
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.207,
+     "end": 13.382
+    },
+    {
+     "w": "lee",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.382,
+     "end": 13.686
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.686,
+     "end": 13.861
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.861,
+     "end": 14.035
+    },
+    {
+     "w": "móvil,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 14.035,
+     "end": 14.339
+    },
+    {
+     "w": "con",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.339,
+     "end": 14.514
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.514,
+     "end": 14.688
+    },
+    {
+     "w": "sol",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.688,
+     "end": 14.863
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.863,
+     "end": 15.038
+    },
+    {
+     "w": "frente",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.038,
+     "end": 15.342
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.342,
+     "end": 15.516
+    },
+    {
+     "w": "sin",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.516,
+     "end": 15.691
+    },
+    {
+     "w": "las",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.691,
+     "end": 15.866
+    },
+    {
+     "w": "gafas,",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 15.866,
+     "end": 16.17
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.17,
+     "end": 16.344
+    },
+    {
+     "w": "no",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.344,
+     "end": 16.519
+    },
+    {
+     "w": "distingue",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.519,
+     "end": 16.952
+    },
+    {
+     "w": "ni",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 16.952,
+     "end": 17.127
+    },
+    {
+     "w": "tu",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.127,
+     "end": 17.302
+    },
+    {
+     "w": "teléfono.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 17.302,
+     "end": 17.865
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Una web pensada para ellos usa letra grande, contraste fuerte y botones que se pulsan sin apuntar.",
+   "start": 19.407,
+   "end": 24.827,
+   "words": [
+    {
+     "w": "Una",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.407,
+     "end": 19.731
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.731,
+     "end": 19.953
+    },
+    {
+     "w": "pensada",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.953,
+     "end": 20.416
+    },
+    {
+     "w": "para",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.416,
+     "end": 20.741
+    },
+    {
+     "w": "ellos",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.741,
+     "end": 21.066
+    },
+    {
+     "w": "usa",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.066,
+     "end": 21.391
+    },
+    {
+     "w": "letra",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.391,
+     "end": 21.716
+    },
+    {
+     "w": "grande,",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 21.716,
+     "end": 22.04
+    },
+    {
+     "w": "contraste",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 22.04,
+     "end": 22.504
+    },
+    {
+     "w": "fuerte",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 22.504,
+     "end": 22.829
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 22.829,
+     "end": 23.015
+    },
+    {
+     "w": "botones",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.015,
+     "end": 23.478
+    },
+    {
+     "w": "que",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.478,
+     "end": 23.665
+    },
+    {
+     "w": "se",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.665,
+     "end": 23.852
+    },
+    {
+     "w": "pulsan",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.852,
+     "end": 24.177
+    },
+    {
+     "w": "sin",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.177,
+     "end": 24.363
+    },
+    {
+     "w": "apuntar.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 24.363,
+     "end": 24.827
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 26.239,
+   "end": 29.4,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 26.239,
+     "end": 26.667
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 26.667,
+     "end": 26.872
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.872,
+     "end": 27.044
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.044,
+     "end": 27.217
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.217,
+     "end": 27.772
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 27.772,
+     "end": 28.072
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.072,
+     "end": 28.372
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.372,
+     "end": 28.928
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.928,
+     "end": 29.1
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.1,
+     "end": 29.4
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 25.156,
+  "segments_found": 8,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.06,
+    "src_end": 3.33,
+    "start": 0.15,
+    "end": 3.42,
+    "text": "Si tus clientes pasan de los sesenta, mira el gris de tu web."
+   },
+   {
+    "line": 2,
+    "src_start": 3.81,
+    "src_end": 9.59,
+    "start": 4.893,
+    "end": 10.672,
+    "text": "Letra fina, gris claro sobre blanco y pequeña: queda elegante en el ordenador de quien la diseñó."
+   },
+   {
+    "line": 3,
+    "src_start": 10.05,
+    "src_end": 15.49,
+    "start": 12.425,
+    "end": 17.864,
+    "text": "Pero tu cliente la lee en el móvil, con el sol de frente y sin las gafas, y no distingue ni tu teléfono."
+   },
+   {
+    "line": 4,
+    "src_start": 16.04,
+    "src_end": 21.46,
+    "start": 19.407,
+    "end": 24.827,
+    "text": "Una web pensada para ellos usa letra grande, contraste fuerte y botones que se pulsan sin apuntar."
+   },
+   {
+    "line": 5,
+    "src_start": 21.88,
+    "src_end": 22.512,
+    "start": 26.239,
+    "end": 26.872,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 22.512,
+    "src_end": 25.04,
+    "start": 26.872,
+    "end": 29.4,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 32.0
+}

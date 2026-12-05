@@ -110,3 +110,12 @@ html,body{background:#000;width:1080px;height:1920px;overflow:hidden}
 .relojg .rg-strip{left:0;top:0}
 .relojg b{text-align:center;text-shadow:0 0 18px rgba(156,200,255,.65),0 0 60px rgba(10,34,241,.6)}
 .relojg .rg-colon{text-align:center;color:#9CC8FF;text-shadow:0 0 22px rgba(156,200,255,.8)}
+
+/* ---------- split-flap indicator (Piezas.Paletas) ---------- */
+.paletas .pcell{border-radius:8px;background:#0b0c12;box-shadow:0 3px 6px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.06)}
+.paletas .pf{left:0;overflow:hidden;background:linear-gradient(180deg,#1d1f29,#14151d);backface-visibility:hidden}
+.paletas .pf.top{border-radius:8px 8px 0 0;transform-origin:50% 100%}
+.paletas .pf.bot{border-radius:0 0 8px 8px;transform-origin:50% 0;background:linear-gradient(180deg,#121319,#1a1c25)}
+.paletas .pc{left:0;text-align:center;font-family:'DejaVu Sans Mono',monospace;font-weight:700;color:#e8f2ff;text-shadow:0 0 14px rgba(156,200,255,.5)}
+.paletas .axle{left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#050508;box-shadow:0 1px 0 rgba(255,255,255,.07)}
+.paletas.amber .pc{color:#FFB547;text-shadow:0 0 16px rgba(255,181,71,.65)}

@@ -377,3 +377,41 @@ Piezas.Hilo = function (svg, o = {}) {
     if (q.cut != null) p.style.opacity = 1 - seg(t, q.cut, q.cut + .5);
   } };
 };
+
+// ---------- split-flap indicator (vídeo 18): characters fall flap by flap ----------
+// Piezas.Paletas(parent,{x,y,n:3,w:68,h:104,gap:8,stagger:0.07,flip:0.26})
+// .update(t, [[t0,'404'],[t1,' 2 '],...]) shows the last text whose time has passed;
+// each change falls flap by flap, one character after another. Add class 'amber' to .el for a fault tint.
+Piezas.Paletas = function (parent, o = {}) {
+  const n = o.n || 3, w = o.w || 68, h = o.h || 104, gap = o.gap ?? 8;
+  const root = el('div', 'paletas', parent); css(root, { left: (o.x ?? 0) + 'px', top: (o.y ?? 0) + 'px', width: n * (w + gap) - gap + 'px', height: h + 'px' });
+  const half = (cls, top) => { const d = el('div', 'pf ' + cls, null); css(d, { width: w + 'px', height: h / 2 + 'px', top: top + 'px' });
+    const c = el('div', 'pc', d); css(c, { width: w + 'px', height: h + 'px', top: (top ? -h / 2 : 0) + 'px', fontSize: h * 0.84 + 'px', lineHeight: h + 'px' }); return { d, c }; };
+  const cells = [];
+  for (let i = 0; i < n; i++) {
+    const cell = el('div', 'pcell', root); css(cell, { left: i * (w + gap) + 'px', top: 0, width: w + 'px', height: h + 'px' });
+    const top = half('top', 0), bot = half('bot', h / 2), fa = half('fa top', 0), fb = half('fb bot', h / 2);
+    [top, bot, fa, fb].forEach(q => cell.appendChild(q.d));
+    el('i', 'axle', cell);
+    cells.push({ top, bot, fa, fb });
+  }
+  const set = (q, ch) => { if (q.c.textContent !== ch) q.c.textContent = ch; };
+  return { el: root,
+    update(t, sched) {
+      let cur = 0; sched.forEach((s, i) => { if (t >= s[0]) cur = i; });
+      const now = sched[cur][1], prev = (sched[cur - 1] || sched[cur])[1], t0 = sched[cur][0];
+      cells.forEach((q, i) => {
+        const a = (prev[i] || ' '), b = (now[i] || ' ');
+        const k = a === b ? 1 : seg(t, t0 + i * (o.stagger ?? 0.07), t0 + i * (o.stagger ?? 0.07) + (o.flip ?? 0.26));
+        set(q.top, k >= 1 ? b : b); set(q.bot, k >= 1 ? b : a);
+        if (k >= 1 || k <= 0) { q.fa.d.style.display = 'none'; q.fb.d.style.display = 'none'; if (k <= 0) set(q.top, a); return; }
+        if (k < 0.5) {   // old top half falls towards the viewer
+          q.fa.d.style.display = 'block'; q.fb.d.style.display = 'none'; set(q.fa, a);
+          q.fa.d.style.transform = `perspective(400px) rotateX(${-180 * k}deg)`; q.fa.d.style.filter = `brightness(${1 - k})`;
+        } else {         // new bottom half lands
+          q.fb.d.style.display = 'block'; q.fa.d.style.display = 'none'; set(q.fb, b);
+          q.fb.d.style.transform = `perspective(400px) rotateX(${180 * (1 - k)}deg)`; q.fb.d.style.filter = `brightness(${0.5 + 0.5 * k})`;
+        }
+      });
+    } };
+};

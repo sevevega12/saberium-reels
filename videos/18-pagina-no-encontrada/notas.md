@@ -36,3 +36,13 @@ Ganchos alternativos (por si Seve prefiere otro):
 ¿Cuándo pulsaste por última vez los botones de tu web?
 
 #negociolocal #clinicadental #fisioterapia #citaonline #paginaweb
+
+## Guion gráfico definitivo (montaje, 5 de diciembre)
+
+Voz de 25,7 s ajustada a 33 s (12 tramos, 6 frases). Un solo sistema: el interior de un ascensor antiguo (paneles de nogal, pasamanos y botonera de latón cepillado, techo de luz cálida) visto de frente: a la izquierda la puerta con su reja plegable de latón y, detrás, el hueco del ascensor; a la derecha la botonera. Cada botón es una página del menú (0 INICIO, 1 SERVICIOS, 2 PIDE CITA, 3 CONTACTO) y el indicador de planta es un indicador de paletas que caen (pieza nueva: `Piezas.Paletas`).
+
+1. **0 s:** botonera muy de cerca, ya pulsada: el «2 · PIDE CITA» encendido en azul claro y el indicador cayendo paleta a paleta. **`W(1,'pulsó')`:** el botón se hunde otra vez con un clic. **`W(1,'Página')`:** las paletas caen hasta «404», se tiñen de ámbar y aparece la etiqueta «/pide-cita → 404». La cabina tiembla y no se mueve.
+2. **`L(2)`:** la cámara se aleja al plano general: puerta con reja a la izquierda, botonera a la derecha. **`W(2,'enlace')`:** una línea discontinua sale del botón 2 hasta el hueco. **`W(2,'borrada')`:** el «2» pintado en el muro del hueco se tapa con una pasada de pintura gris; etiqueta «PÁGINA BORRADA · HACE MESES». **`W(2,'nadie')` a `W(2,'propia')`:** los botones 3, 1 y 0 se encienden uno tras otro (los que usa el dueño) y el 2 se queda apagado con un círculo discontinuo: «EL ÚNICO QUE NUNCA PULSAS».
+3. **`L(3)`:** la cámara se acerca a la reja; el botón 2 se apaga y el hueco queda a oscuras. **`W(3,'piensa')`:** en cristal, en cursiva, «¿Ya no dan citas?»; **`W(3,'negocio')`:** «¿Han cerrado?». **`W(3,'cerrado')`:** la luz de la cabina baja de golpe.
+4. **`W(4,'Por')`:** vuelve la luz y el plano general. **`W(4,'web')`:** un haz de linterna baja por la botonera y prueba cada botón: el 3, el 1 y el 0 dan «OK» y el indicador marca su planta; el 2 da «404» en ámbar y parpadea en **`W(4,'rompe')`**. **`W(4,'te')`:** el 2 pasa a azul con «OK» y las paletas caen a «2». La cabina sube: el muro del hueco se desliza y aparece el rellano; la reja se pliega y deja ver la web real de The Barber Kingdom con su botón «Reserva ahora» resaltado («WEB DE SABERIUM · THE BARBER KINGDOM»).
+5. **Cierre y tarjeta final** del motor sobre el ascensor abierto.

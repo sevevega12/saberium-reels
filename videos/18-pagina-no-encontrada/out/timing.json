@@ -1,0 +1,768 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Un cliente pulsó «Pide cita» en tu web y le salió «Página no encontrada».",
+   "start": 0.15,
+   "end": 4.69,
+   "words": [
+    {
+     "w": "Un",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.36
+    },
+    {
+     "w": "cliente",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.36,
+     "end": 0.726
+    },
+    {
+     "w": "pulsó",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.726,
+     "end": 1.092
+    },
+    {
+     "w": "«Pide",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.092,
+     "end": 1.458
+    },
+    {
+     "w": "cita»",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.458,
+     "end": 1.824
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.824,
+     "end": 2.035
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 2.035,
+     "end": 2.245
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 2.245,
+     "end": 2.494
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.494,
+     "end": 2.704
+    },
+    {
+     "w": "le",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.704,
+     "end": 2.914
+    },
+    {
+     "w": "salió",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.914,
+     "end": 3.28
+    },
+    {
+     "w": "«Página",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.28,
+     "end": 3.802
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.802,
+     "end": 4.013
+    },
+    {
+     "w": "encontrada».",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 4.013,
+     "end": 4.69
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "El enlace lleva a una página borrada hace meses, y nadie lo notó: tú nunca pides cita en tu propia web.",
+   "start": 6.293,
+   "end": 12.303,
+   "words": [
+    {
+     "w": "El",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.293,
+     "end": 6.474
+    },
+    {
+     "w": "enlace",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.474,
+     "end": 6.926
+    },
+    {
+     "w": "lleva",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.926,
+     "end": 7.243
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 7.243,
+     "end": 7.424
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 7.424,
+     "end": 7.741
+    },
+    {
+     "w": "página",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 7.741,
+     "end": 8.193
+    },
+    {
+     "w": "borrada",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 8.193,
+     "end": 8.644
+    },
+    {
+     "w": "hace",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 8.644,
+     "end": 8.961
+    },
+    {
+     "w": "meses,",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 8.961,
+     "end": 9.277
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 9.277,
+     "end": 9.459
+    },
+    {
+     "w": "nadie",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 9.459,
+     "end": 9.776
+    },
+    {
+     "w": "lo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 9.776,
+     "end": 9.958
+    },
+    {
+     "w": "notó:",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 9.958,
+     "end": 10.274
+    },
+    {
+     "w": "tú",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 10.274,
+     "end": 10.456
+    },
+    {
+     "w": "nunca",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 10.456,
+     "end": 10.773
+    },
+    {
+     "w": "pides",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 10.773,
+     "end": 11.09
+    },
+    {
+     "w": "cita",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 11.09,
+     "end": 11.406
+    },
+    {
+     "w": "en",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 11.406,
+     "end": 11.588
+    },
+    {
+     "w": "tu",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 11.588,
+     "end": 11.77
+    },
+    {
+     "w": "propia",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 11.77,
+     "end": 12.087
+    },
+    {
+     "w": "web.",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 12.087,
+     "end": 12.303
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Él no sabe que es un fallo: piensa que ya no das citas, o que el negocio ha cerrado.",
+   "start": 14.276,
+   "end": 18.426,
+   "words": [
+    {
+     "w": "Él",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 14.276,
+     "end": 14.442
+    },
+    {
+     "w": "no",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 14.442,
+     "end": 14.608
+    },
+    {
+     "w": "sabe",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 14.608,
+     "end": 14.898
+    },
+    {
+     "w": "que",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 14.898,
+     "end": 15.065
+    },
+    {
+     "w": "es",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 15.065,
+     "end": 15.231
+    },
+    {
+     "w": "un",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 15.231,
+     "end": 15.398
+    },
+    {
+     "w": "fallo:",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 15.398,
+     "end": 15.688
+    },
+    {
+     "w": "piensa",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.688,
+     "end": 15.977
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.977,
+     "end": 16.144
+    },
+    {
+     "w": "ya",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.144,
+     "end": 16.31
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.31,
+     "end": 16.477
+    },
+    {
+     "w": "das",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.477,
+     "end": 16.643
+    },
+    {
+     "w": "citas,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.643,
+     "end": 16.933
+    },
+    {
+     "w": "o",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.933,
+     "end": 17.1
+    },
+    {
+     "w": "que",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.1,
+     "end": 17.266
+    },
+    {
+     "w": "el",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.266,
+     "end": 17.433
+    },
+    {
+     "w": "negocio",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.433,
+     "end": 17.846
+    },
+    {
+     "w": "ha",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.846,
+     "end": 18.012
+    },
+    {
+     "w": "cerrado.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 18.012,
+     "end": 18.426
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Por eso, en una web cuidada se prueba cada botón, y si algo se rompe, te lo arreglamos gratis.",
+   "start": 20.128,
+   "end": 25.458,
+   "words": [
+    {
+     "w": "Por",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.128,
+     "end": 20.312
+    },
+    {
+     "w": "eso,",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.312,
+     "end": 20.634
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.634,
+     "end": 20.819
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.819,
+     "end": 21.141
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 21.141,
+     "end": 21.361
+    },
+    {
+     "w": "cuidada",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 21.361,
+     "end": 21.82
+    },
+    {
+     "w": "se",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 21.82,
+     "end": 22.005
+    },
+    {
+     "w": "prueba",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 22.005,
+     "end": 22.327
+    },
+    {
+     "w": "cada",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 22.327,
+     "end": 22.649
+    },
+    {
+     "w": "botón,",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 22.649,
+     "end": 22.971
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.971,
+     "end": 23.156
+    },
+    {
+     "w": "si",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 23.156,
+     "end": 23.341
+    },
+    {
+     "w": "algo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 23.341,
+     "end": 23.663
+    },
+    {
+     "w": "se",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 23.663,
+     "end": 23.848
+    },
+    {
+     "w": "rompe,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 23.848,
+     "end": 24.17
+    },
+    {
+     "w": "te",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 24.17,
+     "end": 24.355
+    },
+    {
+     "w": "lo",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 24.355,
+     "end": 24.539
+    },
+    {
+     "w": "arreglamos",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 24.539,
+     "end": 25.136
+    },
+    {
+     "w": "gratis.",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 25.136,
+     "end": 25.458
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 26.899,
+   "end": 30.399,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 26.899,
+     "end": 27.373
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 27.373,
+     "end": 27.599
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.599,
+     "end": 27.79
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.79,
+     "end": 27.981
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.981,
+     "end": 28.596
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 28.596,
+     "end": 28.928
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.928,
+     "end": 29.261
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.261,
+     "end": 29.876
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.876,
+     "end": 30.067
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.067,
+     "end": 30.399
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 25.731,
+  "segments_found": 12,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.06,
+    "src_end": 4.6,
+    "start": 0.15,
+    "end": 4.69,
+    "text": "Un cliente pulsó «Pide cita» en tu web y le salió «Página no encontrada»."
+   },
+   {
+    "line": 2,
+    "src_start": 5.08,
+    "src_end": 11.09,
+    "start": 6.293,
+    "end": 12.303,
+    "text": "El enlace lleva a una página borrada hace meses, y nadie lo notó: tú nunca pides cita en tu propia web."
+   },
+   {
+    "line": 3,
+    "src_start": 11.64,
+    "src_end": 15.79,
+    "start": 14.276,
+    "end": 18.425,
+    "text": "Él no sabe que es un fallo: piensa que ya no das citas, o que el negocio ha cerrado."
+   },
+   {
+    "line": 4,
+    "src_start": 16.37,
+    "src_end": 21.7,
+    "start": 20.128,
+    "end": 25.457,
+    "text": "Por eso, en una web cuidada se prueba cada botón, y si algo se rompe, te lo arreglamos gratis."
+   },
+   {
+    "line": 5,
+    "src_start": 22.02,
+    "src_end": 22.72,
+    "start": 26.899,
+    "end": 27.599,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 22.72,
+    "src_end": 25.52,
+    "start": 27.599,
+    "end": 30.399,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 33.0
+}

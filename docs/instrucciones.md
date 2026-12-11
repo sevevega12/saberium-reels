@@ -62,7 +62,7 @@ Está en `motor/` del repositorio. Las instrucciones completas están en `motor/
 - **Lo que fija:** render a 1080×1920 y 30 fps; tiempos sacados de la voz real; subtítulos palabra a palabra; logo de esquina; frase de cierre literal y tarjeta final; música generada en código y mezcla con la voz a unos -16 LUFS; control automático (de 28 a 35 s, nada de texto en zonas tapadas, ninguna pantalla en blanco, cierre completo) y hoja de fotogramas. Capturas de las tres webs reales en `assets/webs/`.
 - **Lo que no fija:** las escenas, la metáfora, el lugar, la composición y el ritmo. Las piezas (móvil, portátil, paneles de cristal, contadores, reloj, lista que se marca, fondo de mesa) son opcionales. Cuando un vídeo invente una pieza buena, se añade al motor.
 - **Tiempos medidos el 18 de noviembre:** borrador en 1,5 minutos y render final en 2,5 minutos para un vídeo de 32 segundos.
-- El código del vídeo de la puerta se guarda en `codigo/02-la-puerta/` como ejemplo de escenas muy trabajadas, hecho antes del motor. Del vídeo del lápiz y las tijeras solo queda el MP4.
+- El código del vídeo de la puerta se guarda en `codigo/02-la-puerta/` como ejemplo de escenas muy trabajadas, hecho antes del motor. Del vídeo del lápiz y las tijeras quedan el MP4 y su prompt (`codigo/01-lapiz-y-tijeras/PROMPT.md`).
 
 ## 6. Publicación y herramientas (probado)
 
@@ -129,8 +129,19 @@ Pruebas hechas antes del motor: el lápiz que se dobla y las tijeras gustaron mu
 ## 12. Pendientes y riesgos
 
 - **ElevenLabs:** la cuenta de Seve tiene que tener plan de pago (el gratuito no tiene licencia comercial).
-- **Metricool:** el 11 de diciembre Seve decidió probar Metricool en lugar de Windsor para publicar y leer estadísticas. Hasta que esté conectado y probado, los apartados que nombran Windsor siguen como estaban.
+- **Metricool:** el 11 de diciembre Seve decidió probar Metricool en lugar de Windsor para publicar y leer estadísticas. Está conectado (marca `saberium.studio`, Instagram, hora de Madrid). Hasta que se pruebe, los apartados que nombran Windsor siguen como estaban. Lo que se sabe: programa reels con un enlace público al MP4 y a una hora concreta; lee estadísticas, pero no el texto de los comentarios; no puede borrar publicaciones (se borran en su web); la música de Instagram desde el conector solo funciona con cuenta de empresa conectada a una página de Facebook, y la cuenta está como creador desde el 1 de diciembre; el plan gratuito permite 20 publicaciones al mes, menos que un reel al día.
+- **Facebook:** Yannick quiere publicar también en Facebook. Hace falta una página de Facebook de Saberium vinculada al Instagram y conectada en Metricool.
 - **Reels de prueba (Trial reels):** Instagram deja enseñar un reel solo a quien no te sigue y compartirlo con todos si funciona. Sirve para probar dos ganchos del mismo vídeo sin gastar el cupo de un vídeo al día. Hacen falta al menos 1.000 seguidores. Cuando la cuenta llegue, comprobar si Windsor puede publicarlos y proponérselo a Seve.
 - **Capturas de móvil:** las de `assets/webs/movil/` tienen defectos de captura. Las de escritorio están limpias.
 - Las tareas programadas no dejan elegir el modelo: corren con el que asigne la plataforma, no necesariamente Fable para los guiones.
 - El perfil de Instagram tenía el nombre y el enlace vacíos al comprobarlo el 17 de noviembre.
+
+## 13. Vídeos humanos (segundo formato, desde el 1 de diciembre)
+
+Idea de Seve del 30 de noviembre: los vídeos de IA funcionan, pero cansan; se añade por la tarde un segundo vídeo más humano. Referencias y método en `docs/referencias-videos-humanos.md`.
+
+- Seve graba con el móvil un portátil donde se desliza por webs (unas 10 a 15 tomas: 5 de webs malas y 5 de buenas, que se reutilizan entre vídeos). Sin voz, con texto en pantalla y emojis.
+- Formato de la primera prueba: web mala, gesto de «no» con el dedo, chasquido y web buena. Web buena: la plantilla Skyline de Framer (https://skyline-estate.framer.website/), sin decir que es nuestra. Más adelante se usan webs de Saberium.
+- La música la elige Seve en la app de Instagram; Claude hace el montaje, los textos y la descripción. Por eso estos vídeos los sube Seve desde el móvil, salvo que Metricool permita poner la música (ver apartado 12).
+- Método: buscar en Instagram vídeos de diseño web que hayan funcionado en un nicho (por ejemplo «real estate web design»), entender por qué funcionan, hacer 3 réplicas de cada uno cambiando una sola cosa y revisar cada semana qué funciona.
+- Primer vídeo (1 de diciembre de 2026): mala → buena, montado y entregado a Seve para que lo subiera él. Pendiente: grabaciones mejores (con luz para que se vea la mano y la pantalla entera en el plano) y, para la versión «solo web buena», un deslizamiento largo y lento de unos 25 segundos.

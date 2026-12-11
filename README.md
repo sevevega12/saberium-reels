@@ -2,6 +2,7 @@
 
 Reels de Instagram de Saberium (@saberium.studio). Repositorio público.
 
+- `docs/`: instrucciones del bucle (`instrucciones.md`), cómo se monta un reel (`produccion.md`) y el texto de las tres tareas programadas (`tareas.md`).
 - `motor/`: biblioteca que monta los vídeos. Instrucciones en `motor/README.md`.
 - `videos/NN-nombre/`: guion, voz y escenas de cada vídeo.
 - `reels/`: los MP4 finales, con la fecha de publicación en el nombre. El enlace directo de aquí es el que se pasa a Instagram.

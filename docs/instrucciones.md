@@ -1,8 +1,8 @@
 # Saberium · Instrucciones del bucle de vídeos
 
-Última actualización: 1 de diciembre de 2026 (los vídeos se publican sin aprobación de Seve si el control no da errores; antes, 19 de noviembre: añadido lo aprendido del vídeo de estrategias de Robert McKeaveney: pregunta y respuesta, las 3 E, línea base, formatos prestados y republicar ganadores). Recoge todo lo decidido del 16 al 19 de noviembre, incluido el plan de automatización. Quien retome este trabajo, persona o tarea programada, debe leer este documento entero antes de hacer nada.
+Última actualización: 11 de diciembre de 2026 (el proyecto pasa a la cuenta nueva, al proyecto «Saberium»; la voz la hace siempre Seve y se quita el conector de ElevenLabs; se va a probar Metricool en lugar de Windsor; antes, 1 de diciembre: los vídeos se publican sin aprobación de Seve si el control no da errores; antes, 19 de noviembre: añadido lo aprendido del vídeo de estrategias de Robert McKeaveney: pregunta y respuesta, las 3 E, línea base, formatos prestados y republicar ganadores). Recoge todo lo decidido del 16 al 19 de noviembre, incluido el plan de automatización. Quien retome este trabajo, persona o tarea programada, debe leer este documento entero antes de hacer nada.
 
-Hay dos copias idénticas: `claude/saberium-instrucciones.md` en el proyecto «Seve» y `docs/instrucciones.md` en el repositorio `sevevega12/saberium-reels`. Las tareas programadas leen la del repositorio. Si se cambia una, se cambia la otra en el mismo momento.
+Hay dos copias idénticas: `claude/saberium-instrucciones.md` en el proyecto «Saberium» y `docs/instrucciones.md` en el repositorio `sevevega12/saberium-reels`. Las tareas programadas leen la del repositorio. Si se cambia una, se cambia la otra en el mismo momento.
 
 ## 1. Objetivo
 
@@ -25,7 +25,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 - **Publica Claude** con el conector Windsor.ai, con una descripción de una sola pregunta corta y de 3 a 5 hashtags concretos.
 - **Los comentarios los responde Seve.** Claude solo los lee y los analiza.
 - **Revisión de datos** cada lunes, contra la **línea base** de la cuenta: cada vídeo se compara con la media de los anteriores a la misma edad (por ejemplo, a las 72 horas), no con cifras absolutas. Métrica principal para saber si el vídeo engancha: **tiempo medio de visionado y retención**. Después, envíos y comentarios. El objetivo del mes sigue siendo conversaciones reales.
-- Seve no quiere tener que pasar material. Lo único que aporta es la voz, si el conector de ElevenLabs no puede generarla.
+- Seve no quiere tener que pasar material. Lo único que aporta es la voz: la genera él con Sofia en la web de ElevenLabs y la sube en un chat del proyecto.
 - Se pueden enseñar los proyectos reales: Amperiza, Atlantis Charters y The Barber Kingdom.
 - No se depende del ordenador de Seve. Todo vive en la nube, en el proyecto y en el repositorio.
 - El reel de prueba del 17 de noviembre se queda en el perfil.
@@ -53,7 +53,7 @@ Tres tareas programadas, sin agente jefe ni subagentes. Se pasan el trabajo por 
 
 **Cómo aprueba Seve:** lo dice en cualquier chat del proyecto («apruebo los guiones», «apruebo el 05», «el 07 cámbialo así…»). Ese chat cambia el estado en `registro.md` y lo sube al repositorio. Si Seve pide cambios en un guion, el chat edita `guion.txt` y deja el estado en «guion aprobado» cuando Seve lo confirme. Si pide cambios en un vídeo, el chat vuelve a montarlo con el motor.
 
-**Voz:** si el conector de ElevenLabs funciona, la tarea de producción genera el MP3 con Sofia (antes pide el coste, que no gasta nada). Si no funciona, Seve genera la voz en la web de ElevenLabs y la adjunta en un chat del proyecto, que la sube como `videos/NN-nombre/voz.mp3`. Sin voz no se monta: la fila pasa a «falta voz» y se avisa.
+**Voz:** la hace siempre Seve (decidido el 11 de diciembre de 2026; no se usa el conector de ElevenLabs). Genera el MP3 con Sofia en la web de ElevenLabs y lo adjunta en un chat del proyecto «Saberium», que lo sube como `videos/NN-nombre/voz.mp3`. Sin voz no se monta: la fila pasa a «falta voz» y se avisa.
 
 ## 5. El motor
 
@@ -128,7 +128,8 @@ Pruebas hechas antes del motor: el lápiz que se dobla y las tijeras gustaron mu
 
 ## 12. Pendientes y riesgos
 
-- **ElevenLabs:** el 19 de noviembre el conector ya aparece conectado en los chats del proyecto. Falta comprobar que genera la voz y que la cuenta tiene plan de pago (el gratuito no tiene licencia comercial).
+- **ElevenLabs:** la cuenta de Seve tiene que tener plan de pago (el gratuito no tiene licencia comercial).
+- **Metricool:** el 11 de diciembre Seve decidió probar Metricool en lugar de Windsor para publicar y leer estadísticas. Hasta que esté conectado y probado, los apartados que nombran Windsor siguen como estaban.
 - **Reels de prueba (Trial reels):** Instagram deja enseñar un reel solo a quien no te sigue y compartirlo con todos si funciona. Sirve para probar dos ganchos del mismo vídeo sin gastar el cupo de un vídeo al día. Hacen falta al menos 1.000 seguidores. Cuando la cuenta llegue, comprobar si Windsor puede publicarlos y proponérselo a Seve.
 - **Capturas de móvil:** las de `assets/webs/movil/` tienen defectos de captura. Las de escritorio están limpias.
 - Las tareas programadas no dejan elegir el modelo: corren con el que asigne la plataforma, no necesariamente Fable para los guiones.

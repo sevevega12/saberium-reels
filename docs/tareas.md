@@ -8,6 +8,8 @@ Cambios frente a la cuenta antigua:
 - Producción avisa si hay guiones aprobados con la fecha ya pasada, en vez de saltárselos sin decir nada.
 - **Pendiente:** Seve quiere probar Metricool en lugar de Windsor.ai. Hasta que Metricool esté conectado y probado, las partes de publicar y leer estadísticas siguen con Windsor. Cuando se pruebe, se cambian aquí y en `docs/instrucciones.md`.
 - Las tareas aún no están creadas en la cuenta nueva.
+- **Reparto (11 de diciembre):** Windsor publica los reels de IA (tareas 1 a 3 tal como están). Metricool publica los vídeos humanos con música y hace los análisis: cuando se pruebe, la tarea 1 leerá las estadísticas con Metricool en vez de Windsor.
+- **Por diseñar:** una tarea de investigación en el ordenador de Seve (Chrome con Instagram) y el flujo de los vídeos humanos y réplicas (apartado 13 de `docs/instrucciones.md`).
 
 Horarios (hora de Madrid): estrategia y guiones, los lunes a las 9:12; producción, cada día a las 10:10; publicación, cada día a las 14:00.
 

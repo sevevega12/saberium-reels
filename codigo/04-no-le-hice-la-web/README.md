@@ -24,3 +24,7 @@ Pendiente: webs con fotos cuando Seve permita `images.pexels.com` y `images.unsp
 ## v4 (15-12-2026)
 
 Los mensajes se envían con animación: la pregunta aparece con rebote, la burbuja morada «escribiendo» con tres puntos (fotogramas 15–33) y la respuesta salta en el 34. `python3 montaje_v4.py salida.mp4`. Música: «Training Season (Live from the Royal Albert Hall)», Dua Lipa.
+
+## v5 (15-12-2026)
+
+Sonidos de mensaje hechos en código (`sonidos.py`): «pop» al llegar la pregunta (0 s), uno suave al empezar «escribiendo» y un soplido al enviar la respuesta (1,03 s). El resto del audio va en silencio para que Seve ponga la canción en Instagram sin quitar el sonido original.

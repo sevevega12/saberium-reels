@@ -20,3 +20,7 @@ Pendiente: webs con fotos cuando Seve permita `images.pexels.com` y `images.unsp
 - Chat copiado de R11 medida a medida (franja, avatar, burbujas gris y morada #5A3CF3, letra Inter, zoom seco en el fotograma 72), en español.
 - Cada web dura 3 golpes a 123 BPM (unos 1,46 s) en vez de 0,3–0,9 s. Cortes en `webs/cuts.txt` (159, 203, 247… 686). Dura 24,5 s con el cierre.
 - `cd webs && python3 tomas_v3.py`, luego `python3 ../montaje_v3.py salida.mp4`.
+
+## v4 (15-12-2026)
+
+Los mensajes se envían con animación: la pregunta aparece con rebote, la burbuja morada «escribiendo» con tres puntos (fotogramas 15–33) y la respuesta salta en el 34. `python3 montaje_v4.py salida.mp4`. Música: «Training Season (Live from the Royal Albert Hall)», Dua Lipa.

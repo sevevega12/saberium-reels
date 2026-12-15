@@ -1,8 +1,8 @@
 # 21 · La luz roja. Publicación prevista: jueves 17 de diciembre de 2026.
 duracion: 32
 voz: voz.mp3
-1 | Si el campanario / de tu pueblo | pasara de [cien] metros, | podrían ponerle / una luz [roja] arriba, | para que no chocaran / los *aviones*.
-2 +0.3 | Y ya nadie / miraría la torre. | Solo la [luz].
+1 | Si el castillo / de [Disney] | pasara de [sesenta] metros, | tendría que llevar / una luz [roja] arriba, | para que no chocaran / los *aviones*.
+2 +0.3 | Y ya nadie / miraría el castillo. | Solo la [luz].
 3 +0.3 | Una web [antigua] | le hace lo mismo / a tu *negocio*.
 4 | Tú trabajas bien, | pero tu cliente / no ve eso. | Ve la [web].
 5 | Nosotros te la hacemos / a tu *altura*: | [rápida], clara | y pensada / para el móvil.

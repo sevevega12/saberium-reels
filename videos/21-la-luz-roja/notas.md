@@ -27,3 +27,6 @@ Con una web antigua pasa igual: da igual lo bien que trabajes, el cliente se que
 Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
 
 #diseñoweb #paginaweb #negocioslocales #webparanegocios #saberium
+
+## Cambio de Seve (15-12-2026, noche)
+El guion nombra el castillo de Disney, como la referencia (el límite de allí son 200 pies, unos 61 m). En imagen va un castillo de cuento inventado, no el de Disney. Sustituye a la idea del campanario. Un cambio de escena 3D por frase.

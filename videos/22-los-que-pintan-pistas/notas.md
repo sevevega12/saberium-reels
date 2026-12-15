@@ -27,3 +27,11 @@ Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
 Seve quiere el guion casi igual que la referencia y pone él la voz. Claude monta lo que va después del gancho.
 - Hecho: `despues-del-gancho/22-despues-del-gancho.mp4` (17 s, sin sonido), con los tiempos de la referencia desde el segundo 7,5 y el cierre añadido. Escena 3D propia (`esc.py`, Blender) y textos (`cola.py`). Las rutas de los dos guiones son las de aquella sesión.
 - Falta: el gancho (0–7,5 s) con imágenes y voz propias. La grabación de pantalla que pasó Seve es el vídeo original de la otra cuenta: no se usa.
+
+## Versión nueva (16-12-2026)
+Seve rechazó la primera parte montada (una sola escena del portátil: «mala calidad, sin 3D ni motion graphics»). Quiere **un cambio de escena por cada frase**. Aquella versión se ha borrado.
+- **Opción 1, 3D:** `montaje/mundo.py` (Blender, ocho escenas) → `montaje/fr/` (417 fotogramas) → `montaje/monta.py A salida.mp4 gancho.mp4`.
+- **Opción 2, negro:** `monta.py B`. Cada frase entra, desaparece y deja paso a la siguiente; en «Empieza hoy» se enciende la escena 8.
+- Duran 23,6 s y van sin sonido. Los tiempos están en la lista `E` de `monta.py`: se ajustan cuando Seve pase la voz.
+- El gancho es la grabación que pasó Seve, sin sonido (decisión suya). No se sube a este repositorio público.
+- Render: 720×1280, 6 muestras y limpieza de ruido en modo rápido, unos 8–10 s por fotograma.

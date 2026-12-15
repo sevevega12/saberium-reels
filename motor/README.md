@@ -10,7 +10,7 @@ Probado el 18 de noviembre de 2026 con la plantilla `videos/00-plantilla`: borra
 - Tiempos sacados de la voz real: detecta los silencios del MP3 y encaja cada frase del guion en su tramo. Las frases solo se separan dentro de los silencios; nunca se acelera, se estira ni se reordena nada.
 - Subtítulos palabra a palabra: pastilla azul claro en la palabra que suena, palabra clave en azul claro y palabra de matiz en cursiva con serifa. Texto de 70 px.
 - Logo pequeño en la esquina, frase de cierre literal («Comenta WEB y te enseñamos gratis cómo quedaría la tuya») y tarjeta final con el logo.
-- Música original generada en código, con golpes en las transiciones. La voz queda a unos -16 LUFS y la música se aparta cuando suena.
+- **Sin música generada en código** (Seve, 15-12-2026). El vídeo lleva solo la voz, a unos -16 LUFS. Si Seve elige una pista, se guarda como `musica.mp3` en la carpeta del vídeo y el motor la pone por debajo de la voz.
 - Control automático (`check.py`): duración de 28 a 35 s, nada de texto en el quinto superior ni en el inferior, ninguna pantalla plana o blanca, cierre literal y tarjeta final visible. Genera la hoja de fotogramas.
 - Capturas de las webs reales en `assets/webs/`: `escritorio/` (limpias, del 18 de noviembre) y `movil/` (tienen defectos de captura; recortar lo limpio o usar las de escritorio dentro de un portátil).
 
@@ -63,7 +63,7 @@ Las escenas, la metáfora, el lugar, la composición y el ritmo son de cada víd
 |---|---|
 | `timing.py` | `guion.txt` + `voz.mp3` → `out/timing.json` |
 | `render.py` | monta la página y renderiza fotogramas, vídeo o el informe de cajas de texto |
-| `musica.py` | banda sonora en código a partir de las secciones y golpes de las escenas |
+| `musica.py` | ya no se usa: era la banda sonora en código |
 | `build.py` | todo el proceso: tiempos, imagen, música, voz, mezcla, control |
 | `check.py` | control automático y hoja de fotogramas |
 | `core/engine.js` | tiempos, subtítulos, cierre, tarjeta final, logo |

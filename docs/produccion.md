@@ -14,7 +14,7 @@ Hay dos copias idénticas: `claude/prompt-maestro-reel.md` en el proyecto y `doc
 
 1. **Ajusta `guion.txt` a la voz.** Una fila por frase, tal como suena entre silencios. Ejecuta `python3 motor/timing.py videos/NN-nombre` y comprueba que cada línea cae donde debe y que la duración queda entre 28 y 35 segundos. Si sobra o falta, cambia `duracion:` o el aire `+X` de alguna frase. Nunca se toca la velocidad de la voz.
 2. **Guion gráfico en `notas.md`:** un plano por idea, con su ancla en la voz (`W(línea,'palabra')`). Escribe qué se ve en el primer fotograma, qué número sube o baja, qué forma se convierte en otra y cómo se enlaza cada escena con la siguiente.
-3. **Escribe `escenas.js` y `escenas.css`.** Todo movimiento cuelga de una palabra de la voz. Marca las transiciones con `Reel.hit` y la música con `Reel.section`. Todo texto propio lleva la clase `txt`.
+3. **Escribe `escenas.js` y `escenas.css`.** Todo movimiento cuelga de una palabra de la voz. El vídeo va sin música: solo la voz (Seve, 15-12-2026). Todo texto propio lleva la clase `txt`.
 4. **Borrador:** `python3 motor/build.py videos/NN-nombre borrador`. Mira `out/hoja.jpg` y saca fotogramas sueltos de los momentos clave con `motor/render.py ... stills`.
 5. **Una revisión, como directora creativa:** legibilidad, huecos vacíos en el encuadre, pantallas en blanco, transiciones flojas, subtítulos tapando lo importante, cualquier cosa que parezca plantilla o dibujo infantil, y si se parece a un vídeo anterior del Registro. Corrige.
 6. **Render final:** `python3 motor/build.py videos/NN-nombre final`. Si el control da un error, arréglalo y repite. No se entrega un vídeo con errores.

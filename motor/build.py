@@ -5,7 +5,7 @@
     python3 motor/build.py videos/NN-name final      1080x1920, 30 fps, the file to publish
     python3 motor/build.py videos/NN-name audio      only redo the sound on the last picture
 
-Steps: timing.json from guion.txt and voz.mp3 -> frames -> music -> voice laid on the
+Steps: timing.json from guion.txt and voz.mp3 -> frames -> music (only VIDEO/musica.mp3, chosen by Seve; none by default) -> voice laid on the
 timeline (cut only inside silences, never stretched) -> mix (voice about -16 LUFS, music
 ducks under it) -> MP4 -> automatic checks (motor/check.py) -> contact sheet.
 Output: VIDEO/out/reel.mp4 (final) or VIDEO/out/borrador.mp4, plus out/hoja.jpg.
@@ -52,10 +52,16 @@ def lay_voice(vdir, tm, out):
 
 def sound(vdir, tm, video_in, out_mp4):
     wk = os.path.join(vdir, 'work')
-    run(PY, os.path.join(MOTOR, 'musica.py'), vdir, f'{wk}/music_raw.wav')
-    gm = round(-24 - lufs(f'{wk}/music_raw.wav'), 2)
-    run('ffmpeg', '-v', 'error', '-y', '-i', f'{wk}/music_raw.wav', '-af',
-        f'volume={gm}dB,alimiter=limit=0.7:attack=2:release=60:level=disabled', '-ar', '48000', f'{wk}/music.wav')
+    # Seve (15-12-2026): nunca música generada en código. Solo suena la voz, salvo que la
+    # carpeta del vídeo traiga una pista elegida por Seve en musica.mp3.
+    bed = os.path.join(vdir, 'musica.mp3')
+    gm = None
+    if os.path.exists(bed):
+        gm = round(-24 - lufs(bed), 2)
+        run('ffmpeg', '-v', 'error', '-y', '-stream_loop', '-1', '-i', bed, '-t', tm['duration'], '-af',
+            f'volume={gm}dB,alimiter=limit=0.7:attack=2:release=60:level=disabled', '-ac', '2', '-ar', '48000', f'{wk}/music.wav')
+    else:
+        run('ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', tm['duration'], f'{wk}/music.wav')
     if 'voice' in tm:
         lay_voice(vdir, tm, f'{wk}/voice_raw.wav')
         gv = round(-15.2 - lufs(f'{wk}/voice_raw.wav'), 2)
@@ -64,9 +70,9 @@ def sound(vdir, tm, video_in, out_mp4):
             'aformat=channel_layouts=stereo,asplit=2[v][key];[0:a][key]sidechaincompress=threshold=0.02:ratio=8:'
             'attack=15:release=420:makeup=1[m];[m][v]amix=inputs=2:normalize=0,alimiter=limit=0.94:attack=2:'
             'release=50:level=disabled[a]', '-map', '[a]', '-ar', '48000', f'{wk}/mix.wav')
-        print(f'voz {gv} dB, música {gm} dB')
+        print(f'voz {gv} dB, ' + (f'música de Seve {gm} dB' if gm is not None else 'sin música'))
     else:
-        run('cp', f'{wk}/music.wav', f'{wk}/mix.wav'); print('sin voz: solo música')
+        run('cp', f'{wk}/music.wav', f'{wk}/mix.wav'); print('sin voz: solo la pista de Seve' if gm is not None else 'sin voz ni música: pista muda')
     run('ffmpeg', '-v', 'error', '-y', '-i', video_in, '-i', f'{wk}/mix.wav', '-map', '0:v', '-map', '1:a',
         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4)
 

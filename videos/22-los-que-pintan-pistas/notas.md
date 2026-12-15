@@ -22,3 +22,8 @@ Con la web pasa al revés: se deja para el mes que viene, y mientras tanto la ge
 Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
 
 #diseñoweb #paginaweb #negocioslocales #emprendedores #saberium
+
+## Cambio del 15-12-2026 (tarde)
+Seve quiere el guion casi igual que la referencia y pone él la voz. Claude monta lo que va después del gancho.
+- Hecho: `despues-del-gancho/22-despues-del-gancho.mp4` (17 s, sin sonido), con los tiempos de la referencia desde el segundo 7,5 y el cierre añadido. Escena 3D propia (`esc.py`, Blender) y textos (`cola.py`). Las rutas de los dos guiones son las de aquella sesión.
+- Falta: el gancho (0–7,5 s) con imágenes y voz propias. La grabación de pantalla que pasó Seve es el vídeo original de la otra cuenta: no se usa.

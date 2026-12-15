@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Réplica de R11 para Saberium: «¿Esta empresa es tuya?» / «No. Le hice la web.» + muestrario de nuestras webs.
+Mismos cortes que R11 al fotograma (30 fps). Uso: python3 montaje.py salida.mp4
+"""
+import sys, subprocess, math
+import numpy as np, cv2, cairocffi as cairo
+
+W, H, FPS = 1080, 1920, 30
+import os
+WEBS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "webs", "escritorio") + "/"
+IMG = {k: cv2.imread(WEBS + k + ".jpg") for k in ["amperiza", "atlantis-charters", "the-barber-kingdom"]}
+AZUL = (0x0A / 255, 0x22 / 255, 0xF1 / 255)
+
+# cortes de R11 en fotogramas; total 358 (11,93 s) + cierre con la llamada a la acción
+CHAT_FIN, ZOOM_FIN = 75, 159
+CORTES = [159, 168, 188, 200, 217, 229, 247, 275, 288, 305, 314, 319, 358]
+CIERRE = 50  # fotogramas extra al final con «Comenta WEB…»
+# (web, recorte relativo inicial x,y,ancho) -> la tarjeta enseña esa parte de la web; se acerca un 4 % durante el plano
+PLANOS = [
+    ("amperiza", (0, 0, 1.0)),
+    ("amperiza", (0.17, 0.05, 0.62)),          # titular
+    ("atlantis-charters", (0, 0, 1.0)),
+    ("atlantis-charters", (0.55, 0.35, 0.42)),  # letras Atlantis del barco
+    ("the-barber-kingdom", (0, 0, 1.0)),
+    ("the-barber-kingdom", (0.2, 0.15, 0.6)),  # título
+    ("amperiza", (0.08, 0.42, 0.7)),            # buscador y destacadas
+    ("atlantis-charters", (0.25, 0.0, 0.5)),  # RESERVAR
+    ("the-barber-kingdom", (0.32, 0.5, 0.42)),  # botones de reserva
+    ("amperiza", (0, 0, 1.0)),
+    ("atlantis-charters", (0, 0, 1.0)),
+    ("the-barber-kingdom", (0, 0, 1.0)),
+]
+CARD_W = 980
+CARD_H = int(CARD_W * 778 / 1440)
+
+
+def cairo_layer(draw):
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    c = cairo.Context(s)
+    draw(c)
+    return np.ndarray((H, W, 4), np.uint8, s.get_data()).copy()
+
+
+def over(base, layer):
+    a = layer[:, :, 3:4].astype(np.uint16)
+    return ((base.astype(np.uint16) * (255 - a)) // 255 + layer[:, :, :3]).clip(0, 255).astype(np.uint8)
+
+
+def rrect(c, x, y, w, h, r):
+    c.new_path()
+    c.arc(x + w - r, y + r, r, -math.pi / 2, 0); c.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    c.arc(x + r, y + h - r, r, math.pi / 2, math.pi); c.arc(x + r, y + r, r, math.pi, 1.5 * math.pi)
+    c.close_path()
+
+
+def burbuja(c, texto, size, cx, cy, color, txt_color, align="center"):
+    c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
+    c.set_font_size(size)
+    e = c.text_extents(texto)
+    pw, ph = size * 0.85, size * 0.55
+    w, h = e[4] + 2 * pw, size * 1.25 + 2 * ph * 0.6
+    x = cx - w / 2 if align == "center" else (cx if align == "left" else cx - w)
+    y = cy - h / 2
+    rrect(c, x, y, w, h, h / 2); c.set_source_rgb(*color); c.fill()
+    c.set_source_rgb(*txt_color); c.move_to(x + pw, cy + size * 0.36); c.show_text(texto)
+    return x, w
+
+
+def chat_frame(z, push=1.0):
+    """z=0: tira de chat con las dos burbujas; z=1: zoom a la respuesta."""
+    def d(c):
+        c.set_source_rgb(0, 0, 0); c.paint()
+        if z == 0:
+            y0, y1 = H * 0.43, H * 0.60
+            c.rectangle(0, y0, W, y1 - y0); c.set_source_rgb(0.07, 0.07, 0.09); c.fill()
+            # avatar
+            c.arc(62, H * 0.478, 26, 0, 2 * math.pi); c.set_source_rgb(0.75, 0.75, 0.78); c.fill()
+            c.arc(62, H * 0.471, 9, 0, 2 * math.pi); c.set_source_rgb(0.45, 0.45, 0.48); c.fill()
+            c.arc(62, H * 0.489, 15, math.pi, 2 * math.pi); c.fill()
+            burbuja(c, "¿Esta empresa es tuya?", 34, 104, H * 0.478, (0.2, 0.2, 0.23), (1, 1, 1), "left")
+            burbuja(c, "No. Le hice la web.", 34, W - 60, H * 0.552, AZUL, (1, 1, 1), "right")
+        else:
+            c.translate(W / 2, H * 0.5); c.scale(push, push); c.translate(-W / 2, -H * 0.5)
+            c.rectangle(-200, H * 0.38, W + 400, H * 0.24); c.set_source_rgb(0.07, 0.07, 0.09); c.fill()
+            burbuja(c, "No. Le hice la web.", 76, W / 2, H * 0.5, AZUL, (1, 1, 1))
+    lay = cairo_layer(d)
+    return lay[:, :, :3].copy()
+
+
+FONDOS = {}
+def fondo(web):
+    if web not in FONDOS:
+        im = IMG[web]
+        q = cv2.resize(im, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+        q = cv2.GaussianBlur(q, (0, 0), 28)
+        q = cv2.GaussianBlur(q, (0, 0), 28)
+        big = cv2.resize(q, (W, H), interpolation=cv2.INTER_CUBIC)
+        # un poco más claro y saturado, como en R11
+        hsv = cv2.cvtColor(big, cv2.COLOR_BGR2HSV).astype(np.int16)
+        hsv[:, :, 1] = np.clip(hsv[:, :, 1] * 1.25, 0, 255); hsv[:, :, 2] = np.clip(hsv[:, :, 2] * 1.1 + 15, 0, 255)
+        FONDOS[web] = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2BGR)
+    return FONDOS[web]
+
+MASK = None; SHADOW = None
+def tarjeta_mascara():
+    global MASK, SHADOW
+    if MASK is None:
+        def d(c):
+            rrect(c, (W - CARD_W) / 2, (H - CARD_H) / 2, CARD_W, CARD_H, 22); c.set_source_rgba(1, 1, 1, 1); c.fill()
+        MASK = cairo_layer(d)[:, :, 3].astype(np.float32) / 255
+        sh = cv2.GaussianBlur(np.roll(MASK, 24, axis=0), (0, 0), 30)
+        SHADOW = (sh * 0.45)[:, :, None]
+    return MASK, SHADOW
+
+
+def web_frame(web, crop, k):
+    """k: avance del plano 0..1."""
+    im = IMG[web]; ih, iw = im.shape[:2]
+    x, y, cw = crop
+    zoom = 1 + 0.04 * k
+    cw_px = iw * cw / zoom; ch_px = cw_px * CARD_H / CARD_W
+    cx = iw * x + iw * cw / 2; cy = ih * y + (iw * cw * CARD_H / CARD_W) / 2
+    x0 = min(max(cx - cw_px / 2, 0), iw - cw_px); y0 = min(max(cy - ch_px / 2, 0), ih - ch_px)
+    M = np.float32([[CARD_W / cw_px, 0, -x0 * CARD_W / cw_px], [0, CARD_H / ch_px, -y0 * CARD_H / ch_px]])
+    card = cv2.warpAffine(im, M, (CARD_W, CARD_H), flags=cv2.INTER_LANCZOS4 if cw < 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT)
+    f = fondo(web).astype(np.float32)
+    mask, shadow = tarjeta_mascara()
+    f = f * (1 - shadow)
+    full = np.zeros((H, W, 3), np.float32)
+    ox, oy = (W - CARD_W) // 2, (H - CARD_H) // 2
+    full[oy:oy + CARD_H, ox:ox + CARD_W] = card
+    m = mask[:, :, None]
+    return (f * (1 - m) + full * m).clip(0, 255).astype(np.uint8)
+
+
+CTA = None
+def cta_layer(op):
+    def d(c):
+        c.select_font_face("Poppins", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        y = (H + CARD_H) / 2 + 130
+        for i, (t, sz) in enumerate([("Comenta WEB", 64), ("y te enseñamos gratis cómo quedaría la tuya", 38)]):
+            c.set_font_size(sz); e = c.text_extents(t)
+            if i == 0:
+                # «WEB» en pastilla azul claro
+                c.set_font_size(sz); e1 = c.text_extents("Comenta "); e2 = c.text_extents("WEB")
+                x = W / 2 - (e1[4] + e2[4]) / 2
+                c.set_source_rgba(1, 1, 1, op); c.move_to(x, y); c.show_text("Comenta ")
+                rrect(c, x + e1[4] - 14, y - sz * 0.82, e2[4] + 28, sz * 1.05, 14)
+                c.set_source_rgba(0x9C / 255, 0xC8 / 255, 1, op); c.fill()
+                c.set_source_rgba(0x04 / 255, 0x05 / 255, 0x1C / 255, op); c.move_to(x + e1[4], y); c.show_text("WEB")
+            else:
+                c.set_source_rgba(1, 1, 1, op); c.move_to(W / 2 - e[4] / 2, y + 66); c.show_text(t)
+    return cairo_layer(d)
+
+
+def frames():
+    chat0 = chat_frame(0)
+    for i in range(CHAT_FIN):
+        yield chat0
+    for i in range(CHAT_FIN, ZOOM_FIN):
+        yield chat_frame(1, 1 + 0.05 * (i - CHAT_FIN) / (ZOOM_FIN - CHAT_FIN))
+    for p, (web, crop) in enumerate(PLANOS):
+        a, b = CORTES[p], CORTES[p + 1]
+        if p == len(PLANOS) - 1:
+            b += CIERRE
+        for i in range(a, b):
+            f = web_frame(web, crop, (i - a) / (b - a))
+            if p == len(PLANOS) - 1:
+                op = min(1, max(0, (i - a - 6) / 6))
+                if op > 0:
+                    # oscurece un poco el fondo bajo el texto para que se lea
+                    f = over(f, cta_layer(op))
+            yield f
+
+
+if __name__ == "__main__":
+    out = sys.argv[1]
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", out], stdin=subprocess.PIPE)
+    n = 0
+    for f in frames():
+        p.stdin.write(f.tobytes()); n += 1
+    p.stdin.close(); p.wait()
+    print("fotogramas", n, "s", n / FPS)

@@ -14,3 +14,9 @@ Seve prefiere webs inventadas con nivel de estudio en vez de las capturas reales
 2. `python3 ../montaje_v2.py salida.mp4` (ajusta `TOMAS_DIR`).
 
 Pendiente: webs con fotos cuando Seve permita `images.pexels.com` y `images.unsplash.com` en Capacidades.
+
+## v3 (15-12-2026): más lenta y con el chat de R11
+
+- Chat copiado de R11 medida a medida (franja, avatar, burbujas gris y morada #5A3CF3, letra Inter, zoom seco en el fotograma 72), en español.
+- Cada web dura 3 golpes a 123 BPM (unos 1,46 s) en vez de 0,3–0,9 s. Cortes en `webs/cuts.txt` (159, 203, 247… 686). Dura 24,5 s con el cierre.
+- `cd webs && python3 tomas_v3.py`, luego `python3 ../montaje_v3.py salida.mp4`.

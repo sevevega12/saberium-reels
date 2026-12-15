@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#fbfaf8;color:#141414}
+nav .logo{font-weight:700;font-size:22px;letter-spacing:-.03em}
+nav .logo b{color:#ff5a3c}
+nav .cta{background:#ff5a3c;color:#fff}
+.h1{position:absolute;left:56px;top:170px;font-weight:700;font-size:104px;line-height:.93;letter-spacing:-.055em;width:740px}
+.h1 em{font-family:"Instrument Serif";font-weight:400;font-style:italic;letter-spacing:-.02em;color:#ff5a3c}
+.sub{position:absolute;left:58px;top:420px;width:420px;font-size:19px;line-height:1.5;color:#5c5a56}
+.btns{position:absolute;left:56px;top:520px;display:flex;gap:12px}
+.b1{background:#141414;color:#fff;padding:16px 26px;border-radius:999px;font-weight:600}
+.b2{background:#f0ede7;padding:16px 26px;border-radius:999px}
+.panel{position:absolute;left:820px;top:130px;width:560px;height:640px;border-radius:28px;background:#141414;overflow:hidden;color:#fff;padding:34px}
+.panel svg{position:absolute;left:0;top:200px}
+.slots{position:absolute;left:34px;right:34px;bottom:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.slot{border:1px solid #333;border-radius:14px;padding:14px;text-align:center;font-weight:600}
+.slot.on{background:#ff5a3c;border-color:#ff5a3c}
+.slot span{display:block;font-weight:400;font-size:12px;color:#aaa;margin-top:4px}
+.slot.on span{color:#ffe1da}
+.s2{padding:110px 56px;background:#ff5a3c;color:#fff}
+.s2 h2{font-size:92px;letter-spacing:-.055em;line-height:.92;font-weight:700}
+.s2 h2 em{font-family:"Instrument Serif";font-weight:400;font-style:italic;letter-spacing:-.02em}
+.tr{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.tr div{background:#ffffff1f;border-radius:20px;padding:26px;height:280px;position:relative}
+.tr b{position:absolute;bottom:24px;left:26px;font-size:30px;letter-spacing:-.03em}
+</style></head><body><div id="page">
+<section>
+<nav><div class="logo">pulso<b>.</b></div><span>Tratamientos</span><span>Equipo</span><span>Deportistas</span><span>Contacto</span><span class="cta">Pedir cita</span></nav>
+<div class="h1" id="h1">Vuelve a moverte <em>sin dolor.</em></div>
+<div class="sub" id="sub">Fisioterapia en Chamartín. Primera valoración de 45 minutos y un plan que entiendes.</div>
+<div class="btns" id="btns"><span class="b1">Pedir cita</span><span class="b2">Tratamientos</span></div>
+<div class="panel" id="pn"><div class="mono" style="color:#aaa">Hoy · huecos libres</div><div style="font-size:40px;font-weight:700;letter-spacing:-.03em;margin-top:12px">Martes 16</div>
+<svg width="560" height="200" viewBox="0 0 560 200"><path id="ecg" d="M0 120 H140 L160 120 L175 60 L190 170 L205 40 L222 130 L240 120 H340 L355 120 L368 80 L382 150 L396 110 L410 120 H560" fill="none" stroke="#ff5a3c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<div class="slots"><div class="slot" id="a0">10:30<span>Libre</span></div><div class="slot" id="a1">12:00<span>Libre</span></div><div class="slot" id="a2">18:15<span>Libre</span></div></div></div>
+</section>
+<section class="s2"><div class="mono" style="color:#ffe1da">Tratamientos</div><h2 id="h2">Cada lesión,<br><em>su plan.</em></h2>
+<div class="tr"><div><b>Espalda</b></div><div><b>Rodilla</b></div><div><b>Deporte</b></div><div><b>Suelo pélvico</b></div></div></section>
+</div>
+<script src="base.js"></script><script>
+const p=document.getElementById('ecg');const L=p.getTotalLength();p.style.strokeDasharray=L;
+window.frame=t=>{p.style.strokeDashoffset=L*(1-E.inout((t-.2)/1.2));
+  const sel=t>1.4;document.getElementById('a1').className='slot'+(sel?' on':'');document.getElementById('a1').querySelector('span').textContent=sel?'Reservada':'Libre';
+  rise(h1,t,0,.7,40);rise(sub,t,.25);rise(btns,t,.4);rise(pn,t,.15,.8,50);rise(h2,t,0,.6);};
+window.frame(3);
+</script></body></html>

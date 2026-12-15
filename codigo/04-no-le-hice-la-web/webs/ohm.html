@@ -1,0 +1,61 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#0c0d10;color:#f2f0ea}
+#page{position:relative}
+nav{color:#cfcabd}
+nav .logo{color:#fff}
+nav .logo i{width:22px;height:22px;border-radius:50%;background:#f5c542;display:inline-block;box-shadow:0 0 18px #f5c54288}
+nav .cta{background:#f5c542;color:#16130a}
+.hero{background:radial-gradient(1200px 700px at 75% 40%,#1b1d24 0%,#0c0d10 70%)}
+svg.circ{position:absolute;inset:0;width:1440px;height:900px}
+svg.circ path{fill:none;stroke:#f5c542;stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 6px #f5c542aa)}
+svg.circ path.base{stroke:#2a2c33;filter:none}
+svg.circ circle{fill:#0c0d10;stroke:#f5c542;stroke-width:2}
+.h1{position:absolute;left:56px;top:250px;font-weight:600;font-size:112px;line-height:.98;letter-spacing:-.045em;width:820px}
+.h1 em{font-family:"Instrument Serif";font-style:italic;font-weight:400;color:#f5c542;letter-spacing:-.02em}
+.sub{position:absolute;left:58px;top:520px;width:430px;font-size:19px;line-height:1.5;color:#a9a69c}
+.btns{position:absolute;left:56px;top:620px;display:flex;gap:12px}
+.b1{background:#f5c542;color:#16130a;padding:16px 26px;border-radius:999px;font-weight:600}
+.b2{border:1px solid #3a3c44;padding:16px 26px;border-radius:999px;color:#e8e4da}
+.card{position:absolute;right:64px;bottom:80px;width:330px;padding:22px 24px;border-radius:18px;background:#16181d;border:1px solid #2a2c33}
+.card .dot{width:9px;height:9px;border-radius:50%;background:#46d37b;display:inline-block;margin-right:8px}
+.card b{display:block;font-size:22px;margin-top:10px;font-weight:600}
+.card span{color:#8f8c84;font-size:14px}
+.s2{background:#f2f0ea;color:#121212;padding:110px 56px}
+.s2 h2{font-size:64px;letter-spacing:-.04em;font-weight:600;line-height:1}
+.s2 h2 em{font-family:"Instrument Serif";font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
+.it{background:#fff;border-radius:20px;padding:30px;height:330px;position:relative;border:1px solid #e4e0d6}
+.it .n{position:absolute;right:28px;top:26px}
+.it h3{font-size:28px;letter-spacing:-.02em;margin-top:150px;font-weight:600}
+.it p{color:#6b675f;margin-top:10px;line-height:1.45}
+.it .ic{position:absolute;left:30px;top:30px;width:64px;height:64px;border-radius:16px;background:#0c0d10;display:grid;place-items:center}
+.it .ic span{width:20px;height:20px;border-radius:50%;background:#f5c542;box-shadow:0 0 16px #f5c542}
+</style></head><body><div id="page">
+<section class="hero grain">
+<nav><div class="logo"><i></i>Ohm &amp; Roble</div><span>Instalaciones</span><span>Cargadores</span><span>Iluminación</span><span>Contacto</span><span class="cta">Pedir visita</span></nav>
+<svg class="circ" viewBox="0 0 1440 900"></svg>
+<div class="h1" id="h1">Bien cableado,<br><em>a la primera.</em></div>
+<div class="sub" id="sub">Reformas eléctricas, cargadores de coche y luz que se nota en casas de Madrid. Con boletín y garantía.</div>
+<div class="btns" id="btns"><span class="b1">Pedir presupuesto</span><span class="b2">Urgencias 24 h</span></div>
+<div class="card" id="card"><span class="mono" style="color:#8f8c84"><i class="dot"></i>Disponible ahora</span><b>Técnico en tu zona hoy</b><span>Chamberí · Salamanca · Retiro</span></div>
+</section>
+<section class="s2"><div class="mono" style="color:#8a857a">Lo que hacemos</div><h2 id="h2">Tres trabajos.<br><em>Bien hechos.</em></h2>
+<div class="grid"><div class="it"><div class="ic"><span></span></div><span class="n mono">01</span><h3>Reforma completa</h3><p>Cuadro nuevo, circuitos separados y boletín en regla.</p></div>
+<div class="it"><div class="ic"><span></span></div><span class="n mono">02</span><h3>Cargador de coche</h3><p>Instalado en tu garaje en un día, con la potencia justa.</p></div>
+<div class="it"><div class="ic"><span></span></div><span class="n mono">03</span><h3>Iluminación</h3><p>Luz cálida donde vives, luz de trabajo donde la necesitas.</p></div></div></section>
+</div>
+<script src="base.js"></script><script>
+// circuito: trazos en ángulo recto que se encienden
+const svg=document.querySelector('svg.circ');
+const paths=["M760 900 V640 H980 V420 H1180 V200 H1440","M860 900 V720 H1100 V520 H1300 V380 H1440","M700 0 V140 H940 V300 H1120 V460 H1440","M1000 0 V90 H1260 V250 H1440","M640 900 V800 H880 V600 H1020"];
+let html='';paths.forEach(d=>{html+=`<path class="base" d="${d}"/>`});paths.forEach((d,i)=>{html+=`<path class="live" id="p${i}" d="${d}"/>`});
+const nodes=[[980,420],[1180,200],[1100,520],[1300,380],[940,300],[1120,460],[1260,250],[880,600],[1020,600]];
+nodes.forEach((n,i)=>{html+=`<circle id="n${i}" cx="${n[0]}" cy="${n[1]}" r="6"/>`});svg.innerHTML=html;
+const live=[...document.querySelectorAll('path.live')].map(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;return [p,L]});
+window.frame=t=>{
+  live.forEach(([p,L],i)=>{const k=E.inout((t-.1-i*.12)/1.4);p.style.strokeDashoffset=L*(1-k)});
+  nodes.forEach((n,i)=>{const c=document.getElementById('n'+i);const k=E.clamp((t-.6-i*.08)/.3);c.style.fill=k>0.5?'#f5c542':'#0c0d10';c.setAttribute('r',6+3*Math.sin(Math.max(0,t-.6-i*.08)*6)*k*.5)});
+  rise(h1,t,0,.7,40);rise(sub,t,.25);rise(btns,t,.4);rise(card,t,.55);rise(h2,t,0,.6);
+};
+window.frame(3);
+</script></body></html>

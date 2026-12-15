@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#e9f1f7;color:#06223d;font-family:"Space Grotesk"}
+nav{font-family:"Space Grotesk"}
+nav .logo{font-weight:700;font-size:22px}
+nav .cta{background:#06223d;color:#fff}
+.hero{background:linear-gradient(180deg,#e9f1f7 0%,#d3e5f2 100%)}
+canvas{position:absolute;left:0;bottom:0}
+.h1{position:absolute;left:56px;top:190px;font-weight:700;font-size:128px;line-height:.92;letter-spacing:-.05em;width:900px}
+.h1 em{font-style:normal;color:#1f7ae0}
+.sub{position:absolute;left:58px;top:450px;width:460px;font-size:20px;line-height:1.45;color:#3b5a75}
+.btns{position:absolute;left:56px;top:560px;display:flex;gap:12px}
+.b1{background:#1f7ae0;color:#fff;padding:17px 28px;border-radius:14px;font-weight:700}
+.b2{background:#fff;padding:17px 28px;border-radius:14px;font-weight:500}
+.time{position:absolute;right:70px;top:200px;width:300px;background:#ffffffcc;backdrop-filter:blur(8px);border-radius:20px;padding:24px}
+.time b{font-size:60px;letter-spacing:-.04em;display:block;line-height:1;margin-top:8px}
+.time span{color:#3b5a75}
+.s2{background:#06223d;color:#e9f1f7;padding:110px 56px}
+.s2 h2{font-size:76px;letter-spacing:-.05em;line-height:.95;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:70px}
+.st{border-top:2px solid #1f7ae0;padding-top:24px}
+.st b{font-size:58px;color:#1f7ae0;font-weight:700;letter-spacing:-.04em}
+.st h3{font-size:30px;margin-top:20px;letter-spacing:-.02em}
+.st p{color:#9fb6cc;margin-top:10px;font-size:18px;line-height:1.45}
+</style></head><body><div id="page">
+<section class="hero">
+<nav><div class="logo">caudal°</div><span>Averías</span><span>Reformas de baño</span><span>Calderas</span><span>Zonas</span><span class="cta">Llamar ahora</span></nav>
+<canvas id="cv" width="1440" height="420"></canvas>
+<div class="h1" id="h1">Sin goteos.<br><em>Sin esperas.</em></div>
+<div class="sub" id="sub">Fontaneros en Madrid con hora de llegada cerrada. Te avisamos 15 minutos antes.</div>
+<div class="btns" id="btns"><span class="b1">Pedir fontanero</span><span class="b2">Ver precios</span></div>
+<div class="time" id="tm"><span class="mono">Llegada estimada</span><b id="mins">40 min</b><span>Técnico saliendo desde Arganzuela</span></div>
+</section>
+<section class="s2"><div class="mono" style="color:#6f8fae">Cómo trabajamos</div><h2 id="h2">Tres pasos.<br>Ni uno más.</h2>
+<div class="steps"><div class="st"><b>01</b><h3>Nos escribes</h3><p>Por WhatsApp o desde la web, con una foto de la avería.</p></div>
+<div class="st"><b>02</b><h3>Te damos hora</h3><p>Hora cerrada y precio antes de ir. Sin sorpresas.</p></div>
+<div class="st"><b>03</b><h3>Lo dejamos seco</h3><p>Arreglado, limpio y con garantía por escrito.</p></div></div></section>
+</div>
+<script src="base.js"></script><script>
+const cv=document.getElementById('cv'),c=cv.getContext('2d');
+function waves(t){c.clearRect(0,0,1440,420);
+  const L=[["#1f7ae055",30,.006,1.1,250],["#1f7ae088",24,.008,-.8,290],["#06223d",18,.01,1.6,330]];
+  L.forEach(([col,a,f,s,y0])=>{c.beginPath();c.moveTo(0,420);for(let x=0;x<=1440;x+=8){c.lineTo(x,y0+Math.sin(x*f+t*s*2)*a+Math.sin(x*f*2.3-t*s)*a*.35)}c.lineTo(1440,420);c.closePath();c.fillStyle=col;c.fill()});}
+window.frame=t=>{waves(t);rise(h1,t,0,.7,40);rise(sub,t,.25);rise(btns,t,.4);rise(tm,t,.55);rise(h2,t,0,.6);
+  mins.textContent=Math.max(38,Math.round(lerp(52,38,E.out((t-.5)/1.5))))+" min";};
+window.frame(3);
+</script></body></html>

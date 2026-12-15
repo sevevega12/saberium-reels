@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#140d09;color:#f3e6d6}
+nav{color:#c9b39b}
+nav .logo{font-family:"Fraunces";font-size:28px;color:#f3e6d6;font-weight:600;letter-spacing:-.02em}
+nav .cta{background:#e8692c;color:#140d09}
+.hero{background:radial-gradient(900px 600px at 70% 110%,#7a2d10 0%,#3a170b 40%,#140d09 75%)}
+canvas{position:absolute;inset:0}
+.h1{position:absolute;left:0;right:0;top:250px;text-align:center;font-family:"Fraunces";font-weight:500;font-size:140px;line-height:.92;letter-spacing:-.04em}
+.h1 em{font-style:italic;font-weight:400;color:#f39a5a}
+.sub{position:absolute;left:0;right:0;top:560px;text-align:center;font-size:19px;color:#c9b39b}
+.btns{position:absolute;left:0;right:0;top:630px;display:flex;justify-content:center;gap:12px}
+.b1{background:#f3e6d6;color:#140d09;padding:16px 28px;border-radius:999px;font-weight:600}
+.b2{border:1px solid #5a4436;padding:16px 28px;border-radius:999px}
+.s2{background:#f3e6d6;color:#140d09;padding:100px 120px}
+.s2 h2{font-family:"Fraunces";font-size:84px;letter-spacing:-.04em;font-weight:500;text-align:center}
+.s2 h2 em{font-style:italic;font-weight:400;color:#b4461a}
+.menu{margin-top:60px;columns:2;column-gap:80px}
+.dish{display:flex;align-items:baseline;gap:12px;padding:20px 0;border-bottom:1px solid #d8c6b0;break-inside:avoid}
+.dish b{font-family:"Fraunces";font-size:30px;font-weight:500}
+.dish span{flex:1;border-bottom:1px dotted #b8a48c;transform:translateY(-6px)}
+.dish i{font-style:normal;color:#7a6a58}
+</style></head><body><div id="page">
+<section class="hero">
+<nav><div class="logo">Brasa Lenta</div><span>La carta</span><span>Bodega</span><span>Eventos</span><span>Dónde estamos</span><span class="cta">Reservar mesa</span></nav>
+<canvas id="cv" width="1440" height="900"></canvas>
+<div class="h1" id="h1">Fuego lento,<br><em>mesa larga.</em></div>
+<div class="sub" id="sub">Asador de carbón de encina en el centro de Madrid. Abierto de martes a domingo.</div>
+<div class="btns" id="btns"><span class="b1">Reservar mesa</span><span class="b2">Ver la carta</span></div>
+</section>
+<section class="s2"><div class="mono" style="color:#8a7660;text-align:center">De la parrilla</div><h2 id="h2">Lo que sale <em>del fuego.</em></h2>
+<div class="menu"><div class="dish"><b>Chuletón madurado</b><span></span><i>para compartir</i></div><div class="dish"><b>Pulpo a la brasa</b><span></span><i>con patata</i></div><div class="dish"><b>Verduras de temporada</b><span></span><i>al carbón</i></div>
+<div class="dish"><b>Pluma ibérica</b><span></span><i>con mojo</i></div><div class="dish"><b>Lubina entera</b><span></span><i>a la sal</i></div><div class="dish"><b>Torrija</b><span></span><i>helado de leche</i></div></div></section>
+</div>
+<script src="base.js"></script><script>
+const cv=document.getElementById('cv'),c=cv.getContext('2d');
+function rnd(i){const x=Math.sin(i*127.1)*43758.5453;return x-Math.floor(x)}
+function embers(t){c.clearRect(0,0,1440,900);
+  for(let i=0;i<140;i++){const sp=40+rnd(i)*90,life=900/sp,ph=(t+rnd(i+9)*life)%life;const y=900-ph*sp;const x=rnd(i+3)*1440+Math.sin(ph*1.5+i)*25;
+    const a=Math.max(0,1-ph/life)*(.4+rnd(i+5)*.6);const r=1+rnd(i+7)*2.6;
+    c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=`rgba(255,${120+rnd(i+1)*90|0},40,${a})`;c.shadowColor='#ff7a2a';c.shadowBlur=10;c.fill();}}
+window.frame=t=>{embers(t+4);rise(h1,t,0,.8,40);rise(sub,t,.3);rise(btns,t,.45);rise(h2,t,0,.6);};
+window.frame(3);
+</script></body></html>

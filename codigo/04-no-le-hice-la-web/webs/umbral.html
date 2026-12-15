@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#f4f1ea;color:#17302a}
+nav .logo{font-family:"DM Serif Display";font-weight:400;font-size:26px}
+nav .cta{background:#17302a;color:#f4f1ea}
+.h1{position:absolute;left:56px;top:190px;font-family:"DM Serif Display";font-size:92px;line-height:.98;letter-spacing:-.02em;width:640px}
+.h1 em{font-style:italic;color:#c0743f}
+.sub{position:absolute;left:58px;top:510px;width:420px;font-size:19px;line-height:1.5;color:#4e5f59}
+.search{position:absolute;left:56px;top:620px;width:560px;height:68px;border-radius:999px;background:#fff;display:flex;align-items:center;padding:0 8px 0 28px;box-shadow:0 10px 30px #17302a14;color:#7b8a84}
+.search b{margin-left:auto;background:#17302a;color:#fff;border-radius:999px;padding:14px 22px;font-weight:600}
+.plan{position:absolute;left:720px;top:110px;width:660px;height:700px;background:#17302a;border-radius:26px;overflow:hidden}
+.plan svg{position:absolute;inset:0}
+.plan .lbl{position:absolute;font-family:"JetBrains Mono";font-size:11px;letter-spacing:.08em;color:#a9c5bb;text-transform:uppercase}
+.chip{position:absolute;left:40px;bottom:36px;background:#f4f1ea;color:#17302a;border-radius:14px;padding:14px 18px;font-weight:600}
+.chip span{display:block;font-weight:400;color:#6b7a74;font-size:13px;margin-top:3px}
+.s2{padding:100px 56px}
+.s2 h2{font-family:"DM Serif Display";font-size:84px;line-height:1;letter-spacing:-.02em}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:60px}
+.home{background:#fff;border-radius:22px;padding:18px;height:420px}
+.home .im{height:250px;border-radius:14px;position:relative;overflow:hidden}
+.home h3{font-size:24px;margin-top:20px;letter-spacing:-.02em;font-weight:600}
+.home p{color:#6b7a74;margin-top:6px}
+</style></head><body><div id="page">
+<section class="grain">
+<nav><div class="logo">Umbral</div><span>Comprar</span><span>Alquilar</span><span>Vender</span><span>Nosotros</span><span class="cta">Valora tu piso</span></nav>
+<div class="h1" id="h1">Tu próxima casa <em>empieza</em> aquí.</div>
+<div class="sub" id="sub">Pisos seleccionados en el centro de Madrid. Visitas en 24 horas y planos de cada vivienda.</div>
+<div class="search" id="se">Barrio, calle o referencia<b>Buscar</b></div>
+<div class="plan" id="plan"><svg viewBox="0 0 660 700"></svg>
+<div class="lbl" style="left:110px;top:150px" id="l0">Salón · 32 m²</div><div class="lbl" style="left:420px;top:150px" id="l1">Cocina</div>
+<div class="lbl" style="left:110px;top:430px" id="l2">Dormitorio</div><div class="lbl" style="left:400px;top:430px" id="l3">Terraza</div>
+<div class="chip" id="chip">Ático en Chamberí<span>3 dormitorios · terraza · luz de mañana</span></div></div>
+</section>
+<section class="s2"><div class="mono" style="color:#7b8a84">Destacados</div><h2 id="h2">Elegidos uno a uno.</h2>
+<div class="list">
+<div class="home"><div class="im" style="background:linear-gradient(160deg,#d9c7a8,#a8865c)"></div><h3>Ático en Chamberí</h3><p>3 dormitorios · terraza</p></div>
+<div class="home"><div class="im" style="background:linear-gradient(160deg,#b9c8c0,#58776b)"></div><h3>Piso en Retiro</h3><p>2 dormitorios · balcón</p></div>
+<div class="home"><div class="im" style="background:linear-gradient(160deg,#e6d2c3,#c0743f)"></div><h3>Estudio en Malasaña</h3><p>Reformado · exterior</p></div></div></section>
+</div>
+<script src="base.js"></script><script>
+const svg=document.querySelector('.plan svg');
+const walls=["M80 100 H580 V600 H80 Z","M80 380 H580","M360 100 V380","M330 380 V600","M200 380 V420","M460 380 V420","M80 240 H120","M360 220 H330"];
+svg.innerHTML=`<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#24433b" stroke-width="1"/></pattern></defs><rect width="660" height="700" fill="url(#g)"/>`+walls.map((d,i)=>`<path id="w${i}" d="${d}" fill="none" stroke="#e9e1cf" stroke-width="${i==0?7:4}" stroke-linecap="square"/>`).join('')+`<path id="sun" d="M580 600 L380 400" stroke="#c0743f" stroke-width="2" stroke-dasharray="6 8" fill="none"/>`;
+const W=walls.map((d,i)=>{const p=document.getElementById('w'+i);const L=p.getTotalLength();p.style.strokeDasharray=L;return [p,L]});
+window.frame=t=>{
+  W.forEach(([p,L],i)=>{p.style.strokeDashoffset=L*(1-E.inout((t-.1-i*.1)/1.1))});
+  [0,1,2,3].forEach(i=>rise(document.getElementById('l'+i),t,.9+i*.1,.4,10));
+  rise(chip,t,1.2,.5);rise(h1,t,0,.7,40);rise(sub,t,.25);rise(se,t,.4);rise(h2,t,0,.6);
+  document.getElementById('sun').style.opacity=E.clamp((t-1.3)/.5);
+};
+window.frame(3);
+</script></body></html>

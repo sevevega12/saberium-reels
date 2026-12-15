@@ -21,13 +21,13 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 - **Ritmo:** un vídeo al día. Nunca más de uno.
 - **Duración: de 28 a 35 segundos.** La voz tiene de 70 a 85 palabras contando la frase de cierre. Cinco frases como máximo: gancho, problema, consecuencia, solución y cierre. Lo que puede contar la imagen no lo dice la voz.
 - **Excepción: vídeos cortos de 6 a 10 segundos** (Seve, 14 de diciembre de 2026). Sin voz, con música y texto en pantalla: un clip «a punto de» que se corta y tarjetas de texto al ritmo (R05 y R06), o palabras sueltas al ritmo (R08). Las referencias están en `claude/analisis-videos-referencia.md`. Siguen las reglas de Saberium (apartado 11) y la frase de cierre.
-- **Los vídeos se publican sin que Seve los apruebe** (decidido por Seve el 1 de diciembre de 2026). Seve aprueba los guiones de la semana; cada vídeo montado pasa solo a «vídeo aprobado» si el control automático no da errores y se publica en su fecha a las 14:00. Se le sigue enviando por si quiere pararlo.
+- **Los vídeos se publican sin que Seve los apruebe** (decidido por Seve el 1 de diciembre de 2026). Seve aprueba los guiones de la semana; cada vídeo montado pasa solo a «vídeo aprobado» si el control automático no da errores y se publica en su fecha a las 9:50. Se le sigue enviando por si quiere pararlo.
 - **Voz:** de mujer, «Sofia - Natural Conversations» de ElevenLabs, el guion entero en un solo MP3. Hace falta un plan de pago (Starter o superior): el gratuito no tiene licencia comercial. Las voces de Higgsfield quedaron descartadas porque sonaban a traducción. Nadie sale en cámara. No se imita la voz de ninguna persona real.
 - **Cierre:** «Comenta WEB y te enseñamos gratis cómo quedaría la tuya». Siempre la misma frase, literal, dicha y escrita.
 - **Tono:** adulto y serio. Nada infantil: sin objetos con cara, sin colores ni rayos de cómic. Los fondos nunca están vacíos; tienen profundidad.
 - **Modelos:** Fable 5.2 escribe los guiones. Opus 5.5 monta los vídeos.
 - **Una sola capa:** la sesión que monta el vídeo lo hace ella misma, sin lanzar ni vigilar agentes.
-- **Menos repaso:** un borrador en baja resolución, una revisión y el render final.
+- **Repaso con examen (15 de diciembre de 2026):** un borrador en baja resolución, hasta tres rondas de corrección con `docs/calidad.md` y el render final.
 - **Repositorio público** `sevevega12/saberium-reels`: motor, código, voces y vídeos. Seve lo decidió sabiendo que cualquiera puede verlo.
 - **Publica Claude** con de 3 a 5 hashtags concretos. **Descripción (Seve, 15 de diciembre de 2026): más larga que una sola pregunta.** Modelo aprobado: una primera línea que engancha con el vídeo (puede llevar un emoji), dos o tres frases que explican qué gana el dueño con una buena web, una pregunta al lector, la frase de cierre «Comenta WEB y te enseñamos gratis cómo quedaría la tuya» y los hashtags. Ejemplo (C02):
 
@@ -58,15 +58,19 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 - **Regla del dolor real (Seve, 30 de noviembre):** cada gancho presenta un problema real de verdad, que le duela a alguien que tiene una empresa y necesita una web, sea para mejorarla o para construirla: clientes, reservas, llamadas o dinero que pierde hoy. Antes de escribir un guion, responder en una frase «¿qué pierde el dueño por esto?»; si la respuesta es un detalle estético o técnico que no le cuesta nada, el guion se descarta.
 - **Reglas de guion aprendidas:** la primera frase tiene sujeto claro («Alguien abrió tu web», no «Abrió tu web»). El orden de lo que se cuenta tiene que cuadrar en el tiempo.
 
-## 4. Cómo se trabaja (desde el 19 de noviembre)
+## 4. Cómo se trabaja (desde el 15 de diciembre de 2026)
 
-Tres tareas programadas, sin agente jefe ni subagentes. Se pasan el trabajo por el repositorio: `registro.md`, las carpetas `videos/NN-nombre/` y los MP4 de `reels/`.
+Tres tareas programadas, sin subagentes. Su texto exacto está en `docs/tareas.md`. Se pasan el trabajo por el repositorio: `registro.md`, `docs/calidad.md`, las carpetas `videos/NN-nombre/` y los MP4 de `reels/`. El chat jefe del proyecto las dirige.
 
-1. **Estrategia y guiones, los lunes a las 9:12.** Lee las estadísticas de Instagram, compara los vídeos a la misma edad y escribe los 7 guiones de la semana (de martes a lunes). Al menos uno usa un formato prestado de otro nicho (apartado 9) y en la semana se reparten las tres E de valor (apartado 8). Crea sus carpetas con `guion.txt` y `notas.md`, añade las filas al Registro con estado «guion pendiente» y deja el resumen en `semanas/AAAA-MM-DD.md`.
-2. **Producción, cada día a las 10:10.** Coge el guion aprobado con la fecha de publicación más cercana, consigue la voz, monta el vídeo con el motor y lo sube a `reels/`. Estado «vídeo aprobado» si el control automático no da errores; «vídeo pendiente» solo si los da.
-3. **Publicación, cada día a las 14:00.** Si el vídeo del día está en «vídeo aprobado», lo publica con Windsor, lo apunta en el Registro y pasa a «publicado». Si no está aprobado, no hace nada y avisa.
+**Días:** lunes, miércoles, viernes y domingo se publica un vídeo automático. Martes, jueves y sábado son para los que sube Seve.
 
-**Estados del Registro:** guion pendiente → guion aprobado → vídeo pendiente → vídeo aprobado → publicado. También: rechazado, aplazado, falta voz. Desde el 1 de diciembre todo guion aprobado se trata como «guion aprobado · sin revisión»: la tarea de producción lo pasa directamente a «vídeo aprobado» cuando el control automático no da errores (se le sigue enviando por si quiere pararlo antes de las 14:00).
+1. **Ideas y guiones, los domingos a las 18:20.** Lee las métricas, busca referencias en Instagram desde el ordenador de Seve (solo mirar) y escribe 4 guiones: dos historias y dos réplicas adaptadas.
+2. **Producción, cada noche a las 2:10.** Monta el siguiente vídeo con guion aprobado y voz, y le pasa el examen de `docs/calidad.md`. Si lo supera y el control no da errores, queda en «vídeo aprobado».
+3. **Publicación, cada día a las 9:50.** Publica con Windsor el vídeo automático de ese día si está en «vídeo aprobado», y avisa a Seve de los comentarios nuevos.
+
+**Cada vídeo, mejor que el anterior (Seve, 15 de diciembre de 2026):** las normas, el examen y el diario de mejoras están en `docs/calidad.md`.
+
+**Estados del Registro:** guion pendiente → guion aprobado → vídeo pendiente → vídeo aprobado → publicado. También: rechazado, aplazado, falta voz. Desde el 1 de diciembre todo guion aprobado se trata como «guion aprobado · sin revisión»: la tarea de producción lo pasa directamente a «vídeo aprobado» cuando el control automático no da errores (se le sigue enviando por si quiere pararlo antes de las 9:50).
 
 **Cómo aprueba Seve:** lo dice en cualquier chat del proyecto («apruebo los guiones», «apruebo el 05», «el 07 cámbialo así…»). Ese chat cambia el estado en `registro.md` y lo sube al repositorio. Si Seve pide cambios en un guion, el chat edita `guion.txt` y deja el estado en «guion aprobado» cuando Seve lo confirme. Si pide cambios en un vídeo, el chat vuelve a montarlo con el motor.
 

@@ -1,0 +1,50 @@
+# Calidad: cada vídeo, mejor que el anterior
+
+Regla de Seve (15 de diciembre de 2026): cada vídeo tiene que superar al anterior en calidad y en todo lo demás. Este archivo es la memoria de esa mejora. Lo lee la tarea de guiones antes de escribir y la de producción antes de montar, y las dos apuntan aquí lo aprendido.
+
+## Lo que dicen los datos (25 reels, a 15 de diciembre de 2026)
+
+| Vídeo | Visitas | Tiempo medio | Cómo abre |
+|---|---|---|---|
+| 10 · número a mano | 1.252 | 13,0 s | Una mano enorme sobre fondo oscuro, y un bolígrafo escribiendo un número |
+| 15 · «No seguro» | 1.179 | 13,4 s | Un candado dorado abierto, enorme, balanceándose, y dos palabras: «No seguro» |
+| 04 · tres llamadas | 382 | 9,4 s | Un móvil boca abajo y un contador de llamadas que sube |
+| 08 · la receta | 20 | 3,2 s | Un móvil con una web gris llena de letra pequeña |
+| 17 · gris claro | 25 | 3,5 s | Una tabla de letras con un panel encima que la tapa |
+| 14 · carta en PDF | 18 | 4,0 s | Un móvil con una carta llena de letra pequeña y un panel encima |
+
+Son pocos vídeos, así que es una pista y no una ley. Se revisa cada domingo con datos nuevos.
+
+## Normas que salen de ahí
+
+1. **Un solo objeto, grande y en el centro,** con mucho contraste con el fondo. Se reconoce en miniatura, sin leer nada.
+2. **Algo está pasando ya en el primer fotograma:** se escribe, cae, gira, se abre.
+3. **Nunca abrir con una pantalla o un papel lleno de texto pequeño.** Si el tema es una web, se enseña un solo elemento de ella, gigante.
+4. **Nada se pisa:** ni paneles encima de texto, ni subtítulos encima del objeto o de otro texto.
+5. **El objeto del principio sigue vivo hasta el final** y se transforma; no se abandona a los 3 segundos.
+6. **Dos o tres palabras en pantalla en el primer segundo,** no una frase entera.
+
+## Examen antes de entregar
+
+Se puntúa de 1 a 5, mirando los fotogramas a tamaño real y no solo la hoja. Todo tiene que llegar a 4, y la suma tiene que superar o igualar la del vídeo anterior. Se puntúa con dureza: un 5 es nivel de estudio profesional.
+
+| Criterio | Pregunta |
+|---|---|
+| Gancho | ¿Se entiende parado y en miniatura? ¿Abre una pregunta? |
+| Objeto | ¿Tiene material, luz, sombra y peso, o parece un icono? |
+| Movimiento | ¿Acelera y frena con naturalidad? ¿Hay movimiento secundario y profundidad? |
+| Transiciones | ¿Cada escena se convierte en la siguiente? |
+| Composición | ¿Hay jerarquía clara, sin huecos muertos ni cosas pisadas? |
+| Texto | ¿Se lee a la primera en un móvil? |
+| Mensaje | ¿El dueño de un negocio se reconoce y sabe qué hacer? |
+| Originalidad | ¿Es distinto de los tres anteriores? |
+
+Hasta tres rondas de corrección. Si a la tercera algo no llega a 4, el vídeo no se aprueba solo: queda en «vídeo pendiente» y se le explica a Seve.
+
+## Diario de mejoras
+
+Una fila por vídeo. «Mejora nueva» es algo concreto que el vídeo anterior no hacía. «Punto flojo» es lo primero que tiene que arreglar el siguiente.
+
+| Vídeo | Fecha | Nota (sobre 40) | Mejora nueva | Punto flojo para el siguiente |
+|---|---|---|---|---|
+| Punto de partida | 2026-12-15 | — | — | Paneles que pisan texto (14, 17), subtítulos encima del objeto (08, 14) y tercio de arriba vacío |

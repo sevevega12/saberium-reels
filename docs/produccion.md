@@ -16,7 +16,7 @@ Hay dos copias idénticas: `claude/prompt-maestro-reel.md` en el proyecto y `doc
 2. **Guion gráfico en `notas.md`:** un plano por idea, con su ancla en la voz (`W(línea,'palabra')`). Escribe qué se ve en el primer fotograma, qué número sube o baja, qué forma se convierte en otra y cómo se enlaza cada escena con la siguiente.
 3. **Escribe `escenas.js` y `escenas.css`.** Todo movimiento cuelga de una palabra de la voz. El vídeo va sin música: solo la voz (Seve, 15-12-2026). Todo texto propio lleva la clase `txt`.
 4. **Borrador:** `python3 motor/build.py videos/NN-nombre borrador`. Mira `out/hoja.jpg` y saca fotogramas sueltos de los momentos clave con `motor/render.py ... stills`.
-5. **Una revisión, como directora creativa:** legibilidad, huecos vacíos en el encuadre, pantallas en blanco, transiciones flojas, subtítulos tapando lo importante, cualquier cosa que parezca plantilla o dibujo infantil, y si se parece a un vídeo anterior del Registro. Corrige.
+5. **Hasta tres revisiones, como directora creativa, con el examen de `docs/calidad.md`:** legibilidad, huecos vacíos en el encuadre, pantallas en blanco, transiciones flojas, subtítulos tapando lo importante, cualquier cosa que parezca plantilla o dibujo infantil, y si se parece a un vídeo anterior del Registro. Corrige.
 6. **Render final:** `python3 motor/build.py videos/NN-nombre final`. Si el control da un error, arréglalo y repite. No se entrega un vídeo con errores.
 7. **Entrega:** copia `out/reel.mp4` a `reels/AAAA-MM-DD-nombre.mp4` (la fecha es la de publicación), sube la carpeta del vídeo y el MP4 al repositorio y apunta en `registro.md` la carpeta, el enlace directo y el estado «vídeo pendiente».
 
@@ -41,4 +41,4 @@ Hay dos copias idénticas: `claude/prompt-maestro-reel.md` en el proyecto y `doc
 - Usar o imitar la web, el logo o la interfaz de un negocio o una aplicación real. La web «mala» es genérica e inventada.
 - Inventar clientes, reseñas, cifras o resultados; prometer ventas o posiciones en Google; dar precios.
 - Generar otra voz, cambiar su velocidad o su tono, o reordenar sus palabras.
-- Publicar o gastar créditos de pago. Publicar es trabajo de la tarea de las 14:00, y solo con el vídeo aprobado.
+- Publicar o gastar créditos de pago. Publicar es trabajo de la tarea de las 9:50, y solo con el vídeo aprobado.

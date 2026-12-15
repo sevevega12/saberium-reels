@@ -1,0 +1,24 @@
+# 22 · Los que pintan pistas (réplica adaptada)
+
+- **Estado:** guion pendiente de que Seve lo apruebe y grabe la voz. Vídeo sin empezar.
+- **Referencia:** vídeo que pasó Seve el 15-12-2026 (22 s, español). Archivo snapgram mihw0taiyyye. No se usan sus imágenes.
+- **Estructura de la referencia:** 0–7,4 s tres planos de gente pintando pistas (roja, turquesa a los 3,5 s, amarilla a los 5,8 s) con una palabra cada vez sobre una franja negra; 7,4 s corte a negro y «IGUAL QUE TÚ»; 8,5–13 s el texto se acumula línea a línea sobre un chico trabajando de noche; 14–17,5 s «RECUERDA / NO ES UN RIESGO…»; 20 s «EMPIEZA HOY» y fundido a negro.
+- **Por qué funciona:** la pregunta obliga a quedarse, la imagen hipnotiza y el corte a negro cambia el «ellos» por «tú».
+- **Qué cambia:** aquí la pregunta sí se responde (la referencia la deja a medias) y el golpe es la web que siempre se deja para luego.
+- **Problema:** la web se aplaza año tras año y quien busca el negocio no encuentra nada · **Solución:** empezar hoy, con la propuesta gratis
+- **Gancho:** tensión visual · **Cuerpo:** historia con giro a negro · **E de valor:** emocionar
+- **Objeto:** rodillo que cierra el círculo de pintura · **Mundo visual:** pista deportiva recién pintada, vista desde arriba
+
+## Idea de montaje
+Vista desde arriba: sombrero, brazos, rodillo y la pintura cerrándose alrededor de los pies. Corte a negro en «Con tu web». Si Seve permite pexels.com en Capacidades, se puede usar un clip real con licencia.
+
+## Para Instagram
+Parece que no tienen salida. Y siempre la tienen. 🎨
+
+Con la web pasa al revés: se deja para el mes que viene, y mientras tanto la gente te busca y no encuentra nada. Una web clara dice qué haces, dónde estás y cómo escribirte, también cuando tienes el local cerrado.
+
+¿Cuánto llevas diciendo que la vas a hacer?
+
+Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
+
+#diseñoweb #paginaweb #negocioslocales #emprendedores #saberium

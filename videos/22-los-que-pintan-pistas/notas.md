@@ -35,3 +35,8 @@ Seve rechazó la primera parte montada (una sola escena del portátil: «mala ca
 - Duran 23,6 s y van sin sonido. Los tiempos están en la lista `E` de `monta.py`: se ajustan cuando Seve pase la voz.
 - El gancho es la grabación que pasó Seve, sin sonido (decisión suya). No se sube a este repositorio público.
 - Render: 720×1280, 6 muestras y limpieza de ruido en modo rápido, unos 8–10 s por fotograma.
+
+## Con voz (16-12-2026)
+- Seve subió la voz (los dos MP3 eran el mismo archivo). Va en las dos versiones; las dos duran 24,4 s.
+- `montaje/alinea.py` saca el tiempo de cada palabra comparando la voz con una sintética (espeak + DTW); sirve para cualquier vídeo con voz. Resultado en `pal.json`.
+- Seve quiere publicar las dos, una primero y otra después, para comparar. Fechas propuestas, sin confirmar: 3D el sábado 19, negro el sábado 26. Los MP4 no están en el repositorio: llevan el gancho de la referencia.

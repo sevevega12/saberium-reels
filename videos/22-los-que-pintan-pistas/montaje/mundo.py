@@ -186,8 +186,8 @@ if ESC in '78':  # la ciudad de noche: todos tienen su marca menos tu
     def paso(t):
         if noche:
             em(vi,0);em(ro,.0)
-            for i,(e,z,_) in enumerate(PI): k=mu(.02+i*.028,.32,t,2.2); e.scale=(1.5*max(.001,k),)*3; e.location.z=z+(1-k)*1.2
-            u=io(0,1.9,t); camara((2.5-2.3*u,-13.5+4.6*u,10.5-6.6*u),(0,1.6-1.4*u,.9+1.9*u),33)
+            for i,(e,z,_) in enumerate(PI): k=mu(.02+i*.021,.30,t,2.2); e.scale=(1.5*max(.001,k),)*3; e.location.z=z+(1-k)*1.2
+            u=io(-.1,1.5,t); camara((2.5-2.3*u,-13.5+4.6*u,10.5-6.6*u),(0,1.6-1.4*u,.9+1.9*u),33)
         else:
             f=1 if t>.5 else (.0 if t<.16 else (1 if int(t*24)%2 else .25)); em(vi,3.6*f);em(ro,3.2*f); PL.energy=170*f
             k=mu(.28,.5,t,1.9); GP.location=(0,-.1,2.25+(1-k)*5+.06*math.sin(t*3)); GP.scale=(2.0*max(.001,min(1,(t-.2)*8)),)*3; GP.rotation_euler=(0,0,math.radians(20*math.sin(t*1.3)))

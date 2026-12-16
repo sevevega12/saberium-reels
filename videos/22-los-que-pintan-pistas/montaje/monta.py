@@ -7,16 +7,32 @@ io=lambda a,b,t:(lambda k:k*k*(3-2*k))(min(1,max(0,(t-a)/(b-a))))
 ex=lambda a,b,t:(lambda k:1-(1-k)**4)(min(1,max(0,(t-a)/(b-a))))
 BL,NV,CL=(255,255,255),(8,12,60),(156,200,255)
 # escena, inicio, lineas (palabra, segundo dentro de la escena; * = palabra en pastilla), tamaño, y centro, color
-E=[(1,0.0,1.5,['IGUAL@0 QUE@.12','TU@.28 *NEGOCIO@.38'],100,500,BL),
- (2,1.5,3.0,['TE@0 DA@.1 *PEREZA@.2','HACER@.55 LA@.68 WEB@.76'],92,500,BL),
- (3,3.0,5.4,['ASÍ@0 QUE@.12 SIGUES@.24','EN@.75 EL@.85 MISMO@.95','*SITIO@1.2'],84,478,BL),
- (4,5.4,6.3,[],0,0,BL),
- (5,6.3,7.8,['EL@0 RIESGO@.1','*NO@.4 ES@.52 HACERLA@.62'],90,505,NV),
- (6,7.8,9.2,['ES@0 QUE@.1 HOY@.2','TE@.42 *BUSQUEN@.52'],90,470,NV),
- (7,9.2,11.2,['Y@0 NO@.1','ENCUENTREN@.22 *NADA@.7'],88,480,BL),
- (8,11.2,15.8,['EMPIEZA@.05','*HOY@.3'],124,520,BL)]
-EB={1:['IGUAL@0 QUE@.12','TU@.28','*NEGOCIO@.38'],2:['TE@0 DA@.1','*PEREZA@.2','HACER@.55','LA@.68 WEB@.76'],3:['ASÍ@0 QUE@.12','SIGUES@.24','EN@.75 EL@.85','MISMO@.95','*SITIO@1.2'],4:['*RECUERDA@0'],5:['EL@0 RIESGO@.1','*NO@.4 ES@.52','HACERLA@.62'],6:['ES@0 QUE@.1','HOY@.2 TE@.42','*BUSQUEN@.52'],7:['Y@0 NO@.1','ENCUENTREN@.22','*NADA@.7'],8:['EMPIEZA@.05','*HOY@.3']}
-CTA=12.9; DUR=15.8
+import json
+PAL=json.load(open(A+'/pal.json')); FIX={27:8.53,17:5.12}      # comienzos corregidos con los silencios medidos
+AIRE=[(0,0),(6.8,.30),(17.34,.75),(18.17,1.10)]                 # aire metido solo dentro de silencios
+off=lambda t:[o for a,o in AIRE if t>=a][-1]
+VZ=[(w,(lambda q:q+off(q))(FIX.get(n,t))) for n,(w,t) in enumerate(PAL)]
+GA=VZ[23][1]-.06
+def ini(w,n=0): return [t for q,t in VZ if q==w][n]
+CO=[GA,ini('Te')-.07,ini('así')-.04,ini('Recuerda:')-.06,ini('el',2)-.06,ini('Es')-.06,ini('y')-.06,ini('Empieza')-.06]
+CTA=ini('Comenta')-.05; DUR=24.4
+# escena, segundo de la escena en el que se entra, lineas opcion A, lineas opcion B, tamaño, y, color. Cada palabra coge su tiempo de la voz, en orden
+DEF=[(1,.15,'IGUAL QUE/TU *NEGOCIO','IGUAL QUE/TU/*NEGOCIO',100,500,BL),
+ (2,.24,'TE DA *PEREZA/HACER LA WEB','TE DA/*PEREZA/HACER/LA WEB',92,500,BL),
+ (3,.15,'ASÍ QUE SIGUES/EN EL MISMO/*SITIO','ASÍ QUE/SIGUES/EN EL/MISMO/*SITIO',84,478,BL),
+ (4,0,'','*RECUERDA',0,0,BL),
+ (5,0,'EL RIESGO/*NO ES HACERLA','EL RIESGO/*NO ES/HACERLA',90,505,NV),
+ (6,0,'ES QUE HOY/TE *BUSQUEN','ES QUE/HOY TE/*BUSQUEN',90,470,NV),
+ (7,0,'Y NO/ENCUENTREN *NADA','Y NO/ENCUENTREN/*NADA',88,480,BL),
+ (8,0,'EMPIEZA/*HOY','EMPIEZA/*HOY',124,520,BL)]
+E=[];ENT={}; FIN=CO[1:]+[DUR]
+for (n,en,la,lb,sz,cy,col),a,b in zip(DEF,CO,FIN):
+    ENT[n]=en; tx=la if OP=='A' else lb; ts=[t for w,t in VZ if a-.01<=t<b]; m=0; ls=[]
+    for l in (tx.split('/') if tx else []):
+        o=[]
+        for w in l.split(): o.append('%s@%.3f'%(w,ts[m]-a)); m+=1
+        ls.append(' '.join(o))
+    E.append((n,a,b,ls,sz,cy,col))
 FT={}
 def font(p,s): return FT.setdefault((p,s),ImageFont.truetype(p,s))
 AR=A+'/archivo.ttf'; PO='/usr/share/fonts/truetype/google-fonts/Poppins-'
@@ -62,23 +78,38 @@ def cierre(f,t):
     for j,s in enumerate(('y te enseñamos gratis','cómo quedaría la tuya')):
         q=ex(CTA+.35+.12*j,CTA+.8+.12*j,t); d.text((W/2,y+96+j*66+(1-q)*30),s,font=f2,fill=(*BL,int(255*q)),anchor='ms')
     q=io(CTA+.9,CTA+1.3,t); lg=LOGO.copy(); lg.putalpha(lg.getchannel('A').point(lambda v:int(v*q))); ov.alpha_composite(lg,((W-lg.width)//2,392-lg.height//2)); return pega(f,ov)
+HK=None
+def gancho(t):
+    global HK
+    if HK is None:
+        c=cv2.VideoCapture(A+'/gancho.mp4'); HK=[]
+        while 1:
+            ok,f=c.read()
+            if not ok: break
+            HK.append(f)
+    se=GA-1.43; al=se-2.17          # los clips 2 y 3 duran lo que dan
+    i=t+.54 if t<al else 4.185+(t-al) if t<se else 6.39+(t-se)
+    f=HK[min(len(HK)-1,int(round(i*30)))].copy(); f[1312:1542]=0
+    w=[(q,x) for q,x in VZ if x<=t+.03]
+    if w:
+        im=Image.new('L',(W,230)); ImageDraw.Draw(im).text((W/2,112),w[-1][0].strip('.,:'),font=font(PO+'Bold.ttf',84),fill=255,anchor='mm'); f[1312:1542]=np.array(im)[:,:,None]
+    return f
 def cuadro(t):
+    if t<GA: return gancho(t)
     for n,a,b,ls,sz,cy,col in E:
         if a<=t<b: break
     u=t-a
-    if OP=='A': f=tresd(n,u)
+    if OP=='A': f=tresd(n,u+ENT[n])
     else:
         f=np.zeros((H,W,3),np.uint8); col=BL; cy=940
-        if n==8: k=io(.85,1.0,u); f=cv2.convertScaleAbs(tresd(8,max(0,u-.85)),alpha=k) if k>0 else f; cy=940-420*io(.8,1.15,u)
-        ls=EB[n]; sz=124 if n==8 else 168
+        if n==8: k=io(.72,.86,u); f=cv2.convertScaleAbs(tresd(8,max(0,u-.72)),alpha=k) if k>0 else f; cy=940-420*io(.68,.98,u)
+        sz=124 if n==8 else 168
     if ls: f=pega(f,capa(ls,sz,cy,col,u,(CTA-a) if n==8 else (b-a),OP=='B'),OP=='A' and col==BL or n==8)
     if t>CTA: f=cierre(f,t)
     return f
 if sys.argv[2]=='foto':
     cv2.imwrite('foto.jpg',np.hstack([cv2.resize(cuadro(float(x)),(360,640),interpolation=cv2.INTER_AREA) for x in sys.argv[3].split(',')]))
 else:
-    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',sys.argv[2]],stdin=subprocess.PIPE)
-    if len(sys.argv)>3:
-        g=subprocess.run(['ffmpeg','-v','error','-i',sys.argv[3],'-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True).stdout; p.stdin.write(g)
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-i',A+'/voz_mezcla.wav','-c:a','aac','-b:a','192k','-ar','48000','-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',sys.argv[2]],stdin=subprocess.PIPE)
     for i in range(int(DUR*FPS)): p.stdin.write(cuadro(i/FPS).tobytes())
     p.stdin.close(); p.wait()

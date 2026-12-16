@@ -1,11 +1,8 @@
-# 22 · Los que pintan pistas. Publicación prevista: sábado 19 de diciembre de 2026.
-duracion: 32
+# 22 · Los que pintan pistas. Texto final, tal como suena en voz.mp3 (voz «Pablo - Casual», elegida por Seve).
 voz: voz.mp3
-1 | ¿Por qué los que / pintan [pistas] | nunca se quedan atrapados / en el *medio*?
-2 | Al verlos / parece [imposible]: | cada vez les queda / *menos* suelo.
-3 | Pero antes de empezar | ya saben por dónde / van a [salir].
-4 +0.3 | Con tu web / te pasa al [revés]: | llevas años diciendo | que la harás / el *mes que viene*, | y sigues / en el mismo [sitio].
-5 | El riesgo / no es [hacerla]. | Es que hoy te busquen | y no encuentren *nada*.
-6 | Empieza hoy.
-6 | Comenta [WEB],
-6 | y te enseñamos *gratis* / cómo quedaría la tuya.
+1 | ¿Por qué los que pintan pistas nunca se quedan atrapados en el medio?
+2 | Al verlos parece imposible. Se quedan en un solo sitio.
+3 | Igual que tu negocio.
+4 | Te da pereza hacer la web, así que sigues en el mismo sitio.
+5 | Recuerda: el riesgo no es hacerla. Es que hoy te busquen, y no encuentren nada.
+6 | Empieza hoy. Comenta web, y te enseñamos gratis cómo quedaría la tuya.

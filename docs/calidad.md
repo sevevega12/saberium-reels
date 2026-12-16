@@ -24,7 +24,7 @@ Son pocos vídeos, así que es una pista y no una ley. Se revisa cada domingo co
 5. **El objeto del principio sigue vivo hasta el final** y se transforma; no se abandona a los 3 segundos.
 6. **Dos o tres palabras en pantalla en el primer segundo,** no una frase entera.
 
-**Sencillo, pero emocionante y brutal (Seve, 16 de diciembre de 2026):** una idea, un objeto y un golpe visual. 90 minutos como mucho por vídeo. El 3D vale, sin que se coma la noche.
+**Sencillo, pero emocionante y brutal (Seve, 16 de diciembre de 2026):** una idea, un objeto y un golpe visual. 90 minutos como mucho por vídeo. Unos vídeos van en 3D y otros no.
 
 ## Examen antes de entregar
 

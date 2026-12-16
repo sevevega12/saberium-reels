@@ -1,10 +1,23 @@
 # Historias de Instagram
 
-Formato pedido por Seve el 16 de diciembre de 2026: fotos sencillas pero brutales, de una a tres al día, con una idea distinta cada día. Sin encuestas. Tipos: serie de tres (fallo, solución, oferta), Navidad o fecha señalada, y descuento.
+Decidido por Seve el 16 de diciembre de 2026: una idea distinta cada día, de una a tres fotos sencillas pero brutales, sin encuestas. **Se publican solas, sin su aprobación.** El objetivo es conseguir leads.
 
-**Estado: muestra pendiente de que Seve la apruebe. Nada se publica todavía.** Ningún descuento se publica sin que Seve diga el porcentaje, la fecha y las condiciones.
+- **Ideas:** `ideas.md`, con fecha.
+- **Archivos:** JPEG de 1080x1920 en `AAAA-MM-DD-nombre/`, numerados en el orden en que salen.
+- **Publicación:** la tarea de las 9:50, con Windsor (`instagram_create_story`) y el enlace directo del repositorio. Al terminar apunta los identificadores en `publicadas.md`, para no repetir.
 
-- Un solo objeto 3D grande y un texto corto arriba. Nada importante en los 250 px de arriba ni en los 340 de abajo, que los tapa Instagram.
-- JPEG de 1080x1920 en `AAAA-MM-DD-nombre/`, numerados en orden. Windsor las publica con `instagram_create_story` y el enlace directo del repositorio.
+## Descuento vigente
 
-Cómo se hacen, desde `historias/motor/`: `pip install bpy`, `mkdir -p work`, `python3 escena.py p1 34 24` (prueba, unos segundos) y `python3 escena.py p1 100 56` (final, unos 3 minutos). Escenas: p1, p2 y p3 (la puerta), nav y desc. Después, `python3 textos.py 100` pone los textos.
+**−20 % en cualquier web nueva encargada hasta el 31 de diciembre de 2026, incluido.** Lo eligió Claude por encargo de Seve. Después de esa fecha no se publica ningún descuento hasta que Seve diga otro. Es la única excepción a la norma de no dar precios.
+
+## Estilo
+
+- Un solo objeto 3D grande que cuente la idea sin leer nada, y un texto corto arriba a la izquierda. Se entiende en dos segundos.
+- Colores de la marca: azul noche, azul eléctrico, azul claro y blanco, con luz cálida como contraste. Títulos en Poppins gruesa y la palabra de matiz en Lora cursiva.
+- Nada importante en los 250 px de arriba ni en los 340 de abajo, que los tapa Instagram.
+- En las series de tres, el mismo objeto y el mismo encuadre cambian de una foto a otra: fallo, solución y oferta.
+- Ni clientes, ni reseñas, ni cifras inventadas. No se prometen ventas.
+
+## Cómo se hacen
+
+Desde `historias/motor/`: `pip install bpy --break-system-packages`, `mkdir -p work`, `python3 escena.py p1 34 24` (prueba, unos segundos) y `python3 escena.py p1 100 56` (final, unos 3 minutos). Escenas hechas: p1, p2 y p3 (la puerta), nav y desc. Cada idea nueva añade su escena a `escena.py` y sus textos a `textos.py`. `python3 textos.py 100 ESCENA` pone los textos.

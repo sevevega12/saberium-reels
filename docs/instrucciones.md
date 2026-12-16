@@ -12,6 +12,11 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 
 ## 2. Decisiones cerradas
 
+- **Decisiones del 16 de diciembre de 2026 (mandan sobre lo anterior):**
+  - **El objetivo son los leads:** que el dueño de un negocio escriba. El precio da igual.
+  - **Historias cada día, sin aprobación de Seve:** de una a tres fotos sencillas pero brutales, una idea distinta cada día. Todo está en `historias/README.md`.
+  - **Descuento vigente: −20 % en cualquier web nueva encargada hasta el 31 de diciembre de 2026.** Es la única excepción a la norma de no dar precios.
+  - **Unos vídeos en 3D y otros no.** Sencillos, pero emocionantes. Ninguno pasa de 90 minutos de montaje.
 - **Decisiones del 15 de diciembre de 2026 (mandan sobre lo que diga cualquier otro apartado):**
   - **Ninguna música generada por Claude.** A Seve no le gusta. Los vídeos automáticos llevan solo la voz de Seve; el motor ya no pone música, salvo que Seve deje una pista suya en `musica.mp3`.
   - **«100 % automatizado» = se publica sin ayuda de Seve, salvo la voz.** Claude escribe el guion, Seve graba la voz y la sube, y Claude monta y publica con Windsor. Son los vídeos hechos con código, con motion graphics de mucho nivel.

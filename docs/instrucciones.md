@@ -15,6 +15,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 - **Decisiones del 16 de diciembre de 2026 (mandan sobre lo anterior):**
   - **El objetivo son los leads:** que el dueño de un negocio escriba. El precio da igual.
   - **Historias cada día, sin aprobación de Seve:** de una a tres fotos sencillas pero brutales, una idea distinta cada día. Todo está en `historias/README.md`.
+  - **Carruseles los martes y jueves, sin aprobación de Seve.** Todo está en `carruseles/README.md`.
   - **Descuento vigente: −20 % en cualquier web nueva encargada hasta el 31 de diciembre de 2026.** Es la única excepción a la norma de no dar precios.
   - **Unos vídeos en 3D y otros no.** Sencillos, pero emocionantes. Ninguno pasa de 90 minutos de montaje.
 - **Decisiones del 15 de diciembre de 2026 (mandan sobre lo que diga cualquier otro apartado):**

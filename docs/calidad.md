@@ -24,9 +24,11 @@ Son pocos vídeos, así que es una pista y no una ley. Se revisa cada domingo co
 5. **El objeto del principio sigue vivo hasta el final** y se transforma; no se abandona a los 3 segundos.
 6. **Dos o tres palabras en pantalla en el primer segundo,** no una frase entera.
 
+**Sencillo, pero emocionante y brutal (Seve, 16 de diciembre de 2026):** una idea, un objeto y un golpe visual. 90 minutos como mucho por vídeo. El 3D vale, sin que se coma la noche.
+
 ## Examen antes de entregar
 
-Se puntúa de 1 a 5, mirando los fotogramas a tamaño real y no solo la hoja. Todo tiene que llegar a 4, y la suma tiene que superar o igualar la del vídeo anterior. Se puntúa con dureza: un 5 es nivel de estudio profesional.
+Se puntúa de 1 a 5, mirando los fotogramas a tamaño real y no solo la hoja. Todo tiene que llegar a 4. Se puntúa con dureza: un 5 es nivel de estudio profesional.
 
 | Criterio | Pregunta |
 |---|---|
@@ -39,7 +41,7 @@ Se puntúa de 1 a 5, mirando los fotogramas a tamaño real y no solo la hoja. To
 | Mensaje | ¿El dueño de un negocio se reconoce y sabe qué hacer? |
 | Originalidad | ¿Es distinto de los tres anteriores? |
 
-Hasta tres rondas de corrección. Si a la tercera algo no llega a 4, el vídeo no se aprueba solo: queda en «vídeo pendiente» y se le explica a Seve.
+Hasta dos rondas de corrección. Si a la segunda algo no llega a 4, el vídeo no se aprueba solo: queda en «vídeo pendiente» y se le explica a Seve.
 
 ## Diario de mejoras
 

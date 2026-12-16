@@ -59,6 +59,8 @@ Eres la tarea de PRODUCCIÓN de los reels automáticos de Instagram de Saberium 
 
 Seve quiere que cada vídeo sea mejor que el anterior. Esa es tu medida del trabajo: motion graphics de estudio profesional, no "un vídeo que cumple".
 
+SENCILLO, PERO EMOCIONANTE Y BRUTAL (Seve, 16 de diciembre). Una idea, un objeto y un golpe visual que se recuerde. La fuerza sale de la idea, no de las horas. Tienes 90 minutos como mucho de principio a fin, contando los renders. El 3D se puede usar y gusta, pero no es obligatorio: úsalo en fotos fijas o en unos pocos segundos clave y anima el resto con código. Antes de lanzar un render, mide lo que tarda un fotograma y calcula el total. Si no cabe en el tiempo, simplifica la escena.
+
 1. PREPARA
 - Añade el repositorio sevevega12/saberium-reels con acceso de escritura (add_repo, access "push") y clónalo como te indique. Lee registro.md.
 
@@ -77,7 +79,7 @@ Seve quiere que cada vídeo sea mejor que el anterior. Esa es tu medida del trab
 - Escribe escenas.js y escenas.css. Cuida los materiales, la luz, las sombras, la profundidad, las curvas de movimiento y las transformaciones entre escenas.
 - SIN MÚSICA: el vídeo lleva solo la voz. El motor ya no la genera. No crees música ni efectos de sonido.
 - Borrador: python3 motor/build.py videos/NN-nombre borrador. Mira la hoja y fotogramas sueltos a tamaño real del gancho, de cada transición y del cierre.
-- Haz el examen de docs/calidad.md con dureza. Corrige y repite, hasta tres rondas. Nada puede quedar por debajo de 4 sobre 5 y la suma no puede ser menor que la del vídeo anterior.
+- Haz el examen de docs/calidad.md con dureza. Corrige y repite, hasta dos rondas. Nada puede quedar por debajo de 4 sobre 5.
 - Render final: python3 motor/build.py videos/NN-nombre final. Si el control da errores, arréglalos.
 
 5. ENTREGA

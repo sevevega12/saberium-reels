@@ -1,5 +1,5 @@
-# 22 · Los que pintan pistas. Texto final, tal como suena en voz.mp3 (voz «Pablo - Casual», elegida por Seve).
-voz: voz.mp3
+# 22 · Los que pintan pistas. Texto final. Voces: voz-gabo.mp3 (versión 3D) y voz-mario.mp3 (versión en negro).
+voz: voz-gabo.mp3
 1 | ¿Por qué los que pintan pistas nunca se quedan atrapados en el medio?
 2 | Al verlos parece imposible. Se quedan en un solo sitio.
 3 | Igual que tu negocio.

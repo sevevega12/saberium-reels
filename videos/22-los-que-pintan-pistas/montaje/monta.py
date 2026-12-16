@@ -8,14 +8,11 @@ ex=lambda a,b,t:(lambda k:1-(1-k)**4)(min(1,max(0,(t-a)/(b-a))))
 BL,NV,CL=(255,255,255),(8,12,60),(156,200,255)
 # escena, inicio, lineas (palabra, segundo dentro de la escena; * = palabra en pastilla), tamaño, y centro, color
 import json
-PAL=json.load(open(A+'/pal.json')); FIX={27:8.53,17:5.12}      # comienzos corregidos con los silencios medidos
-AIRE=[(0,0),(6.8,.30),(17.34,.75),(18.17,1.10)]                 # aire metido solo dentro de silencios
-off=lambda t:[o for a,o in AIRE if t>=a][-1]
-VZ=[(w,(lambda q:q+off(q))(FIX.get(n,t))) for n,(w,t) in enumerate(PAL)]
+VOZ=os.environ.get('VOZ','gabo'); JJ=json.load(open(f'{A}/{VOZ}_t.json')); VZ=[tuple(p) for p in JJ['pal']]
 GA=VZ[23][1]-.06
 def ini(w,n=0): return [t for q,t in VZ if q==w][n]
 CO=[GA,ini('Te')-.07,ini('así')-.04,ini('Recuerda:')-.06,ini('el',2)-.06,ini('Es')-.06,ini('y')-.06,ini('Empieza')-.06]
-CTA=ini('Comenta')-.05; DUR=24.4
+CTA=ini('Comenta')-.05; DUR=JJ['dur']; IY=[t for w,t in VZ if w=='y'][-1]; IC=ini('cómo')
 # escena, segundo de la escena en el que se entra, lineas opcion A, lineas opcion B, tamaño, y, color. Cada palabra coge su tiempo de la voz, en orden
 DEF=[(1,.15,'IGUAL QUE/TU *NEGOCIO','IGUAL QUE/TU/*NEGOCIO',100,500,BL),
  (2,.24,'TE DA *PEREZA/HACER LA WEB','TE DA/*PEREZA/HACER/LA WEB',92,500,BL),
@@ -27,7 +24,7 @@ DEF=[(1,.15,'IGUAL QUE/TU *NEGOCIO','IGUAL QUE/TU/*NEGOCIO',100,500,BL),
  (8,0,'EMPIEZA/*HOY','EMPIEZA/*HOY',124,520,BL)]
 E=[];ENT={}; FIN=CO[1:]+[DUR]
 for (n,en,la,lb,sz,cy,col),a,b in zip(DEF,CO,FIN):
-    ENT[n]=en; tx=la if OP=='A' else lb; ts=[t for w,t in VZ if a-.01<=t<b]; m=0; ls=[]
+    ENT[n]=max(0,min(en,len(glob.glob(f'{A}/fr/{n}_*.jpg'))/30-(b-a))); tx=la if OP=='A' else lb; ts=[t for w,t in VZ if a-.01<=t<b]; m=0; ls=[]
     for l in (tx.split('/') if tx else []):
         o=[]
         for w in l.split(): o.append('%s@%.3f'%(w,ts[m]-a)); m+=1
@@ -76,8 +73,8 @@ def cierre(f,t):
     ov=Image.new('RGBA',(W,H)); d=ImageDraw.Draw(ov); e=ex(CTA,CTA+.45,t); o=int(255*min(1,e*1.4)); y=520+(1-e)*50; f1=font(PO+'Bold.ttf',92); f2=font(PO+'Bold.ttf',50); a,b=f1.getlength('Comenta '),f1.getlength('WEB'); x=(W-a-b-24)/2
     d.text((x,y),'Comenta',font=f1,fill=(*BL,o),anchor='ls'); g=ex(CTA+.12,CTA+.5,t); x+=a+24; d.rounded_rectangle((x-20,y-86,x-20+(b+40)*g,y+20),22,fill=(*CL,o)); d.text((x,y),'WEB',font=f1,fill=(4,5,28,o),anchor='ls')
     for j,s in enumerate(('y te enseñamos gratis','cómo quedaría la tuya')):
-        q=ex(CTA+.35+.12*j,CTA+.8+.12*j,t); d.text((W/2,y+96+j*66+(1-q)*30),s,font=f2,fill=(*BL,int(255*q)),anchor='ms')
-    q=io(CTA+.9,CTA+1.3,t); lg=LOGO.copy(); lg.putalpha(lg.getchannel('A').point(lambda v:int(v*q))); ov.alpha_composite(lg,((W-lg.width)//2,392-lg.height//2)); return pega(f,ov)
+        q=ex((IY,IC)[j]-.05,(IY,IC)[j]+.35,t); d.text((W/2,y+96+j*66+(1-q)*30),s,font=f2,fill=(*BL,int(255*q)),anchor='ms')
+    q=io(IC+.3,IC+.7,t); lg=LOGO.copy(); lg.putalpha(lg.getchannel('A').point(lambda v:int(v*q))); ov.alpha_composite(lg,((W-lg.width)//2,392-lg.height//2)); return pega(f,ov)
 HK=None
 def gancho(t):
     global HK
@@ -87,8 +84,8 @@ def gancho(t):
             ok,f=c.read()
             if not ok: break
             HK.append(f)
-    se=GA-1.43; al=se-2.17          # los clips 2 y 3 duran lo que dan
-    i=t+.54 if t<al else 4.185+(t-al) if t<se else 6.39+(t-se)
+    v=min(1,7.17/GA); c3=GA-1.43/v; c2=c3-2.17/v
+    i=4.12-(c2-t)*v if t<c2 else 4.185+(t-c2)*v if t<c3 else 6.39+(t-c3)*v
     f=HK[min(len(HK)-1,int(round(i*30)))].copy(); f[1312:1542]=0
     w=[(q,x) for q,x in VZ if x<=t+.03]
     if w:
@@ -110,6 +107,6 @@ def cuadro(t):
 if sys.argv[2]=='foto':
     cv2.imwrite('foto.jpg',np.hstack([cv2.resize(cuadro(float(x)),(360,640),interpolation=cv2.INTER_AREA) for x in sys.argv[3].split(',')]))
 else:
-    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-i',A+'/voz_mezcla.wav','-c:a','aac','-b:a','192k','-ar','48000','-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',sys.argv[2]],stdin=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-i',f'{A}/{VOZ}_mezcla.wav','-c:a','aac','-b:a','192k','-ar','48000','-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',sys.argv[2]],stdin=subprocess.PIPE)
     for i in range(int(DUR*FPS)): p.stdin.write(cuadro(i/FPS).tobytes())
     p.stdin.close(); p.wait()

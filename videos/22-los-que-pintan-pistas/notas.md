@@ -40,3 +40,6 @@ Seve rechazó la primera parte montada (una sola escena del portátil: «mala ca
 - Seve subió la voz (los dos MP3 eran el mismo archivo). Va en las dos versiones; las dos duran 24,4 s.
 - `montaje/alinea.py` saca el tiempo de cada palabra comparando la voz con una sintética (espeak + DTW); sirve para cualquier vídeo con voz. Resultado en `pal.json`.
 - Seve quiere publicar las dos, una primero y otra después, para comparar. Fechas propuestas, sin confirmar: 3D el sábado 19, negro el sábado 26. Los MP4 no están en el repositorio: llevan el gancho de la referencia.
+
+## Voces nuevas (16-12-2026, 11:00)
+A Seve no le gustó la voz «Pablo - Casual». Ahora: **3D con «Gabo - Deep, Evocative and Resonant»** (26,5 s) y **negro con «Mario - Evocative, Deep and Warm»** (24,3 s). `montaje/voz.py` acorta los silencios sin acelerar la voz. Montar: `VOZ=gabo monta.py A salida.mp4` y `VOZ=mario monta.py B salida.mp4`.

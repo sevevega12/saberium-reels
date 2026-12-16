@@ -1,7 +1,7 @@
 # 20 · Bono regalo
 
 - **Publicación:** miércoles 16 de diciembre de 2026 (antes, 7 de diciembre)
-- **Estado:** guion aprobado por Seve el 30 de noviembre
+- **Estado:** guion aprobado por Seve el 30 de noviembre; vídeo montado el 16 de diciembre (control sin errores, 34 sobre 40)
 - **Problema:** La web no permite comprar bonos ni tarjetas regalo: solo se pueden comprar en el local y en horario
 - **Solución:** Tienda en la web para bonos regalo: se eligen, se pagan y llegan por correo listos para imprimir o reenviar
 - **Gancho:** cómo conseguir x sin y · **Cuerpo:** demostración paso a paso

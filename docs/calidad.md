@@ -48,3 +48,4 @@ Una fila por vídeo. «Mejora nueva» es algo concreto que el vídeo anterior no
 | Vídeo | Fecha | Nota (sobre 40) | Mejora nueva | Punto flojo para el siguiente |
 |---|---|---|---|---|
 | Punto de partida | 2026-12-15 | — | — | Paneles que pisan texto (14, 17), subtítulos encima del objeto (08, 14) y tercio de arriba vacío |
+| 20 · bono regalo | 2026-12-16 | 34 (gancho 4, objeto 5, movimiento 4, transiciones 4, composición 4, texto 4, mensaje 4, originalidad 5) | Primer vídeo en 3D con luz calculada (Blender): materiales, reflejos, tela con física y un solo movimiento de cámara que sale y entra del local. El objeto del gancho llega hasta el cierre | Todo pasa en el mismo mostrador con el mismo fondo, entre los segundos 5 y 8 apenas pasa nada y no hay desenfoque de movimiento en lo que va rápido. El siguiente (19) tiene que cambiar de lugar, de luz y de color, y ser más rápido en el primer tercio |

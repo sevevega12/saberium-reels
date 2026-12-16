@@ -18,3 +18,14 @@ Reel.scene({
     return placa.update(t);
   }
 });
+
+// cuando el móvil entra o cae por detrás del subtítulo, un velo evita el blanco sobre blanco
+Reel.scene({
+  name: 'velo', z: 88,
+  build(root) { this.v = css(el('div', '', root), { left: 0, top: '1060px', width: '1080px', height: '860px', background: 'linear-gradient(180deg,rgba(4,5,28,0),rgba(4,5,28,.30) 16%,rgba(4,5,28,.74) 36%,rgba(4,5,28,.78) 60%,rgba(4,5,28,.45))' }); },
+  update(t) {
+    const p = (a, b) => inout(t, a, b, .12, .22, E.io2), f = W(3, 'acaba').start, m2 = L(4).start - .45, g = W(4, 'y').start;
+    this.v.style.opacity = Math.max(.82 * inout(t, L(1).end - .35, W(2, 'ciudad').end - .1, .7, .3, E.io2),   // escaparate: la arista dorada del mostrador queda detrás del texto
+      p(f - .06, f + .34), p(m2 + .25, m2 + .50), p(g - .22, g + .34));
+  }
+});

@@ -241,7 +241,7 @@ def barrido(o, C, N, w):
 def unit(a): return a / np.maximum(np.linalg.norm(a, axis=-1, keepdims=True), 1e-6)
 CAE = tira_cinta(170)
 def pon_cae(t):
-    n = 170; s = np.linspace(0, 1, n); L = 5.4; zt = 4.5 - 3.0 * max(0, t + .05) ** 1.15; l = s * L          # l: longitud desde la punta de abajo
+    t = min(t, 1.72) + .16 * ex(sg(t, 1.72, .5)); n = 170; s = np.linspace(0, 1, n); L = 5.4; zt = 4.5 - 3.0 * max(0, t + .05) ** 1.15; l = s * L          # l: longitud desde la punta de abajo
     z = zt - 2.2 + l * .80 + 0 * l; am = .26 + .10 * np.sin(l * 1.1); fa = 2.6 * l - 2.2 * t
     x = 1.42 + am * np.cos(fa) * .9; y = -1.25 + am * np.sin(fa); C = np.stack([x, y, z], 1); N = np.stack([.25 * np.sin(fa), .25 * np.cos(fa), np.full(n, .95)], 1)
     b = C[:, 2] < .16                                    # lo que ya ha llegado al mostrador se recoge en una voluta
@@ -367,21 +367,21 @@ def paso(t):
     mm.inputs[1].default_value = .06 + .10 * math.sin(math.pi * k) ** 2
     # --- sobre, solapa y bono
     ent = A['llega'] - .10; oculto = A['sorpresa'] + .25 < t < ent; ver(SOB, not oculto); ver(BO, True)
-    ab = max(1 - io(sg(t, A['apaga'] + .55, .62)), .93 * io(sg(t, A['asoma'], .55)) * (1 - io(sg(t, A['domingo'] + .42, .50)))) if t < ent else 1 - io(sg(t, A['cierra'], .50)); pon_solapa(ab)
+    ab = max(1 - io(sg(t, A['apaga'] + .55, .62)), .93 * io(sg(t, A['asoma'], .55)) * (1 - io(sg(t, A['domingo'] + .12, .50)))) if t < ent else 1 - io(sg(t, A['cierra'], .50)); pon_solapa(ab)
     SOB.location = (0, 0, .008); SOB.rotation_euler = (math.radians(-3), 0, math.radians(lerp(-17, 3, io(sg(t, -.5, 4.0)))))
     if t > ent:
         k = mu(sg(t, ent, .62), 1.1); salto = math.sin(math.pi * sg(t, A['reenv'] - .05, .5)); SOB.location = (0, 0, .008 - 5.2 * (1 - k) + .34 * salto); gi = osc(t, A['correo'] + .22, .05, 16, 5)
         SOB.rotation_euler = (math.radians(-3) + gi, math.radians(3.0) * salto, math.radians(lerp(16, -10, io(sg(t, ent, 2.6))) + lerp(0, 12, io(sg(t, A['lazo'], 2.2)))))
     BO.parent = SOB; BO.rotation_euler = (0, 0, 0); BO.scale = (1, 1, 1); bono.rotation_euler = (0, 0, 0)
     if t < ent:
-        z = 2.12 + .34 * ex(sg(t, -.35, 1.5)) + .03 * math.sin(t * 2.2); z = lerp(z, 1.10, io(sg(t, A['apaga'] + .12, .62))); z = z if t < A['asoma'] else 1.10 + .74 * mu(sg(t, A['asoma'] + .30, .60), 1.2) * (1 - io(sg(t, A['domingo'] + .10, .42))); BO.location = (0, -.012, z); BO.rotation_euler = (0, math.radians(osc(t, -.2, 3.0, 5, 1.6)), 0)
+        z = 2.12 + .34 * ex(sg(t, -.35, 1.5)) + .03 * math.sin(t * 2.2); z = lerp(z, 1.10, io(sg(t, A['apaga'] + .12, .62))); z = z if t < A['asoma'] else 1.10 + .74 * mu(sg(t, A['asoma'] + .30, .60), 1.2) * (1 - io(sg(t, A['domingo'] - .24, .40))); BO.location = (0, -.012, z); BO.rotation_euler = (0, math.radians(osc(t, -.2, 3.0, 5, 1.6)), 0)
     if t >= A['elige'] - .02:           # sale de la pantalla, flota y entra en el sobre
         ver(BO, True); BO.parent = None; e = ex(sg(t, A['elige'], .75)); m0 = Vector((0, -.14, .93)); s0 = .55
         ml = MO.matrix_world if False else None
         px, py_, pz = mov_pos(t); R0 = Euler(mov_rot(t)).to_matrix(); base = Vector((px, py_, pz)) + R0 @ Vector((0, -.11, .294))
         fl = Vector((.04, -2.95, 2.76)); p = base.lerp(fl, e); sc = lerp(s0, .87, e); rot = [lerp(a, b, e) for a, b in zip(mov_rot(t), (math.radians(-5), math.radians(-4), math.radians(13)))]
         p.z += .05 * math.sin((t - A['elige']) * 2.4) * e; rot[2] += .05 * math.sin((t - A['elige']) * 1.7) * e
-        k1 = io(sg(t, A['llega'] - .12, .62)); sob = SOB.location.copy(); k2 = sg(t, A['correo'] - .02, .34); k2 = k2 * k2 * (3 - 2 * k2); RS = SOB.rotation_euler.to_matrix(); ar = sob + RS @ Vector((0, -.012, lerp(3.62, 1.10, k2))); p = p.lerp(ar, k1); sc = lerp(sc, 1, k1); rz = SOB.rotation_euler.z
+        k1 = io(sg(t, A['llega'] - .12, .62)); sob = SOB.location.copy(); k2 = sg(t, A['correo'] - .02, .34); k2 = k2 * k2 * (3 - 2 * k2); RS = SOB.rotation_euler.to_matrix(); ar = sob + RS @ Vector((0, -.012, lerp(3.62, 1.10, k2))); p0 = p.copy(); p = p.lerp(ar, k1); ky = io(sg(t, A['llega'] + .16, .42)); p.y = lerp(p0.y, ar.y, ky); p.z = lerp(p0.z, ar.z, ky); sc = lerp(sc, 1, k1); rz = SOB.rotation_euler.z
         rot = [lerp(a, b, k1) for a, b in zip(rot, (math.radians(-3), 0, rz))]
         BO.location = p; BO.scale = (sc,) * 3; BO.rotation_euler = rot
         if t > A['correo'] + .36: BO.parent = SOB; BO.location = (0, -.012, 1.10); BO.rotation_euler = (0, 0, 0); BO.scale = (1, 1, 1)

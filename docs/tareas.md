@@ -77,7 +77,7 @@ SENCILLO, PERO EMOCIONANTE Y BRUTAL (Seve, 16 de diciembre). Una idea, un objeto
 - Si no hay ningún vídeo que montar, termina ya, sin leer nada más. Avisa solo si falta algo de Seve (aprobar o grabar) para un vídeo de los dos próximos días, o si hay guiones aprobados con la fecha pasada.
 
 4. ESTUDIA ANTES DE MONTAR
-- Lee docs/instrucciones.md (mandan las decisiones del 15 de diciembre), docs/produccion.md, docs/calidad.md y motor/README.md. Mira videos/00-plantilla/ y la hoja de fotogramas (out/hoja.jpg) de los vídeos 10 y 15, que son los que mejor han funcionado, y la del último vídeo montado.
+- Lee docs/instrucciones.md (mandan las decisiones del 15 y del 16 de diciembre), docs/produccion.md, docs/calidad.md y motor/README.md. Mira videos/00-plantilla/ y la hoja de fotogramas (out/hoja.jpg) de los vídeos 10 y 15, que son los que mejor han funcionado, y la del último vídeo montado.
 - Escribe en notas.md qué punto flojo del vídeo anterior vas a arreglar y qué mejora nueva y concreta va a tener este (docs/calidad.md, diario de mejoras).
 
 5. MONTA

@@ -44,7 +44,7 @@ def open_page(p, vdir, scale=1.0):
     errs = []
     pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
     pg.on("pageerror", lambda e: errs.append(str(e)))
-    pg.add_init_script("window.TIMING=" + json.dumps(tm) + ";window.ASSETS=" + json.dumps("file://" + os.path.join(REPO, 'assets')) + ";")
+    pg.add_init_script("window.TIMING=" + json.dumps(tm) + ";window.ASSETS=" + json.dumps("file://" + os.path.join(REPO, 'assets')) + ";" + ("window.PLACA_BORRADOR=1;" if os.environ.get('PLACA_BORRADOR') else ""))
     pg.goto("file://" + page_html(vdir))
     pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
     pg.evaluate("Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})))")

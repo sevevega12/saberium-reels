@@ -415,3 +415,20 @@ Piezas.Paletas = function (parent, o = {}) {
       });
     } };
 };
+
+// ---------- placa 3D: una escena renderizada en Blender, fotograma a fotograma ----------
+// o = { dir: 'fr' (dentro de work/), fps: 30, pasos: [[f0, f1, paso], ...] }. Los tramos pueden ir de 1 en 1
+// o más espaciados (paso 3, 6...): los intermedios se funden, y solo sirve con la cámara quieta.
+// update(t) devuelve una promesa; la escena tiene que devolverla para que el render espere.
+Piezas.Placa = function (parent, o = {}) {
+  const fps = o.fps || 30, dir = o.dir || 'fr', root = el('div', 'placa', parent);
+  const im = [0, 1].map(i => css(el('img', '', root), { left: 0, top: 0, width: '1080px', height: '1920px', zIndex: i }));
+  css(root, { left: 0, top: 0, width: '1080px', height: '1920px', overflow: 'hidden', transformOrigin: '50% 72%' });
+  const pone = (g, f) => { const s = dir + '/' + String(f).padStart(4, '0') + '.jpg'; if (g.dataset.s === s) return null; g.dataset.s = s; g.src = s; return g.decode(); };
+  return { el: root, update(t) {
+    const x = Math.round(t * fps * 1000) / 1000, u = o.pasos, r = u.find(p => x < p[1]) || u[u.length - 1];
+    const fx = Math.min(Math.max(x, r[0]), r[1] - 1), n = Math.floor((fx - r[0]) / r[2] + 1e-6), a = r[0] + n * r[2], b = Math.min(a + r[2], r[0] + Math.floor((r[1] - 1 - r[0]) / r[2]) * r[2]);
+    const k = r[2] === 1 ? 0 : (fx - a) / r[2]; im[1].style.opacity = k > .01 && b !== a ? k : 0;
+    return Promise.all([pone(im[0], a), k > .01 && b !== a ? pone(im[1], b) : null]);
+  } };
+};

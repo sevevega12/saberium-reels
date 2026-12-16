@@ -16,7 +16,7 @@ Probado el 18 de noviembre de 2026 con la plantilla `videos/00-plantilla`: borra
 
 ## Lo que NO fija
 
-Las escenas, la metáfora, el lugar, la composición y el ritmo son de cada vídeo. Las piezas de `core/piezas.js` (fondo de mesa, móvil, portátil, contador de cristal, contador que rueda como un cuentakilómetros, lista que se marca, reloj, reloj grande de dígitos que ruedan, candado de latón que se balancea y se cierra, alfiler e hilo de tablero de corcho, indicador de paletas que caen) son opcionales. Ningún vídeo está obligado a usarlas, y conviene no repetir la pieza protagonista de los últimos vídeos. Cuando un vídeo invente una pieza buena, se añade a `piezas.js`.
+Las escenas, la metáfora, el lugar, la composición y el ritmo son de cada vídeo. Las piezas de `core/piezas.js` (fondo de mesa, móvil, portátil, contador de cristal, contador que rueda como un cuentakilómetros, lista que se marca, reloj, reloj grande de dígitos que ruedan, candado de latón que se balancea y se cierra, alfiler e hilo de tablero de corcho, indicador de paletas que caen, placa 3D) son opcionales. Ningún vídeo está obligado a usarlas, y conviene no repetir la pieza protagonista de los últimos vídeos. Cuando un vídeo invente una pieza buena, se añade a `piezas.js`.
 
 ## Cómo se hace un vídeo
 
@@ -56,6 +56,18 @@ Las escenas, la metáfora, el lugar, la composición y el ritmo son de cada víd
    Mirar `out/hoja.jpg` y los fotogramas. Una sola ronda de correcciones.
 6. Render final: `python3 motor/build.py videos/NN-nombre final` → `out/reel.mp4`. Si el control da algún error, el código de salida es 1 y no se envía.
 7. Subir al repositorio la carpeta del vídeo (sin `work/`) y el MP4 final en `reels/AAAA-MM-DD-nombre.mp4`.
+
+## Escenas 3D de verdad (desde el vídeo 20)
+
+Blender se instala como módulo de Python (`pip install bpy`, Python 3.13) y calcula la luz con Cycles en la CPU. El ejemplo completo está en `videos/20-bono-regalo/3d/`:
+
+- `texturas.py`: dibuja en HTML las texturas (tarjetas, carteles, pantallas del móvil fotograma a fotograma).
+- `escena.py`: un solo decorado y una función `paso(t)` que coloca todo según las palabras de la voz (`Wd(línea, 'palabra')`). Trae piezas para reutilizar: sobre con solapa, cinta, lazo, puerta de cristal con cartel, móvil, taza, billete, tela simulada y luces desenfocadas.
+- `Piezas.Placa` (en `piezas.js`) pone esos fotogramas como fondo; los subtítulos y el cierre los sigue poniendo el motor, nítidos, encima.
+
+Tiempos con 2 núcleos: unos 10,6 s por fotograma a 1080×1920 con 6 muestras y limpieza de ruido (unas 2 h y media para 27 s de imagen); la pasada de prueba al 30 % tarda 3 minutos. Las texturas con luces desenfocadas se calculan una vez y se usan como imagen. Con la cámara quieta basta un fotograma de cada 6: la placa los funde.
+
+`silencio: 0.115` en `guion.txt` hace que `timing.py` detecte también las pausas cortas de las comas. Con una fila por cada tramo, los subtítulos van mucho más clavados.
 
 ## Archivos
 

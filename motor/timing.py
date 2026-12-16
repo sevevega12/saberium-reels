@@ -220,7 +220,8 @@ def main(vdir):
 
     if has_voice:
         x, sr = load_voice(voice)
-        segs = speech_segments(x, sr)
+        # `silencio: 0.12` en guion.txt detecta también las pausas cortas de las comas
+        segs = speech_segments(x, sr, float(meta.get('silencio', '0.20').replace(',', '.')))
         bnd = snap_boundaries([p['syl'] for p in phrases], segs)
         # source span of each phrase
         spans, start = [], segs[0][0]

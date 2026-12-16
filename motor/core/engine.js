@@ -183,12 +183,14 @@ function start() {
 }
 window.__seek = function (ms) {
   const t = ms / 1000;
-  for (const s of Reel.scenes) if (s.update) s.update(t, s.root);
+  // update() puede devolver una promesa (p. ej. una placa 3D que carga su fotograma): render.py la espera
+  const esperas = Reel.scenes.map(s => s.update && s.update(t, s.root)).filter(p => p && p.then);
   updateCaptions(t); updateCTA(t);
+  return esperas.length ? Promise.all(esperas).then(() => 1) : 1;
 };
 // layout report for the safe-zone check: every visible text box at time t
-window.__layout = function (ms) {
-  window.__seek(ms);
+window.__layout = async function (ms) {
+  await window.__seek(ms);
   const out = [];
   const vis = e => { for (let n = e; n && n !== document.body; n = n.parentElement) { const cs = getComputedStyle(n); if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity < 0.05) return false; } return true; };
   document.querySelectorAll('#stage .txt').forEach(e => {

@@ -1,0 +1,776 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Cómo vender bonos regalo esta Navidad sin estar detrás del mostrador.",
+   "start": 0.15,
+   "end": 3.69,
+   "words": [
+    {
+     "w": "Cómo",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.46
+    },
+    {
+     "w": "vender",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.46,
+     "end": 0.77
+    },
+    {
+     "w": "bonos",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.77,
+     "end": 1.079
+    },
+    {
+     "w": "regalo",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.079,
+     "end": 1.521
+    },
+    {
+     "w": "esta",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.521,
+     "end": 1.831
+    },
+    {
+     "w": "Navidad",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.831,
+     "end": 2.273
+    },
+    {
+     "w": "sin",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.273,
+     "end": 2.451
+    },
+    {
+     "w": "estar",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.451,
+     "end": 2.761
+    },
+    {
+     "w": "detrás",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.761,
+     "end": 3.07
+    },
+    {
+     "w": "del",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 3.07,
+     "end": 3.248
+    },
+    {
+     "w": "mostrador.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 3.248,
+     "end": 3.69
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Alguien quiere regalar una sesión en tu centro, pero es domingo por la noche, vive en otra ciudad o quiere que sea sorpresa.",
+   "start": 4.925,
+   "end": 12.131,
+   "words": [
+    {
+     "w": "Alguien",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.925,
+     "end": 5.196
+    },
+    {
+     "w": "quiere",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.196,
+     "end": 5.467
+    },
+    {
+     "w": "regalar",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.467,
+     "end": 5.852
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 5.852,
+     "end": 6.123
+    },
+    {
+     "w": "sesión",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.123,
+     "end": 6.394
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.394,
+     "end": 6.549
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.549,
+     "end": 6.705
+    },
+    {
+     "w": "centro,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.705,
+     "end": 6.975
+    },
+    {
+     "w": "pero",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.498,
+     "end": 7.816
+    },
+    {
+     "w": "es",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.816,
+     "end": 7.999
+    },
+    {
+     "w": "domingo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.999,
+     "end": 8.454
+    },
+    {
+     "w": "por",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.454,
+     "end": 8.637
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.637,
+     "end": 8.82
+    },
+    {
+     "w": "noche,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.82,
+     "end": 9.139
+    },
+    {
+     "w": "vive",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.139,
+     "end": 9.457
+    },
+    {
+     "w": "en",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.457,
+     "end": 9.64
+    },
+    {
+     "w": "otra",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.64,
+     "end": 9.959
+    },
+    {
+     "w": "ciudad",
+     "screen": 2,
+     "row": 0,
+     "style": "key",
+     "start": 9.959,
+     "end": 10.278
+    },
+    {
+     "w": "o",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 10.801,
+     "end": 10.968
+    },
+    {
+     "w": "quiere",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 10.968,
+     "end": 11.258
+    },
+    {
+     "w": "que",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 11.258,
+     "end": 11.425
+    },
+    {
+     "w": "sea",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 11.425,
+     "end": 11.716
+    },
+    {
+     "w": "sorpresa.",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 11.716,
+     "end": 12.131
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Si tu web no vende bonos, acaba regalando otra cosa.",
+   "start": 13.306,
+   "end": 16.216,
+   "words": [
+    {
+     "w": "Si",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.306,
+     "end": 13.479
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.479,
+     "end": 13.652
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.652,
+     "end": 13.856
+    },
+    {
+     "w": "no",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.856,
+     "end": 14.029
+    },
+    {
+     "w": "vende",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 14.029,
+     "end": 14.33
+    },
+    {
+     "w": "bonos,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 14.33,
+     "end": 14.63
+    },
+    {
+     "w": "acaba",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.63,
+     "end": 15.059
+    },
+    {
+     "w": "regalando",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.059,
+     "end": 15.615
+    },
+    {
+     "w": "otra",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 15.615,
+     "end": 15.916
+    },
+    {
+     "w": "cosa.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.916,
+     "end": 16.216
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Con la tienda en tu web, elige el bono, lo paga y le llega por correo, listo para imprimir o reenviar, a cualquier hora.",
+   "start": 17.161,
+   "end": 25.423,
+   "words": [
+    {
+     "w": "Con",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.161,
+     "end": 17.32
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.32,
+     "end": 17.479
+    },
+    {
+     "w": "tienda",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.479,
+     "end": 17.756
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 17.756,
+     "end": 17.915
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 17.915,
+     "end": 18.073
+    },
+    {
+     "w": "web,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.073,
+     "end": 18.262
+    },
+    {
+     "w": "elige",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.262,
+     "end": 18.656
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.656,
+     "end": 18.815
+    },
+    {
+     "w": "bono,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.815,
+     "end": 19.091
+    },
+    {
+     "w": "lo",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 19.614,
+     "end": 19.807
+    },
+    {
+     "w": "paga",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 19.807,
+     "end": 20.144
+    },
+    {
+     "w": "y",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 20.667,
+     "end": 20.804
+    },
+    {
+     "w": "le",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 20.804,
+     "end": 20.941
+    },
+    {
+     "w": "llega",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 20.941,
+     "end": 21.179
+    },
+    {
+     "w": "por",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 21.179,
+     "end": 21.317
+    },
+    {
+     "w": "correo,",
+     "screen": 3,
+     "row": 1,
+     "style": "key",
+     "start": 21.317,
+     "end": 21.657
+    },
+    {
+     "w": "listo",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 22.18,
+     "end": 22.524
+    },
+    {
+     "w": "para",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 22.524,
+     "end": 22.869
+    },
+    {
+     "w": "imprimir",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 22.869,
+     "end": 23.36
+    },
+    {
+     "w": "o",
+     "screen": 4,
+     "row": 1,
+     "style": "plain",
+     "start": 23.36,
+     "end": 23.558
+    },
+    {
+     "w": "reenviar,",
+     "screen": 4,
+     "row": 1,
+     "style": "plain",
+     "start": 23.558,
+     "end": 24.05
+    },
+    {
+     "w": "a",
+     "screen": 5,
+     "row": 0,
+     "style": "plain",
+     "start": 24.573,
+     "end": 24.762
+    },
+    {
+     "w": "cualquier",
+     "screen": 5,
+     "row": 0,
+     "style": "nuance",
+     "start": 24.762,
+     "end": 25.093
+    },
+    {
+     "w": "hora.",
+     "screen": 5,
+     "row": 0,
+     "style": "plain",
+     "start": 25.093,
+     "end": 25.423
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 26.338,
+   "end": 29.941,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 26.338,
+     "end": 26.873
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 26.873,
+     "end": 27.128
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.651,
+     "end": 27.807
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.807,
+     "end": 27.963
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.963,
+     "end": 28.466
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 28.466,
+     "end": 28.738
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.738,
+     "end": 29.01
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.01,
+     "end": 29.513
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.513,
+     "end": 29.669
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.669,
+     "end": 29.941
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 25.391,
+  "segments_found": 14,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.11,
+    "src_end": 3.65,
+    "start": 0.15,
+    "end": 3.69,
+    "text": "Cómo vender bonos regalo esta Navidad sin estar detrás del mostrador."
+   },
+   {
+    "line": 2,
+    "src_start": 4.36,
+    "src_end": 6.41,
+    "start": 4.925,
+    "end": 6.975,
+    "text": "Alguien quiere regalar una sesión en tu centro,"
+   },
+   {
+    "line": 2,
+    "src_start": 6.55,
+    "src_end": 9.33,
+    "start": 7.498,
+    "end": 10.278,
+    "text": "pero es domingo por la noche, vive en otra ciudad"
+   },
+   {
+    "line": 2,
+    "src_start": 9.48,
+    "src_end": 10.81,
+    "start": 10.801,
+    "end": 12.131,
+    "text": "o quiere que sea sorpresa."
+   },
+   {
+    "line": 3,
+    "src_start": 11.26,
+    "src_end": 14.17,
+    "start": 13.306,
+    "end": 16.216,
+    "text": "Si tu web no vende bonos, acaba regalando otra cosa."
+   },
+   {
+    "line": 4,
+    "src_start": 14.59,
+    "src_end": 16.52,
+    "start": 17.161,
+    "end": 19.091,
+    "text": "Con la tienda en tu web, elige el bono,"
+   },
+   {
+    "line": 4,
+    "src_start": 16.69,
+    "src_end": 17.22,
+    "start": 19.614,
+    "end": 20.144,
+    "text": "lo paga"
+   },
+   {
+    "line": 4,
+    "src_start": 17.42,
+    "src_end": 18.41,
+    "start": 20.667,
+    "end": 21.657,
+    "text": "y le llega por correo,"
+   },
+   {
+    "line": 4,
+    "src_start": 18.62,
+    "src_end": 20.49,
+    "start": 22.18,
+    "end": 24.05,
+    "text": "listo para imprimir o reenviar,"
+   },
+   {
+    "line": 4,
+    "src_start": 20.73,
+    "src_end": 21.58,
+    "start": 24.573,
+    "end": 25.423,
+    "text": "a cualquier hora."
+   },
+   {
+    "line": 5,
+    "src_start": 21.97,
+    "src_end": 22.76,
+    "start": 26.338,
+    "end": 27.128,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 22.93,
+    "src_end": 25.22,
+    "start": 27.651,
+    "end": 29.941,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 32.54
+}

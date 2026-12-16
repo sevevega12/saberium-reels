@@ -1,0 +1,6 @@
+/* 20 · el cierre deja ver el regalo: solo se oscurece la zona del texto */
+#ctaScrim{background:linear-gradient(180deg,rgba(4,5,28,.55) 0,rgba(4,5,28,.80) 22%,rgba(4,5,28,.82) 60%,rgba(4,5,28,.22) 67%,rgba(4,5,28,0) 73%)}
+#capScrim{top:1180px;height:740px;background:linear-gradient(180deg,rgba(4,5,28,0),rgba(4,5,28,.42) 22%,rgba(4,5,28,.50) 60%,rgba(4,5,28,.30) 100%)}
+#grain{opacity:.07}
+#vig{background:radial-gradient(ellipse 95% 80% at 50% 45%,transparent 60%,rgba(2,2,14,.40) 100%)}
+#brand span{display:none}   /* solo el icono: la palabra chocaba con el bono y con la puerta */

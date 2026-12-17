@@ -1,6 +1,6 @@
 # 27 · Si abriera un centro de uñas
 
-- **Publicación:** lunes 21 de diciembre de 2026 · **Estado:** guion aprobado por Seve el 17 de diciembre de 2026; falta la voz
+- **Publicación:** lunes 21 de diciembre de 2026 · **Estado:** guion aprobado por Seve el 17 de diciembre de 2026; voz lista en `voz.mp3`
 - **Formato:** `docs/formato-si-abriera.md`
 - **Problema:** mensajes de «¿precio?» todo el día, plantones y clientas que no vuelven a tiempo · **Solución:** catálogo con precios, señal al reservar y aviso a las tres semanas
 - **E de valor:** enseñar
@@ -46,3 +46,5 @@ Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
 *Los mensajes, solo a clientas que hayan dado su permiso.
 
 #uñas #nails #centrodeuñas #manicura #negociolocal
+
+**Tiempos por palabra de la voz:** `palabras.json` (segundos del MP3 original, sin el aire que añade el motor).

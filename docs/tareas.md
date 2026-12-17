@@ -8,6 +8,6 @@ El texto exacto vive en las propias tareas (cuenta de Seve): se lee con `list_tr
 | Reels 2 · Producción | Cada noche, 2:10 | Hace las historias y el carrusel del día, y monta un vídeo si tiene guion aprobado y voz |
 | Reels 3 · Publicación | Cada día, 9:50 | Publica con Windsor el vídeo, las historias y el carrusel de ese día, y avisa a Seve de lo que falta |
 
-Días de vídeo automático: lunes, miércoles, viernes y domingo. Historias y carrusel, todos los días, sin aprobación de Seve. Los vídeos necesitan su ok al guion y su voz.
+Días de vídeo automático: lunes, miércoles, viernes y domingo. Historias y carrusel, todos los días, sin aprobación de Seve. Los vídeos necesitan su ok al guion. La voz la genera el chat jefe con ElevenLabs.
 
 Último cambio: 17 de diciembre de 2026 (carrusel diario, formato «Si abriera…», que se vea que hacemos webs).

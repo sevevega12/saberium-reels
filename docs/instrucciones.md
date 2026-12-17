@@ -25,7 +25,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
   - **Unos vídeos en 3D y otros no.** Sencillos, pero emocionantes. Ninguno pasa de 90 minutos de montaje.
 - **Decisiones del 15 de diciembre de 2026 (mandan sobre lo que diga cualquier otro apartado):**
   - **Ninguna música generada por Claude.** A Seve no le gusta. Los vídeos automáticos llevan solo la voz de Seve; el motor ya no pone música, salvo que Seve deje una pista suya en `musica.mp3`.
-  - **«100 % automatizado» = se publica sin ayuda de Seve, salvo la voz.** Claude escribe el guion, Seve graba la voz y la sube, y Claude monta y publica con Windsor. Son los vídeos hechos con código, con motion graphics de mucho nivel.
+  - **«100 % automatizado» = se publica sin ayuda de Seve, salvo la voz.** Claude escribe el guion, Seve lo aprueba, Claude genera la voz (desde el 17 de diciembre), monta y publica con Windsor. Son los vídeos hechos con código, con motion graphics de mucho nivel.
   - **Los demás los sube Seve:** los que llevan canción de Instagram y los grabados deslizando por webs con la mano. No entran en las tareas programadas.
   - **Metricool, solo para métricas.**
   - **Réplicas:** se parte de un vídeo que haya funcionado (encontrado por Claude o pasado por Seve) y se cambia un poco, como C02. Se pueden usar clips del vídeo de referencia si Seve lo pide (cambiado por Seve el 15 de diciembre por la noche; antes estaba prohibido).
@@ -53,7 +53,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
   > #diseñoweb #paginaweb #negocioslocales #webparanegocios #saberium **Reparto de herramientas (Seve, 11 de diciembre de 2026):** Windsor.ai publica los reels hechos con IA (los del motor, como hasta ahora); Metricool publica los vídeos que no están hechos con IA y llevan música (los humanos, apartado 13) y es la herramienta de los análisis de datos. **Cambio del 15 de diciembre de 2026 (Seve):** los vídeos que llevan una canción conocida de Instagram (cortos, motion y réplicas con música, como C01 y C02) los sube Seve desde la app con la cuenta de Creador, porque la de Empresa no deja usar ese tipo de música y Metricool da error 403 con el catálogo de música. Claude le deja el MP4, la descripción, los hashtags, la canción propuesta y la mejor hora. Metricool queda para estadísticas y para vídeos sin música de Instagram.
 - **Los comentarios los responde Seve.** Claude solo los lee y los analiza.
 - **Revisión de datos** cada lunes, contra la **línea base** de la cuenta: cada vídeo se compara con la media de los anteriores a la misma edad (por ejemplo, a las 72 horas), no con cifras absolutas. Métrica principal para saber si el vídeo engancha: **tiempo medio de visionado y retención**. Después, envíos y comentarios. El objetivo del mes sigue siendo conversaciones reales.
-- Seve no quiere tener que pasar material. Lo único que aporta es la voz: la genera él con Sofia en la web de ElevenLabs y la sube en un chat del proyecto.
+- Seve no quiere tener que pasar material. Desde el 17 de diciembre tampoco la voz: la genera Claude en el chat jefe (ver «Voz» en el apartado 4).
 - Se pueden enseñar los proyectos reales: Amperiza, Atlantis Charters y The Barber Kingdom.
 - No se depende del ordenador de Seve. Todo vive en la nube, en el proyecto y en el repositorio.
 - El reel de prueba del 17 de noviembre se queda en el perfil.
@@ -85,7 +85,7 @@ Tres tareas programadas, sin subagentes. Su texto exacto está en `docs/tareas.m
 
 **Cómo aprueba Seve:** lo dice en cualquier chat del proyecto («apruebo los guiones», «apruebo el 05», «el 07 cámbialo así…»). Ese chat cambia el estado en `registro.md` y lo sube al repositorio. Si Seve pide cambios en un guion, el chat edita `guion.txt` y deja el estado en «guion aprobado» cuando Seve lo confirme. Si pide cambios en un vídeo, el chat vuelve a montarlo con el motor.
 
-**Voz:** la hace siempre Seve (decidido el 11 de diciembre de 2026; no se usa el conector de ElevenLabs). Genera el MP3 con Sofia en la web de ElevenLabs y lo adjunta en un chat del proyecto «Saberium», que lo sube como `videos/NN-nombre/voz.mp3`. Sin voz no se monta: la fila pasa a «falta voz» y se avisa.
+**Voz:** la genera Claude desde el 17 de diciembre de 2026, a petición de Seve, en el chat jefe y con el conector de ElevenLabs (plan Starter). Solo con el guion ya aprobado: voz «Sofia - Natural Conversations» (`eZxqQzb5CuYo3Kl6EXfZ`), modelo `eleven_multilingual_v2`, una toma, sin tocar los ajustes. Se descarga de `elevenlabsusercontent.com`, se guarda como `videos/NN-nombre/voz.mp3`, se comprueba con `motor/timing.py` y con una transcripción, y Seve la escucha. Las tareas programadas no tienen ese conector: no generan voces. Sin voz no se monta: la fila pasa a «falta voz» y se avisa.
 
 ## 5. El motor
 

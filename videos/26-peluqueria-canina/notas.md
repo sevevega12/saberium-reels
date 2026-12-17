@@ -1,6 +1,6 @@
 # 26 · Si abriera una peluquería canina
 
-- **Publicación:** domingo 20 de diciembre de 2026 · **Estado:** guion pendiente de aprobar y de voz
+- **Publicación:** domingo 20 de diciembre de 2026 · **Estado:** guion aprobado por Seve el 17 de diciembre de 2026; falta la voz
 - **Formato:** `docs/formato-si-abriera.md` (réplica adaptada de «Si abriera una barbería…», de @interwebdesigns)
 - **Problema:** se compite por precio y el cliente vuelve cuando se acuerda · **Solución:** web con antes y después, aviso a las seis semanas y reserva sola
 - **E de valor:** enseñar

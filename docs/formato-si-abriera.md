@@ -1,5 +1,7 @@
 # Formato «Si abriera…»
 
+Modelos: `videos/26-peluqueria-canina/` y `videos/27-centro-de-unas/`.
+
 Formato principal de los vídeos automáticos desde el 17 de diciembre de 2026. Sale de `docs/perfil-interweb.md`: léelo antes de escribir.
 
 **Molde de la voz** (de 95 a 120 palabras, de 38 a 48 segundos):
@@ -20,4 +22,4 @@ Formato principal de los vídeos automáticos desde el 17 de diciembre de 2026. 
 - Sin cifras de resultados, sin clientes inventados presentados como reales y sin promesas. «Si abriera…» es una suposición, y se nota.
 - Si un sector funciona (más de tres veces la mediana de la cuenta), los tres vídeos siguientes son de ese sector.
 
-**Sectores por hacer:** peluquería canina (23), centro de uñas (24), clínica dental, fisioterapia, estudio de tatuajes, inmobiliaria, taller, autoescuela, floristería, centro de estética, academia de baile, veterinario, reformas, cafetería.
+**Sectores por hacer:** peluquería canina (26), centro de uñas (27), clínica dental, fisioterapia, estudio de tatuajes, inmobiliaria, taller, autoescuela, floristería, centro de estética, academia de baile, veterinario, reformas, cafetería.

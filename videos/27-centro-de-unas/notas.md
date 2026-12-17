@@ -1,4 +1,4 @@
-# 24 · Si abriera un centro de uñas
+# 27 · Si abriera un centro de uñas
 
 - **Publicación:** lunes 21 de diciembre de 2026 · **Estado:** guion pendiente de aprobar y de voz
 - **Formato:** `docs/formato-si-abriera.md`

@@ -1,4 +1,4 @@
-# 24 · Si abriera un centro de uñas. Publicación: lunes 21 de diciembre de 2026.
+# 27 · Si abriera un centro de uñas. Publicación: lunes 21 de diciembre de 2026.
 formato: si-abriera
 duracion: 45
 voz: voz.mp3

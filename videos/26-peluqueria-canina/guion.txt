@@ -1,4 +1,4 @@
-# 23 · Si abriera una peluquería canina. Publicación: domingo 20 de diciembre de 2026.
+# 26 · Si abriera una peluquería canina. Publicación: domingo 20 de diciembre de 2026.
 formato: si-abriera
 duracion: 45
 voz: voz.mp3

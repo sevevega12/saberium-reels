@@ -18,12 +18,10 @@ Desde `montaje/`, con `voz.mp3` al lado y las carpetas `img` y `fu` del vídeo 2
 
 ## Para Instagram
 
-Una web puede ser un escaparate o puede trabajar contigo. 🏡
+Tu web puede ser un escaparate o puede trabajar contigo. 🏡
 
-Esta es la idea para una inmobiliaria: los pisos bien enseñados, visitas que se piden solas, conexión con tu programa y respuestas también cuando la oficina está cerrada. La inmobiliaria del vídeo es inventada, para enseñarte cómo funciona.
-
-¿Qué te gustaría que hiciera la tuya?
+Enseña tus pisos, apunta visitas y contesta aunque la oficina esté cerrada.
 
 Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
 
-#inmobiliaria #agenteinmobiliario #marketinginmobiliario #paginaweb #negociolocal
+#inmobiliaria #agenteinmobiliario #marketinginmobiliario #paginaweb

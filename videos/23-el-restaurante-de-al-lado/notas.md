@@ -17,14 +17,10 @@ Seve: «sigue con el del restaurante; no te enfoques tanto en la calidad del ví
 
 ## Para Instagram
 
-Viernes, nueve de la noche. Dos restaurantes, uno al lado del otro. ¿Por qué Marta entra siempre en el mismo? 🍽️
+En uno hay que llamar. En el otro reservas desde el móvil. ¿Dónde cena Marta? 🍽️
 
-Porque en uno hay que llamar y en el otro reserva desde el móvil. Porque a la quinta cena le invitan. Y porque, si trae a tres amigos, el postre lo pone la casa.
-
-No hace falta bajar precios: hace falta ponérselo fácil y darle un motivo para volver. Marta y los dos restaurantes son inventados, pero la idea te la puedes llevar tal cual.
-
-¿Cómo reservan mesa en el tuyo?
+Pónselo fácil y dale un motivo para volver.
 
 Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
 
-#restaurantes #hosteleria #marketingpararestaurantes #reservasonline #negociolocal
+#restaurantes #hosteleria #reservasonline #negociolocal

@@ -61,7 +61,7 @@ def persona(x,y,gi,ropa,pelo=(.05,.03,.02),piel=1,tipo='corto',paso=0.,braz=None
         pts=q if q else [(x0,0,1.40),(x0+.095*l,.03+.02*a,1.18),(x0+.115*l,-.02-.16*a,1.02),(x0+.06*l,-.08-.26*a,.86)]
         tubo(pts,.070,R,B,.054); esf(*pts[0],.074,R,B); u=Vector(pts[-1]); v=(u-Vector(pts[-2])).normalized(); h=u+v*.06; esf(*h,.056,P,B,(.8,.95,1.15)); cil(*u,.056,.03,R,B,rot=v.to_track_quat('Z','Y').to_euler())
     C=vac(0,-.015,1.72,B); C.rotation_euler=(0,0,mira); esf(0,0,0,.148,P,C,(.9,.95,1.13)); O=mat('ojo',(.012,.01,.01),.12)
-    for l in(-1,1): esf(.052*l,-.128,.018,.0155,O,C,(1,.6,1.25)); tubo([(.030*l,-.139,.058+emo*.012),(.052*l,-.142,.066),(.076*l,-.131,.058-emo*.012)],.0062,H,C); esf(.134*l,.0,-.005,.028,P,C,(.5,.9,1.2))
+    for l in(-1,1): esf(.052*l,-.128,.018,.0155,O,C,(1,.6,1.25)); ce=max(0,emo); al=max(0,-emo)*.005; tubo([(.030*l,-.139,.060+ce*.009+al),(.052*l,-.142,.068+al*1.3),(.076*l,-.131,.058-ce*.008+al)],.0062,H,C); esf(.134*l,.0,-.005,.028,P,C,(.5,.9,1.2))
     esf(0,-.147,-.018,.019,P,C,(.85,1,1.15)); tubo([(-.032,-.134,-.068-emo*.004),(0,-.142,-.074+emo*.011),(.032,-.134,-.068-emo*.004)],.0056,mat('boca',(.28,.07,.06),.5),C)
     if tipo=='corto': esf(0,.026,.045,.155,H,C,(.94,.95,.98)).rotation_euler=(-.28,0,0); esf(.02,-.05,.145,.09,H,C,(1.15,.9,.5))
     if tipo=='melena':
@@ -106,6 +106,8 @@ for x,y,g,r,p,t in((.62,4.0,math.pi/2,(.55,.30,.08),0,'corto'),(1.9,4.0,-math.pi
 CO=D.objects.new('c',D.cameras.new('c')); S.collection.objects.link(CO); S.camera=CO; c=CO.data; c.sensor_fit='VERTICAL'; c.sensor_height=24
 def camara(l,t,f,foco=None,ap=None): CO.location=l; CO.rotation_euler=(Vector(t)-Vector(l)).to_track_quat('-Z','Y').to_euler(); c.lens=f; c.dof.use_dof=bool(ap); c.dof.focus_distance=(Vector(foco or t)-Vector(l)).length; c.dof.aperture_fstop=ap or 8
 MAR=(.04,.10,.55)
+if PL=='vacio':
+    camara((0,-11.4,2.0),(0,2.8,2.95),25)
 if PL=='gancho':
     for x,y,g,r,p,t,q in((-2.2,.9,math.pi/2,MAR,1,'melena',1.1),(-.5,.5,math.pi/2,(.62,.34,.05),0,'corto',-1.0),(1.0,1.0,math.pi/2,(.45,.08,.07),2,'mono',.9),(2.55,1.9,math.pi*.82,(.60,.58,.52),3,'corto',-.8)): persona(x,y,g,r,(.06,.03,.02),p,t,q)
     camara((0,-11.4,2.0),(0,2.8,2.95),25)

@@ -1,9 +1,9 @@
-# 23 · El restaurante de al lado. Réplica adaptada. Falta la voz (23.mp3).
-1 | Así es como puedes robarle clientes al restaurante de al lado. Legalmente.
-2 | Esta es Marta. Es viernes, quiere cenar fuera y duda entre estos dos.
-3 | Mira el primero: para reservar hay que llamar. Y Marta no llama ni a su hermana.
-4 | Mira el segundo: hay una web. Elige día, elige hora... y mesa reservada. Primer cliente robado.
-5 | Pero ahora viene el truco. La web le dice que a la quinta cena, le regalan una. Y ya no se va al otro, porque la perdería.
-6 | Y eso no es lo mejor. Si trae a tres amigos, los postres son gratis. Esa misma noche lo manda al grupo.
-7 | Marta ya no es una clienta: es tu publicidad. Y te ha costado cuatro postres.
-8 | Y si no lo haces tú, lo hará el de al lado. Comenta web, y te enseñamos gratis cómo quedaría la tuya.
+# 23 · El restaurante de al lado. Guion nuevo, más corto (17-12-2026). Falta la voz (23.mp3).
+1 | Así puedes robarle clientes al restaurante de al lado. Legalmente.
+2 | Esta es Marta. Viernes, nueve de la noche, y duda entre estos dos.
+3 | En el primero hay que llamar. Y Marta no llama ni a su hermana.
+4 | En el segundo hay una web. Elige día, elige hora, y mesa reservada. Primer cliente robado.
+5 | Ahora viene el truco. A la quinta cena, una gratis. Marta ya lleva tres. ¿Se va a ir ahora al de al lado?
+6 | Y lo mejor: si trae a tres amigos, el postre lo pones tú. Esa misma noche lo manda al grupo.
+7 | Marta ya no es una clienta. Es tu publicidad. Y te ha costado cuatro postres.
+8 | Si no lo haces tú, lo hará el de al lado. Comenta web, y te enseñamos gratis cómo quedaría la tuya.

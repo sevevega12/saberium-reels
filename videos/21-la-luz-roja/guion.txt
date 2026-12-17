@@ -1,4 +1,4 @@
-# 21 · La luz roja. Publicación prevista: jueves 17 de diciembre de 2026.
+# 21 · La luz roja. Publicación: viernes 25 de diciembre de 2026.
 duracion: 32
 voz: voz.mp3
 1 | Si el castillo / de [Disney] | pasara de [sesenta] metros, | tendría que llevar / una luz [roja] arriba, | para que no chocaran / los *aviones*.

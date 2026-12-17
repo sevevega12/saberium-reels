@@ -4,3 +4,4 @@
 - **Qué cambia:** inmobiliaria inventada («Tramo»), azul de Saberium en lugar de amarillo. En el original el cliente edita la web desde un panel; aquí los cambios los hace Saberium gratis (norma del proyecto).
 - Las fotos son las 3D del vídeo 25 (`montaje/img` y `montaje/fu` de aquella carpeta).
 - **Seve (17-12-2026): le encanta el borrador.** Solo pide acortarlo un poco. `e.html` está hecho para el guion largo: ajustar las palabras al corto cuando llegue la voz.
+- **Reparto (17-12-2026):** lo termina el chat «A MI ESTILO», no la tarea de la noche. Al acabar: copiar el MP4 a `reels/2026-12-23-no-es-solo-una-web.mp4`, dejar aquí la descripción y los hashtags, y poner la fila del Registro en «vídeo aprobado». La tarea de las 9:50 lo publica el miércoles 23.

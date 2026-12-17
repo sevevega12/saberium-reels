@@ -23,3 +23,5 @@ Formato principal de los vídeos automáticos desde el 17 de diciembre de 2026. 
 - Si un sector funciona (más de tres veces la mediana de la cuenta), los tres vídeos siguientes son de ese sector.
 
 **Sectores por hacer:** peluquería canina (26), centro de uñas (27), clínica dental, fisioterapia, estudio de tatuajes, inmobiliaria, taller, autoescuela, floristería, centro de estética, academia de baile, veterinario, reformas, cafetería.
+
+**Fechas ocupadas:** antes de escribir, mira `registro.md`. Si un día ya tiene vídeo, no se escribe guion para ese día. El domingo 20 de diciembre solo hacen falta dos: domingo 27 y lunes 28.

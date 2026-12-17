@@ -69,6 +69,16 @@ Tiempos con 2 núcleos: unos 10,6 s por fotograma a 1080×1920 con 6 muestras y 
 
 `silencio: 0.115` en `guion.txt` hace que `timing.py` detecte también las pausas cortas de las comas. Con una fila por cada tramo, los subtítulos van mucho más clavados.
 
+### Luz por estados (desde el vídeo 19)
+
+La forma barata de tener luz 3D de verdad: se calcula la misma imagen una vez por cada estado de luz y la página funde unas con otras siguiendo la voz. Ejemplo en `videos/19-hasta-donde-llegas/3d/`:
+
+- `base19.py`: materiales, casas con tejado nevado (`Pueblo`, con ventanas y farolas que se encienden), pinos, tubos y textos.
+- `bombilla.py`: objeto de vidrio sobre fondo transparente. El color se calcula sobre negro y la silueta aparte; `capas.py` los une en PNG sin ruido en el vidrio. Unos 85 s por estado a 1191×1992.
+- `carretera.py`: viaje con cámara, desenfoque de movimiento y frenada. Unos 7,5 s por fotograma al 64 %; en movimiento no se nota que está ampliado. El plano final, quieto, va al 100 %.
+
+El primer subtítulo ya sale puesto en el fotograma 0, para que la miniatura tenga texto.
+
 ## Archivos
 
 | Archivo | Qué hace |

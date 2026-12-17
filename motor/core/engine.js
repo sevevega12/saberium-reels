@@ -84,10 +84,10 @@ function buildCaptions() {
 }
 function updateCaptions(t) {
   for (const s of capScreens) {
-    const on = t >= s.t0 && t < s.t1 + 0.45;
+    const on = (t >= s.t0 || s.t0 < 0.1) && t < s.t1 + 0.45;
     s.box.style.display = on ? 'flex' : 'none'; if (!on) continue;
     const outK = s.roll ? E.expo(seg(t, s.t1, s.t1 + 0.34)) : E.in2(seg(t, s.t1, s.t1 + 0.25));
-    const k = E.expo(seg(t, s.t0, s.t0 + 0.34));
+    const k = s.t0 < 0.1 ? 1 : E.expo(seg(t, s.t0, s.t0 + 0.34));   // el primer subtítulo ya está puesto en el fotograma 0 (miniatura)
     s.rows.forEach(r => { r.inn.style.transform = `translateY(${(1 - k) * 105 - outK * 105}%)`; });
     s.ws.forEach((w, i) => {
       const nxt = s.ws[i + 1]; const endT = nxt ? nxt.start : Math.min(w.end + 0.25, s.t1);

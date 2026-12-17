@@ -1,0 +1,736 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 5,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Alguien vive a quince minutos de ti y necesita un electricista hoy.",
+   "start": 0.15,
+   "end": 4.007,
+   "words": [
+    {
+     "w": "Alguien",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.423
+    },
+    {
+     "w": "vive",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.423,
+     "end": 0.696
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.696,
+     "end": 0.853
+    },
+    {
+     "w": "quince",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 0.853,
+     "end": 1.126
+    },
+    {
+     "w": "minutos",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.126,
+     "end": 1.515
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.515,
+     "end": 1.672
+    },
+    {
+     "w": "ti",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.672,
+     "end": 1.829
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.829,
+     "end": 1.986
+    },
+    {
+     "w": "necesita",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.986,
+     "end": 2.491
+    },
+    {
+     "w": "un",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.491,
+     "end": 2.648
+    },
+    {
+     "w": "electricista",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 2.648,
+     "end": 3.27
+    },
+    {
+     "w": "hoy.",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 3.767,
+     "end": 4.007
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Entra en tu web, la recorre entera y no encuentra si trabajas en su pueblo o solo en la ciudad.",
+   "start": 4.97,
+   "end": 10.564,
+   "words": [
+    {
+     "w": "Entra",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.97,
+     "end": 5.264
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.264,
+     "end": 5.432
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.432,
+     "end": 5.601
+    },
+    {
+     "w": "web,",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.601,
+     "end": 5.8
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.297,
+     "end": 6.453
+    },
+    {
+     "w": "recorre",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.453,
+     "end": 6.84
+    },
+    {
+     "w": "entera",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.84,
+     "end": 7.227
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 7.724,
+     "end": 7.88
+    },
+    {
+     "w": "no",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 7.88,
+     "end": 8.036
+    },
+    {
+     "w": "encuentra",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 8.036,
+     "end": 8.424
+    },
+    {
+     "w": "si",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 8.424,
+     "end": 8.58
+    },
+    {
+     "w": "trabajas",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 8.58,
+     "end": 8.967
+    },
+    {
+     "w": "en",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 8.967,
+     "end": 9.123
+    },
+    {
+     "w": "su",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 9.123,
+     "end": 9.28
+    },
+    {
+     "w": "pueblo",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 9.28,
+     "end": 9.551
+    },
+    {
+     "w": "o",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 9.551,
+     "end": 9.708
+    },
+    {
+     "w": "solo",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 9.708,
+     "end": 9.979
+    },
+    {
+     "w": "en",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 9.979,
+     "end": 10.136
+    },
+    {
+     "w": "la",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 10.136,
+     "end": 10.292
+    },
+    {
+     "w": "ciudad.",
+     "screen": 3,
+     "row": 0,
+     "style": "nuance",
+     "start": 10.292,
+     "end": 10.564
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Y como no quiere hacerte perder el tiempo, ni siquiera te llama para preguntarlo.",
+   "start": 11.427,
+   "end": 15.367,
+   "words": [
+    {
+     "w": "Y",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 11.427,
+     "end": 11.594
+    },
+    {
+     "w": "como",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 11.594,
+     "end": 11.884
+    },
+    {
+     "w": "no",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 11.884,
+     "end": 12.051
+    },
+    {
+     "w": "quiere",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.051,
+     "end": 12.341
+    },
+    {
+     "w": "hacerte",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 12.341,
+     "end": 12.755
+    },
+    {
+     "w": "perder",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 12.755,
+     "end": 13.045
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.045,
+     "end": 13.212
+    },
+    {
+     "w": "tiempo,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.212,
+     "end": 13.502
+    },
+    {
+     "w": "ni",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.502,
+     "end": 13.669
+    },
+    {
+     "w": "siquiera",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.669,
+     "end": 14.083
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.083,
+     "end": 14.25
+    },
+    {
+     "w": "llama",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 14.25,
+     "end": 14.54
+    },
+    {
+     "w": "para",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 14.54,
+     "end": 14.83
+    },
+    {
+     "w": "preguntarlo.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 14.83,
+     "end": 15.367
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Una web que dice claro, pueblo a pueblo, hasta dónde llegas, para que te llame sin dudar.",
+   "start": 16.45,
+   "end": 22.301,
+   "words": [
+    {
+     "w": "Una",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.45,
+     "end": 16.732
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.732,
+     "end": 16.924
+    },
+    {
+     "w": "que",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 16.924,
+     "end": 17.086
+    },
+    {
+     "w": "dice",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 17.086,
+     "end": 17.368
+    },
+    {
+     "w": "claro,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 17.368,
+     "end": 17.65
+    },
+    {
+     "w": "pueblo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.217,
+     "end": 18.512
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 18.512,
+     "end": 18.681
+    },
+    {
+     "w": "pueblo,",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 18.681,
+     "end": 18.977
+    },
+    {
+     "w": "hasta",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 19.474,
+     "end": 19.81
+    },
+    {
+     "w": "dónde",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 19.81,
+     "end": 20.147
+    },
+    {
+     "w": "llegas,",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 20.147,
+     "end": 20.484
+    },
+    {
+     "w": "para",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 20.981,
+     "end": 21.26
+    },
+    {
+     "w": "que",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 21.26,
+     "end": 21.421
+    },
+    {
+     "w": "te",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 21.421,
+     "end": 21.581
+    },
+    {
+     "w": "llame",
+     "screen": 3,
+     "row": 0,
+     "style": "key",
+     "start": 21.581,
+     "end": 21.861
+    },
+    {
+     "w": "sin",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 21.861,
+     "end": 22.021
+    },
+    {
+     "w": "dudar.",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 22.021,
+     "end": 22.301
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 23.254,
+   "end": 26.651,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 23.254,
+     "end": 23.721
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 23.721,
+     "end": 23.944
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 24.441,
+     "end": 24.591
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 24.591,
+     "end": 24.742
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 24.742,
+     "end": 25.228
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 25.228,
+     "end": 25.49
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 25.49,
+     "end": 25.752
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 25.752,
+     "end": 26.238
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 26.238,
+     "end": 26.388
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 26.388,
+     "end": 26.651
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 22.674,
+  "segments_found": 12,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.04,
+    "src_end": 3.16,
+    "start": 0.15,
+    "end": 3.27,
+    "text": "Alguien vive a quince minutos de ti y necesita un electricista"
+   },
+   {
+    "line": 1,
+    "src_start": 3.36,
+    "src_end": 3.6,
+    "start": 3.767,
+    "end": 4.007,
+    "text": "hoy."
+   },
+   {
+    "line": 2,
+    "src_start": 4.09,
+    "src_end": 4.92,
+    "start": 4.97,
+    "end": 5.8,
+    "text": "Entra en tu web,"
+   },
+   {
+    "line": 2,
+    "src_start": 5.09,
+    "src_end": 6.02,
+    "start": 6.297,
+    "end": 7.227,
+    "text": "la recorre entera"
+   },
+   {
+    "line": 2,
+    "src_start": 6.16,
+    "src_end": 9.0,
+    "start": 7.724,
+    "end": 10.564,
+    "text": "y no encuentra si trabajas en su pueblo o solo en la ciudad."
+   },
+   {
+    "line": 3,
+    "src_start": 9.39,
+    "src_end": 13.33,
+    "start": 11.427,
+    "end": 15.367,
+    "text": "Y como no quiere hacerte perder el tiempo, ni siquiera te llama para preguntarlo."
+   },
+   {
+    "line": 4,
+    "src_start": 13.94,
+    "src_end": 15.14,
+    "start": 16.45,
+    "end": 17.65,
+    "text": "Una web que dice claro,"
+   },
+   {
+    "line": 4,
+    "src_start": 15.47,
+    "src_end": 16.23,
+    "start": 18.217,
+    "end": 18.977,
+    "text": "pueblo a pueblo,"
+   },
+   {
+    "line": 4,
+    "src_start": 16.36,
+    "src_end": 17.37,
+    "start": 19.474,
+    "end": 20.484,
+    "text": "hasta dónde llegas,"
+   },
+   {
+    "line": 4,
+    "src_start": 17.57,
+    "src_end": 18.89,
+    "start": 20.981,
+    "end": 22.301,
+    "text": "para que te llame sin dudar."
+   },
+   {
+    "line": 5,
+    "src_start": 19.37,
+    "src_end": 20.06,
+    "start": 23.254,
+    "end": 23.944,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 5,
+    "src_start": 20.23,
+    "src_end": 22.44,
+    "start": 24.441,
+    "end": 26.651,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 29.25
+}

@@ -17,6 +17,7 @@ import numpy as np
 MOTOR = os.path.dirname(os.path.abspath(__file__))
 TOP, BOTTOM = 384, 1536
 DMIN, DMAX = 28.0, 35.0
+LARGO = (34.0, 50.0)   # 'formato: si-abriera' en guion.txt (Seve, 17-12-2026)
 CTA_SCREEN = "Comenta WEB y te enseñamos gratis cómo quedaría la tuya"
 
 
@@ -35,8 +36,11 @@ def main(vdir, mp4):
     dur = float(info['format']['duration']); size = int(info['format']['size'])
     v = next(s for s in info['streams'] if s['codec_type'] == 'video')
     final = os.path.basename(mp4) == 'reel.mp4'
-    if not DMIN <= dur <= DMAX:
-        errors.append(f"dura {dur:.1f} s; tiene que estar entre {DMIN:.0f} y {DMAX:.0f}")
+    g = os.path.join(vdir, 'guion.txt')
+    largo = os.path.exists(g) and any(l.replace(' ', '').startswith('formato:si-abriera') for l in open(g, encoding='utf-8'))
+    dmin, dmax = LARGO if largo else (DMIN, DMAX)
+    if not dmin <= dur <= dmax:
+        errors.append(f"dura {dur:.1f} s; tiene que estar entre {dmin:.0f} y {dmax:.0f}")
     if final:
         if (v['width'], v['height']) != (1080, 1920): errors.append(f"resolución {v['width']}x{v['height']}, no 1080x1920")
         if v['r_frame_rate'] not in ('30/1',): errors.append(f"fps {v['r_frame_rate']}, no 30")

@@ -1,0 +1,14 @@
+# 24 · Si abriera un centro de uñas. Publicación: lunes 21 de diciembre de 2026.
+formato: si-abriera
+duracion: 45
+voz: voz.mp3
+1 | Si abriera / un centro de [uñas], | no contestaría / ni un «¿precio?» / *más*.
+1 | Y tendría / la agenda [llena].
+2 | Haría [tres] cosas.
+3 +0.2 | Uno: | cada diseño, / en la web, | con su foto / y su [precio]. | Que lleguen / *decididas*.
+4 +0.2 | Dos: | una señal / al [reservar]. | La que deja / diez euros, / *viene*.
+5 +0.2 | Tres: | a las tres semanas, / un mensaje. | «Esa uña / ya pide [relleno]. | ¿Jueves / a las *cinco*?»
+6 +0.3 | Tú tienes las manos / [ocupadas]. | Que conteste / la *web*.
+7 | ¿Tienes / un centro de uñas?
+8 | Comenta [WEB],
+8 | y te enseñamos *gratis* / cómo quedaría la tuya.

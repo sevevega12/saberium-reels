@@ -1,25 +1,28 @@
 # Ideas para las historias
 
-Una fila por día. La tarea de la noche hace la del día que toca y, cuando queden menos de 5 por delante, añade 7 nuevas. Objetivo único: **leads**, es decir, que alguien responda WEB. No hacen falta aprobaciones (Seve, 16 de diciembre de 2026).
+Una fila por día. Cambiado el 17 de diciembre de 2026: **en cada foto tiene que quedar claro que hacemos webs** y cada día se habla a un sector. Cuando queden menos de 5 ideas por delante, se añaden 7. Objetivo: que alguien responda WEB.
 
-| Fecha | Idea | Fotos y textos | Objeto 3D |
-|---|---|---|---|
-| 2026-12-16 | La puerta | Hecha y publicada | Puerta |
-| 2026-12-17 | Regálate una web | Hecha | Móvil con lazo |
-| 2026-12-18 | Descuento de Navidad, −20 % | Hecha | Números gigantes |
-| 2026-12-19 | Te escriben y no contestas | 1 «Te escribieron a las once.» / «Contestaste al día siguiente.» · 2 «Tu web responde *al momento.*» · 3 «¿La ponemos *a trabajar?*» + WEB | Buzón que rebosa cartas; luego vacío y con la luz encendida |
-| 2026-12-20 | El domingo también buscan | 1 foto: «Es domingo. Tú descansas.» / «Tu web debería estar *abierta.*» + WEB | Persiana bajada con una rendija de luz |
-| 2026-12-21 | Letra que no se lee | 1 «¿Tu cliente necesita *esto* para leer tu web?» · 2 «Letra grande. Botones claros. *Y ya.*» · 3 «Te enseñamos gratis la tuya» + WEB | Lupa gigante; luego unas gafas plegadas |
-| 2026-12-22 | Lotería de Navidad | 1 foto: «Que te encuentren *no debería ser lotería.*» + WEB | Bola de sorteo de madera con la palabra WEB |
-| 2026-12-23 | Quedan 8 días del −20 % | 1 foto: «Quedan 8 días.» / «−20 % en tu web nueva, hasta el 31.» + WEB | Un 8 gigante |
-| 2026-12-24 | Felices fiestas | 1 foto, sin vender: «Felices *fiestas.*» / «De parte de Saberium.» | Bola de Navidad azul |
-| 2026-12-25 | Hoy no se vende | 1 foto, sin vender: «Hoy, *a descansar.*» | Taza caliente junto a una ventana de noche |
-| 2026-12-26 | No sales en el mapa | 1 «Tu calle sale en el mapa.» / «Tu negocio no.» · 2 «Lo ponemos *en su sitio.*» · 3 «¿Miramos el tuyo?» + WEB | Maqueta de calle sin chincheta; luego con ella |
-| 2026-12-27 | Cómo trabajamos | 1 foto: «1. Respondes WEB.» / «2. Te enseñamos gratis cómo quedaría.» / «3. *Tú decides.*» | Tres escalones |
-| 2026-12-28 | Santos Inocentes | 1 foto: «“Con Instagram *me vale.*”» / «Inocente.» + WEB | Muñeco de papel pegado a un móvil |
-| 2026-12-29 | Primera impresión | 1 «Tu local, impecable.» · 2 «Tu web, *esto.*» · 3 «Que se parezcan. Te enseñamos gratis cómo» + WEB | Escaparate iluminado; luego una caja de cartón arrugada |
-| 2026-12-30 | Mañana se acaba | 1 foto: «Mañana se acaba.» / «−20 % en tu web nueva.» + WEB | Reloj de arena casi vacío |
-| 2026-12-31 | Último día | 1 foto: «Último día del −20 %.» / «Empieza 2027 *con web nueva.*» + WEB | Copa o cotillón azul |
-| 2027-01-01 | Propósito | 1 foto: «Propósito de 2027:» / «que *te encuentren.*» + WEB | Calendario con la primera hoja |
+**Siempre tres fotos:** 1 el problema del sector, con su etiqueta «¡ATENCIÓN, …!» · 2 la web que le hacemos, en un móvil y legible · 3 la oferta. Modelo: `2026-12-18-tu-web/`.
 
-«+ WEB» significa que la última foto acaba en: «Te enseñamos gratis cómo quedaría. **Responde WEB** a esta historia.» Lo que va entre asteriscos va en cursiva (Lora).
+| Fecha | Etiqueta | 1 · Problema | 2 · La web que hacemos | 3 · Oferta |
+|---|---|---|---|---|
+| 2026-12-16 | — | La puerta. Publicada | | |
+| 2026-12-17 | — | Regálate una web. Publicada | | |
+| 2026-12-18 | ¿TIENES UN NEGOCIO? | Te buscan en Google y encuentran *esto.* Hecha | Te hacemos *una web así.* | −20 % hasta el 31 de diciembre |
+| 2026-12-19 | ¡ATENCIÓN, CENTROS DE UÑAS! | «¿Precio?» 40 veces al día, *con las manos ocupadas.* | Cada diseño con su foto y su precio. *Y reserva.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-20 | ¡ATENCIÓN, RESTAURANTES! | Tu carta es un PDF que hay que *ampliar con los dedos.* | La carta, a la primera. *Y mesa en tres toques.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-21 | ¡ATENCIÓN, INMOBILIARIAS! | Tu web parece *la misma que la de al lado.* | Tus pisos, en grande. *Y la visita, por WhatsApp.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-22 | ¡ATENCIÓN, TALLERES! | Que te encuentren *no debería ser lotería.* (bola de sorteo, por el día) | Qué arreglas, dónde estás *y cita hoy.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-23 | ¿TIENES UN NEGOCIO? | Empiezas 2027 *con la web de 2014.* | O con *una así.* | Quedan 8 días del −20 % |
+| 2026-12-24 | — | Una sola foto: «Felices fiestas, *de parte de Saberium.*» con la línea «Hacemos webs para negocios locales» | — | — |
+| 2026-12-25 | — | Una sola foto: «Hoy tú descansas. *Tu web, no.*» con la línea de siempre | — | — |
+| 2026-12-26 | ¡ATENCIÓN, CLÍNICAS DENTALES! | Le duele una muela un sábado. *Tu web no da cita.* | Cita a cualquier hora, *sin llamar.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-27 | ¡ATENCIÓN, FISIOS! | Nadie sabe *qué tratas.* | Dónde duele, qué haces *y cuándo puedes verle.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-28 | ¡ATENCIÓN, NEGOCIOS! | «Con Instagram *me vale.*» Inocente. | Instagram para que te conozcan. *La web para que te encuentren.* | Quedan 3 días del −20 % |
+| 2026-12-29 | ¡ATENCIÓN, PELUQUERÍAS CANINAS! | Coco ya no ve. *Y su dueña no se ha enterado.* | Un aviso a las seis semanas *y cita en tres toques.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-30 | ¿TIENES UN NEGOCIO? | Mañana se acaba *el −20 %.* | Esto es *lo que te llevas.* | Responde WEB hoy |
+| 2026-12-31 | ¿TIENES UN NEGOCIO? | Último día *del −20 %.* | Empieza 2027 *con una web así.* | Responde WEB hoy |
+| 2027-01-01 | — | Una sola foto: «Propósito de 2027: *que te encuentren.*» con la línea de siempre | — | — |
+| 2027-01-02 | ¡ATENCIÓN, GIMNASIOS! | En enero todos buscan gimnasio. *¿Encuentran el tuyo?* | Precios, horarios *y primera clase.* | Te enseñamos gratis cómo quedaría |
+
+Los textos se pueden afinar, pero la etiqueta, la web en la segunda foto y la oferta no se quitan.

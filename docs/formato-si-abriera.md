@@ -1,0 +1,23 @@
+# Formato «Si abriera…»
+
+Formato principal de los vídeos automáticos desde el 17 de diciembre de 2026. Sale de `docs/perfil-interweb.md`: léelo antes de escribir.
+
+**Molde de la voz** (de 95 a 120 palabras, de 38 a 48 segundos):
+
+> Si abriera [negocio], no [lo que hacen todos]. Y [lo que todos quieren]. Haría tres cosas.
+> Uno: [idea que se copia mañana]. [Por qué funciona, en una frase.]
+> Dos: [aviso o mensaje con gracia, entre comillas].
+> Tres: [algo que la web hace mientras el dueño trabaja o duerme].
+> [Frase de cierre con contraste.]
+> ¿Tienes [negocio]? Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.
+
+**Reglas**
+- Un solo sector por vídeo, dicho en la primera frase y escrito en la portada.
+- Las tres ideas tienen que servirle al dueño aunque no nos contrate. Si no las copiaría, se cambian.
+- Al menos una se ve en un móvil con una web inventada del sector, bonita y legible.
+- Primer fotograma: un objeto del sector, enorme, con algo absurdo pasando. Se entiende parado.
+- Muñecos u objetos con vida, un color por sector y cambio de plano cada 2 o 3 segundos.
+- Sin cifras de resultados, sin clientes inventados presentados como reales y sin promesas. «Si abriera…» es una suposición, y se nota.
+- Si un sector funciona (más de tres veces la mediana de la cuenta), los tres vídeos siguientes son de ese sector.
+
+**Sectores por hacer:** peluquería canina (23), centro de uñas (24), clínica dental, fisioterapia, estudio de tatuajes, inmobiliaria, taller, autoescuela, floristería, centro de estética, academia de baile, veterinario, reformas, cafetería.

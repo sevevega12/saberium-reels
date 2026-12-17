@@ -10,6 +10,13 @@ Decidido por Seve el 16 de diciembre de 2026: una idea distinta cada día, de un
 
 **−20 % en cualquier web nueva encargada hasta el 31 de diciembre de 2026, incluido.** Lo eligió Claude por encargo de Seve. Después de esa fecha no se publica ningún descuento hasta que Seve diga otro. Es la única excepción a la norma de no dar precios.
 
+## Que se vea lo que vendemos (Seve, 17 de diciembre de 2026)
+
+1. **Arriba, en todas las fotos:** logo de Saberium y «Hacemos webs para negocios locales».
+2. **Etiqueta de color con el sector:** «¡ATENCIÓN, PELUQUERÍAS!». Solo en la primera foto de la serie.
+3. **Foto 1, el problema,** concreto y reconocible. **Foto 2, la web que hacemos,** grande y legible en un móvil. **Foto 3, la oferta,** con lista corta y «Responde WEB».
+4. Prueba: alguien que no nos conoce ve solo una de las tres y sabe que hacemos webs. Si no, se rehace.
+
 ## Estilo
 
 - Un solo objeto 3D grande que cuente la idea sin leer nada, y un texto corto arriba a la izquierda. Se entiende en dos segundos.

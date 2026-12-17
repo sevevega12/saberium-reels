@@ -12,6 +12,11 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 
 ## 2. Decisiones cerradas
 
+- **Decisiones del 17 de diciembre de 2026 (mandan sobre todo lo anterior):**
+  - **Formato principal de los vídeos automáticos: «Si abriera…»** (`docs/formato-si-abriera.md`), sacado del perfil @interwebdesigns (`docs/perfil-interweb.md`). Se habla del negocio del que mira, no de la web. Duran de 38 a 48 segundos, con `formato: si-abriera` en `guion.txt`.
+  - **Carrusel cada día** e historias cada día, sin aprobación de Seve.
+  - **En cada historia y en cada lámina se tiene que ver que hacemos webs:** logo, «Hacemos webs para negocios locales» y una web en pantalla.
+  - **Enseñar resultados:** un día sí y otro no, el carrusel enseña webs terminadas o un antes y después.
 - **Decisiones del 16 de diciembre de 2026 (mandan sobre lo anterior):**
   - **El objetivo son los leads:** que el dueño de un negocio escriba. El precio da igual.
   - **Historias cada día, sin aprobación de Seve:** de una a tres fotos sencillas pero brutales, una idea distinta cada día. Todo está en `historias/README.md`.

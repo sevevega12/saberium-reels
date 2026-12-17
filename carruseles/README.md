@@ -1,10 +1,16 @@
 # Carruseles de Instagram
 
-Decidido por Seve el 16 de diciembre de 2026: martes y jueves, **sin su aprobación**. El objetivo es conseguir leads.
+Decidido por Seve: **uno cada día** (17 de diciembre de 2026; antes, martes y jueves), **sin su aprobación**. El objetivo es conseguir leads.
 
 - **Ideas:** `ideas.md`, con fecha. Se turnan las listas útiles y los antes y después de un sector, con webs y negocios inventados.
 - **Archivos:** de 5 a 8 JPEG de 1080x1350 en `AAAA-MM-DD-nombre/`, numerados, y `texto.txt` con la descripción y los hashtags, según el modelo del apartado 2 de `docs/instrucciones.md`.
 - **Publicación:** la tarea de las 9:50, con Windsor (`instagram_create_carousel_post`, `image_urls` en orden). Al terminar se apunta en `publicados.md`.
+
+## Que se vea lo que vendemos (17 de diciembre de 2026)
+
+- En todas las láminas, abajo: logo y «Hacemos webs para negocios locales».
+- Al menos dos láminas enseñan una web inventada, en un móvil o un portátil, grande y legible.
+- La portada nombra un sector. Se habla del negocio del que mira, no de la web.
 
 ## Estilo
 
@@ -16,4 +22,4 @@ Decidido por Seve el 16 de diciembre de 2026: martes y jueves, **sin su aprobaci
 
 ## Cómo se hacen
 
-Desde `carruseles/motor/`: `pip install bpy --break-system-packages`, `mkdir -p work`, `python3 escena.py lupa 34 20` (prueba, segundos) y `python3 escena.py lupa 100 40` (final, algo más de 1 minuto). Objetos hechos: cover (número), lupa, pin, estrella, precio, mensaje y web. Para uno nuevo basta dibujar su silueta con `shape()`. `python3 textos.py 100` pone los textos en `work/out_*.jpg`.
+Desde `carruseles/motor/`: `pip install bpy --break-system-packages`, `mkdir -p work`, `python3 escena.py lupa 34 20` (prueba, segundos) y `python3 escena.py lupa 100 40` (final, algo más de 1 minuto). Objetos hechos: cover (número), lupa, pin, estrella, precio, mensaje y web. `perro.py` hace a Coco, el caniche (perro_largo, perro_guapo, perro_oferta); con `NF=.5` y al 80 % tarda unos 4 minutos. `movil.py NOMBRE PCT MUESTRAS ALTO PANTALLA.png FONDO GX GZ GY PX PZ LENTE` mete cualquier pantalla en un móvil 3D. Las pantallas están en `pantallas/`, en HTML. Para un objeto nuevo basta dibujar su silueta con `shape()`. `python3 textos.py 100` pone los textos en `work/out_*.jpg`.

@@ -1,13 +1,26 @@
 # Ideas para los carruseles
 
-Martes y jueves. La tarea de la noche hace el del día que toca y, cuando queden menos de 3 por delante, añade 4 nuevas. Sin aprobación de Seve (16 de diciembre de 2026). Objetivo: leads.
+**Uno cada día** (Seve, 17 de diciembre de 2026). Cuando queden menos de 5 por delante, se añaden 7. Se turnan dos tipos:
 
-| Fecha | Idea | Láminas |
+- **A · «Si abriera…»:** tres ideas para un sector, con el molde de `docs/formato-si-abriera.md`. Modelo: `2026-12-18-peluqueria-canina/`.
+- **B · Enseñar webs:** la web de antes y la de después, o varias webs de un sector, inventadas. Que se vea el trabajo, en grande.
+
+| Fecha | Tipo | Idea |
 |---|---|---|
-| 2026-12-17 | 5 cosas que mira tu cliente antes de llamarte | Hecho |
-| 2026-12-22 | Antes y después: la web de un restaurante (inventado) | Portada «Misma cocina. *Otra web.*» · la carta en PDF → la carta que se lee · sin botón → «Reservar mesa» · fotos oscuras → el plato en grande · oferta |
-| 2026-12-24 | Tu web, lista para 2027 | Portada con casilla gigante · horarios de fiestas · teléfono que se pulsa · fotos de este año · formulario que funciona · oferta |
-| 2026-12-29 | 4 señales de que tu web se ha quedado vieja | Portada con «4» gigante · hay que ampliar para leer · el año de abajo no es este · pone «No seguro» · nadie sabe quién puede cambiarla · oferta |
-| 2026-12-31 | Cómo trabajamos, en 4 pasos | Portada · nos escribes WEB · te enseñamos gratis cómo quedaría · lo ajustamos contigo · se publica y los cambios te los hacemos nosotros · último día del −20 % |
-| 2027-01-05 | Carta a los Reyes de tu cliente | Portada con un sobre · «Un horario que sea verdad» · «Un botón para pedir cita» · «Saber cuánto cuesta» · «Que me contesten» · oferta |
-| 2027-01-07 | Instagram o web: qué hace cada uno | Portada con dos objetos · Instagram: que te conozcan · web: que te encuentren · Instagram: lo de hoy · web: lo de siempre · juntos · oferta |
+| 2026-12-17 | — | 5 cosas que mira tu cliente. Publicado |
+| 2026-12-18 | A | Si abriera una peluquería canina. Hecho |
+| 2026-12-19 | B | Misma cocina, *otra web*: antes y después de un restaurante |
+| 2026-12-20 | A | Si abriera un centro de uñas: precios con foto, señal al reservar, aviso a las tres semanas |
+| 2026-12-21 | B | Cuatro webs de inmobiliaria que no parecen la misma |
+| 2026-12-22 | A | Si abriera un taller: presupuesto con una foto, aviso de la ITV, estado del coche en el móvil |
+| 2026-12-23 | B | La misma barbería con tres webs: 2009, 2016 y hoy |
+| 2026-12-24 | B | Tu web, lista para 2027: horarios de fiestas, teléfono que se pulsa, fotos de este año |
+| 2026-12-25 | B | Un regalo: tres webs para mirar hoy (ejemplos nuestros, inventados) |
+| 2026-12-26 | A | Si abriera una clínica dental: cita en sábado, miedo explicado paso a paso, aviso de la revisión |
+| 2026-12-27 | B | Antes y después de una clínica de fisioterapia |
+| 2026-12-28 | A | Si abriera un estudio de tatuajes: calendario de huecos libres, idea y medida antes de escribir, cuidado del tatuaje por mensaje |
+| 2026-12-29 | B | Cómo hacemos una web, en 4 pasos, con la web creciendo en cada lámina |
+| 2026-12-30 | A | Si abriera una autoescuela: huecos de prácticas en el móvil, progreso del alumno, aprobados con su foto y permiso |
+| 2026-12-31 | B | Último día del −20 %: lo que te llevas con tu web |
+| 2027-01-01 | A | Si abriera un gimnasio en enero, qué haría en febrero |
+| 2027-01-02 | B | Antes y después de una floristería |

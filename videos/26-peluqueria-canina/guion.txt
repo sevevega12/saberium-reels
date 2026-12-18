@@ -1,8 +1,9 @@
 # 26 · Si abriera una peluquería canina. Publicación: domingo 20 de diciembre de 2026.
 formato: si-abriera
-duracion: 45
+duracion: 40
+silencio: 0.115
 voz: voz.mp3
-1 | Si abriera / una [peluquería canina], | no bajaría / ni un euro.
+1 | Si abriera / una [peluquería] [canina], | no bajaría / ni un euro.
 1 | Y tendría / lista de *espera*.
 2 | Haría [tres] cosas.
 3 +0.2 | Uno: | cada perro / que sale guapo, | a la [web].

@@ -1,0 +1,11 @@
+{
+ "archivo": "/home/claude/saberium-reels/videos/26-peluqueria-canina/out/reel.mp4",
+ "duracion": 40.0,
+ "errores": [],
+ "avisos": [
+  "texto pegado al borde o cortado: «Cita reservada»",
+  "texto pegado al borde o cortado: «Coco · martes 29 · 16:30»",
+  "texto pegado al borde o cortado: «Reservar»",
+  "texto pegado al borde o cortado: «¿Cuándo traesa Coco?»"
+ ]
+}

@@ -1,0 +1,122 @@
+/* 26 · peluquería canina: pared de color, estante desenfocado, mesa de acero oscuro, Coco en 3D */
+.pared{left:0;top:0;width:1080px;height:1920px}
+.p-alba{background:radial-gradient(ellipse 70% 45% at 55% 38%,#ffd08a,#ffb04a 55%,#f08a2e 100%)}
+.p-azul{background:radial-gradient(ellipse 70% 45% at 55% 38%,#4a78ff,#1447ea 55%,#0a22b8 100%);opacity:0}
+.p-noche{background:radial-gradient(ellipse 70% 45% at 50% 40%,#16216e,#070a3a 55%,#03041a 100%);opacity:0}
+.ventanal{left:-200px;top:-100px;width:1000px;height:1500px;background:linear-gradient(115deg,rgba(255,255,255,.22),rgba(255,255,255,0) 60%);transform:skewX(-12deg);filter:blur(30px)}
+.estante{left:440px;top:120px;width:700px;height:300px;filter:blur(9px);opacity:.9}
+.estante .balda{left:0;bottom:24px;width:760px;height:18px;border-radius:6px;background:linear-gradient(#fff6e8,#c98a4e)}
+.estante .bote{border-radius:16px 16px 10px 10px;box-shadow:inset 0 10px 0 rgba(255,255,255,.35)}
+.espejo{left:-140px;top:250px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.55),rgba(255,255,255,.12) 60%);box-shadow:0 0 0 18px rgba(255,240,220,.5);filter:blur(7px)}
+.relojpared{left:600px;top:170px;width:400px;height:170px;border-radius:24px;background:#020316;box-shadow:0 0 60px rgba(156,200,255,.25);filter:blur(1.5px);opacity:0}
+.relojpared b{left:0;top:0;width:400px;text-align:center;font:600 120px/170px 'DejaVu Sans Mono',monospace;color:#9CC8FF;text-shadow:0 0 24px #4a7dff}
+.mesa{left:-40px;top:1290px;width:1160px;height:700px;background:linear-gradient(180deg,#2a2e66,#12153f 8%,#0a0c2c 30%,#04051C);box-shadow:0 -30px 60px rgba(40,10,0,.35)}
+.brilloMesa{left:200px;top:14px;width:760px;height:60px;border-radius:50%;background:radial-gradient(ellipse,rgba(200,215,255,.22),transparent 70%)}
+.mesa .borde{left:0;top:0;width:1160px;height:10px;background:linear-gradient(90deg,#3a3f7a,#c9d3ff 45%,#3a3f7a);opacity:.85}
+
+.perro{left:0;top:0;width:1080px;height:1350px;transform-origin:540px 1350px}
+.perro img{left:0;top:0;width:1080px;height:1350px}
+.reflejo{filter:blur(4px)}
+.f1 img{filter:brightness(.95) sepia(.15)}
+.f2 img{filter:brightness(.82) sepia(.45) hue-rotate(-12deg)}
+.f3 img{filter:grayscale(.75) brightness(1.08)}
+.f4 img{filter:brightness(.62) sepia(.6)}
+
+/* price tag that hangs from the ear (image coordinates) */
+.etiq{left:790px;top:600px;width:10px;height:10px;transform-origin:5px 0}
+.etiq .hilo{left:4px;top:0;width:3px;height:120px;background:#5a3a1c;border-radius:2px}
+.etiq .cart{left:-110px;top:112px;width:230px;height:150px;border-radius:18px 18px 18px 18px;background:linear-gradient(180deg,#fffaf0,#f1e2c6);
+  box-shadow:0 18px 40px rgba(60,20,0,.35),inset 0 0 0 4px #fff;font:800 92px/150px 'Poppins';letter-spacing:-3px;color:#04051C;text-align:center;white-space:nowrap}
+.etiq .cart::before{content:'';position:absolute;left:103px;top:14px;width:24px;height:24px;border-radius:50%;background:#c98a4e;box-shadow:inset 0 2px 4px rgba(0,0,0,.4)}
+.etiq.web{left:540px;top:770px}
+.etiq.web .hilo{height:40px;background:#c99a2e;width:5px}
+.etiq.web .cart{left:-120px;top:36px;width:250px;height:150px;background:linear-gradient(180deg,#ffd76a,#e8a92a);color:#04051C;box-shadow:0 18px 40px rgba(60,20,0,.4),inset 0 0 0 5px #ffe9a8;border-radius:75px}
+.etiq.web .cart::before{display:none}
+
+.cuchilla{top:250px;width:12px;height:1110px;border-radius:6px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff 12%,#fff 88%,rgba(255,255,255,0));box-shadow:0 0 30px #fff,0 0 60px #9CC8FF}
+.labs{left:0;top:470px;width:1080px;height:80px}
+.labs .lb{left:120px;top:0;padding:0 26px;height:76px;border-radius:38px;background:#04051C;color:#fff;font:700 44px/76px 'Poppins'}
+.labs .lb.des{left:auto;right:120px;background:#0A22F1}
+.snip{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(ellipse 60% 40% at 50% 50%,rgba(255,255,255,.75),rgba(255,255,255,0) 70%);opacity:0}
+
+.tres{left:240px;top:400px;width:600px;height:880px;text-align:center;font:800 900px/880px 'Poppins';letter-spacing:0;
+  background:url(3d/img/largo.png) 50% 88%/2100px auto,#f3dfc0;-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 30px 40px rgba(90,40,0,.45));transform-origin:50% 50%}
+.chapa{left:860px;top:410px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2b8,#ffc34d 45%,#c98a1e);
+  box-shadow:0 14px 30px rgba(0,0,0,.35),inset 0 0 0 6px rgba(255,255,255,.35),inset 0 -6px 10px rgba(120,60,0,.35)}
+.chapa b{left:0;top:0;width:160px;text-align:center;font:800 104px/160px 'Poppins';color:#04051C}
+
+.semana,.anio{left:0;top:410px;width:1080px;height:260px}
+.semana .sl{left:290px;top:0;width:500px;height:190px;border-radius:34px;background:#04051C;box-shadow:0 18px 40px rgba(0,0,20,.45);padding-left:44px;font:italic 600 74px/190px 'Lora',serif;color:#9CC8FF;white-space:nowrap}
+.semana .sn{left:600px;top:0;width:170px;height:190px;overflow:hidden}
+.semana .rr{left:0;top:0;width:170px}
+.semana .rn{position:relative !important;height:190px;text-align:center;font:800 150px/190px 'Poppins';color:#fff}
+.anio .an{left:300px;top:0;width:480px;height:170px;overflow:hidden;border-radius:30px;background:#04051C;box-shadow:0 18px 40px rgba(60,20,0,.35)}
+.anio .ar{left:0;top:0;width:480px}
+.anio .ay{position:relative !important;height:170px;text-align:center;font:800 130px/170px 'Poppins';color:#fff;letter-spacing:-2px}
+.anio .al{left:0;top:186px;width:1080px;text-align:center;font:italic 600 52px/64px 'Lora',serif;color:#04051C}
+
+/* phone, designed at 446 x 986 inside a 470 x 1010 body */
+.movil{left:305px;top:300px;width:470px;height:1010px;border-radius:66px;background:linear-gradient(145deg,#2b2f55,#05061c);
+  box-shadow:0 50px 90px rgba(2,3,20,.55),inset 0 0 0 2px rgba(255,255,255,.25);transform-origin:50% 50%}
+.movil .brillo{left:-120px;top:-120px;width:710px;height:1250px;border-radius:120px;background:radial-gradient(ellipse at 50% 45%,rgba(120,160,255,.35),transparent 65%);opacity:.0}
+.pant{left:12px;top:12px;width:446px;height:986px;border-radius:56px;overflow:hidden;background:#fff6e9;color:#1c1430;font-family:'Poppins'}
+.pant.osc + .x{}
+.pant div,.pant span,.pant b,.pant i,.pant img,.pant u{position:absolute}
+.barra{left:0;top:0;width:446px;height:50px;z-index:5}
+.barra .hora{left:40px;top:14px;font:700 19px 'Poppins'}
+.barra .isl{left:163px;top:12px;width:120px;height:34px;border-radius:17px;background:#05061c}
+.barra .bat{left:376px;top:19px;width:34px;height:16px;border-radius:5px;border:2px solid #1c1430}
+.nav{left:24px;right:24px;top:62px;height:50px;display:flex;justify-content:space-between;align-items:center}
+.nav b,.nav span{position:relative !important}
+.nav b{font:700 28px 'Poppins'}
+.nav span{background:#1447ea;color:#fff;font:600 17px 'Poppins';padding:10px 18px;border-radius:99px}
+.h1{left:24px;top:128px;font:700 46px/50px 'Poppins';letter-spacing:-1.6px;white-space:nowrap}
+.h1 i{position:relative !important;font:italic 600 48px/50px 'Lora',serif;letter-spacing:0;color:#1447ea}
+.p1,.p2,.p3,.hecho{left:0;top:0;width:446px;height:986px}
+.ba{left:16px;top:250px;width:414px;height:400px;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#ffd9a0,#ffb74a)}
+.ba img{left:-50px;top:-70px;width:514px;height:643px}
+.ba .cl{left:0;top:0;width:414px;height:400px;overflow:hidden}
+.ba .lin{top:0;width:4px;height:400px;margin-left:-2px;background:#fff;box-shadow:0 0 14px rgba(0,0,0,.3)}
+.ba .lin::after{content:'';position:absolute;left:-20px;top:180px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.ba .ta,.ba .td{top:16px;padding:6px 14px;border-radius:99px;font:700 18px 'Poppins';background:#04051C;color:#fff}
+.ba .ta{left:16px}.ba .td{right:16px;background:#1447ea}
+.cap2{left:24px;top:664px;font:500 19px 'Poppins';color:#6b5f7d}
+.gal{left:16px;top:706px;width:414px;height:270px}
+.tile{position:relative !important;float:left;width:130px;height:130px;margin:0 12px 12px 0;border-radius:20px;overflow:hidden}
+.tile:nth-child(3n){margin-right:0}
+.tile img{left:-28px;top:-20px;width:186px;height:232px}
+
+.p2{background:#e9eefb}
+.p2 .ch{left:0;top:0;width:446px;height:150px;background:#1447ea;color:#fff;display:flex;align-items:flex-end;gap:16px;padding:0 24px 22px}
+.p2 .ch u,.p2 .ch div{position:relative !important}
+.p2 .ch u{width:62px;height:62px;border-radius:50%;border:3px solid #fff;background-size:190%;background-position:50% 35%;background-color:#ffd9a0}
+.p2 .ch b{position:relative !important;display:block;font:700 26px 'Poppins'}
+.p2 .ch small{display:block;font:400 17px 'Poppins';opacity:.85}
+.p2 .dia{left:0;top:330px;width:446px;text-align:center;font:500 18px 'Poppins';color:#6c7699}
+.bb{left:20px;max-width:350px;padding:18px 22px;border-radius:8px 28px 28px 28px;background:#fff;font:500 30px/38px 'Poppins';color:#1c1430;transform-origin:0 0;opacity:0;box-shadow:0 6px 16px rgba(20,30,80,.08)}
+.p2 .bb:nth-of-type(1){top:380px}
+.bb.txt:nth-of-type(1){}
+.yo{left:auto;right:20px;background:#1447ea;color:#fff;font-weight:600;border-radius:28px 8px 28px 28px;transform-origin:100% 0}
+.dots{width:110px;height:64px;padding:0}
+.dots i{top:26px;width:14px;height:14px;border-radius:50%;background:#9aa3c7}
+.dots i:nth-child(1){left:26px}.dots i:nth-child(2){left:48px}.dots i:nth-child(3){left:70px}
+
+.p3 .lab{left:24px;font:600 19px 'Poppins';color:#7a7290}
+.g3{left:16px;width:414px;height:68px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.g3 b{position:relative !important;border:2px solid #e8e3f2;border-radius:18px;text-align:center;font:600 22px/64px 'Poppins';background:#fff}
+.g3 b.s{background:#1447ea;border-color:#1447ea;color:#fff}
+.ok{left:16px;width:414px;top:760px;height:84px;border-radius:24px;background:#9db0f3;color:#fff;text-align:center;font:700 28px/84px 'Poppins'}
+.ok.s{background:#1447ea}
+.hecho{background:linear-gradient(180deg,#1447ea,#0a22b8);opacity:0;color:#fff}
+.hecho .tick{left:143px;top:250px;width:160px;height:160px;border-radius:50%;background:#fff}
+.hecho .tick::after{content:'';position:absolute;left:52px;top:36px;width:44px;height:76px;border-right:14px solid #1447ea;border-bottom:14px solid #1447ea;transform:rotate(45deg)}
+.hecho .ht{left:0;top:450px;width:446px;text-align:center;font:700 40px 'Poppins'}
+.hecho .hs{left:0;top:510px;width:446px;text-align:center;font:500 24px 'Poppins';opacity:.9}
+.toque{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(20,71,234,.45),rgba(20,71,234,.15) 60%,transparent 70%);border:3px solid rgba(20,71,234,.5);z-index:8}
+.noti{left:14px;top:96px;width:418px;height:92px;border-radius:26px;background:rgba(245,247,255,.96);box-shadow:0 10px 30px rgba(0,0,30,.35);z-index:9;
+  font:500 21px/26px 'Poppins';color:#1c1430;padding:20px 22px 0 92px;opacity:0}
+.noti b{position:relative !important;display:block;font-weight:700}
+.noti::before{content:'';position:absolute;left:20px;top:20px;width:54px;height:54px;border-radius:14px;background:#1447ea}
+.p2 .foto{left:20px;top:172px;width:230px;height:140px;border-radius:8px 24px 24px 24px;overflow:hidden;background:linear-gradient(180deg,#ffd9a0,#ffb74a)}
+.p2 .foto img{left:-40px;top:-30px;width:310px;height:388px}

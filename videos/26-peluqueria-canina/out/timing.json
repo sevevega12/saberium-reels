@@ -1,0 +1,944 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 8,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Si abriera una peluquería canina, no bajaría ni un euro. Y tendría lista de espera.",
+   "start": 0.15,
+   "end": 4.791,
+   "words": [
+    {
+     "w": "Si",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.283
+    },
+    {
+     "w": "abriera",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.283,
+     "end": 0.613
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.613,
+     "end": 0.844
+    },
+    {
+     "w": "peluquería",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 0.844,
+     "end": 1.371
+    },
+    {
+     "w": "canina,",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.371,
+     "end": 1.701
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.701,
+     "end": 1.834
+    },
+    {
+     "w": "bajaría",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.834,
+     "end": 2.263
+    },
+    {
+     "w": "ni",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.263,
+     "end": 2.396
+    },
+    {
+     "w": "un",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.396,
+     "end": 2.529
+    },
+    {
+     "w": "euro.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.529,
+     "end": 2.76
+    },
+    {
+     "w": "Y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.541,
+     "end": 3.685
+    },
+    {
+     "w": "tendría",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.685,
+     "end": 4.041
+    },
+    {
+     "w": "lista",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 4.041,
+     "end": 4.291
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 4.291,
+     "end": 4.435
+    },
+    {
+     "w": "espera.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 4.435,
+     "end": 4.791
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Haría tres cosas.",
+   "start": 5.623,
+   "end": 6.643,
+   "words": [
+    {
+     "w": "Haría",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.623,
+     "end": 6.108
+    },
+    {
+     "w": "tres",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 6.108,
+     "end": 6.303
+    },
+    {
+     "w": "cosas.",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.303,
+     "end": 6.643
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Uno: cada perro que sale guapo, a la web. El antes y el después. No hay mejor anuncio.",
+   "start": 7.585,
+   "end": 13.346,
+   "words": [
+    {
+     "w": "Uno:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 7.585,
+     "end": 7.924
+    },
+    {
+     "w": "cada",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 7.924,
+     "end": 8.263
+    },
+    {
+     "w": "perro",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 8.263,
+     "end": 8.602
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.602,
+     "end": 8.797
+    },
+    {
+     "w": "sale",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 8.797,
+     "end": 9.136
+    },
+    {
+     "w": "guapo,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 9.136,
+     "end": 9.475
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.475,
+     "end": 9.67
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 9.67,
+     "end": 9.865
+    },
+    {
+     "w": "web.",
+     "screen": 2,
+     "row": 0,
+     "style": "key",
+     "start": 9.865,
+     "end": 10.095
+    },
+    {
+     "w": "El",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 10.786,
+     "end": 10.988
+    },
+    {
+     "w": "antes",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 10.988,
+     "end": 11.338
+    },
+    {
+     "w": "y",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 11.338,
+     "end": 11.54
+    },
+    {
+     "w": "el",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 11.54,
+     "end": 11.742
+    },
+    {
+     "w": "después.",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 11.742,
+     "end": 12.092
+    },
+    {
+     "w": "No",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 12.092,
+     "end": 12.294
+    },
+    {
+     "w": "hay",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 12.294,
+     "end": 12.495
+    },
+    {
+     "w": "mejor",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 12.495,
+     "end": 12.846
+    },
+    {
+     "w": "anuncio.",
+     "screen": 4,
+     "row": 1,
+     "style": "nuance",
+     "start": 12.846,
+     "end": 13.346
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Dos: a las seis semanas, un mensaje. «A Coco ya no se le ven los ojos. ¿Le guardo hueco el martes?»",
+   "start": 14.318,
+   "end": 21.008,
+   "words": [
+    {
+     "w": "Dos:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 14.318,
+     "end": 14.56
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.56,
+     "end": 14.802
+    },
+    {
+     "w": "las",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.802,
+     "end": 15.044
+    },
+    {
+     "w": "seis",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.044,
+     "end": 15.286
+    },
+    {
+     "w": "semanas,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.286,
+     "end": 15.886
+    },
+    {
+     "w": "un",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.886,
+     "end": 16.127
+    },
+    {
+     "w": "mensaje.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 16.127,
+     "end": 16.727
+    },
+    {
+     "w": "«A",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.727,
+     "end": 16.969
+    },
+    {
+     "w": "Coco",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.969,
+     "end": 17.39
+    },
+    {
+     "w": "ya",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.39,
+     "end": 17.632
+    },
+    {
+     "w": "no",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.632,
+     "end": 17.874
+    },
+    {
+     "w": "se",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.874,
+     "end": 18.116
+    },
+    {
+     "w": "le",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 18.116,
+     "end": 18.357
+    },
+    {
+     "w": "ven",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 18.357,
+     "end": 18.599
+    },
+    {
+     "w": "los",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 18.599,
+     "end": 18.841
+    },
+    {
+     "w": "ojos.",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 18.841,
+     "end": 19.262
+    },
+    {
+     "w": "¿Le",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 19.262,
+     "end": 19.504
+    },
+    {
+     "w": "guardo",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 19.504,
+     "end": 19.925
+    },
+    {
+     "w": "hueco",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 19.925,
+     "end": 20.346
+    },
+    {
+     "w": "el",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 20.346,
+     "end": 20.587
+    },
+    {
+     "w": "martes?»",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 20.587,
+     "end": 21.008
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Tres: que reserven en tres toques, a las once de la noche, mientras yo duermo.",
+   "start": 22.01,
+   "end": 26.47,
+   "words": [
+    {
+     "w": "Tres:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 22.01,
+     "end": 22.231
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.231,
+     "end": 22.452
+    },
+    {
+     "w": "reserven",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.452,
+     "end": 23.001
+    },
+    {
+     "w": "en",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 23.001,
+     "end": 23.222
+    },
+    {
+     "w": "tres",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 23.222,
+     "end": 23.442
+    },
+    {
+     "w": "toques,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 23.442,
+     "end": 23.827
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.827,
+     "end": 24.048
+    },
+    {
+     "w": "las",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 24.048,
+     "end": 24.269
+    },
+    {
+     "w": "once",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 24.269,
+     "end": 24.654
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.654,
+     "end": 24.875
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.875,
+     "end": 25.096
+    },
+    {
+     "w": "noche,",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 25.096,
+     "end": 25.48
+    },
+    {
+     "w": "mientras",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 25.48,
+     "end": 25.865
+    },
+    {
+     "w": "yo",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 25.865,
+     "end": 26.086
+    },
+    {
+     "w": "duermo.",
+     "screen": 3,
+     "row": 0,
+     "style": "nuance",
+     "start": 26.086,
+     "end": 26.47
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "El corte dura seis semanas. El cliente, toda la vida del perro.",
+   "start": 27.762,
+   "end": 31.442,
+   "words": [
+    {
+     "w": "El",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 27.762,
+     "end": 27.968
+    },
+    {
+     "w": "corte",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 27.968,
+     "end": 28.325
+    },
+    {
+     "w": "dura",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 28.325,
+     "end": 28.682
+    },
+    {
+     "w": "seis",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 28.682,
+     "end": 28.888
+    },
+    {
+     "w": "semanas.",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 28.888,
+     "end": 29.397
+    },
+    {
+     "w": "El",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 29.397,
+     "end": 29.602
+    },
+    {
+     "w": "cliente,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 29.602,
+     "end": 29.96
+    },
+    {
+     "w": "toda",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.96,
+     "end": 30.317
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.317,
+     "end": 30.522
+    },
+    {
+     "w": "vida",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.522,
+     "end": 30.88
+    },
+    {
+     "w": "del",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 30.88,
+     "end": 31.085
+    },
+    {
+     "w": "perro.",
+     "screen": 1,
+     "row": 2,
+     "style": "nuance",
+     "start": 31.085,
+     "end": 31.442
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "¿Tienes peluquería canina?",
+   "start": 32.364,
+   "end": 33.574,
+   "words": [
+    {
+     "w": "¿Tienes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 32.364,
+     "end": 32.622
+    },
+    {
+     "w": "peluquería",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 32.622,
+     "end": 33.208
+    },
+    {
+     "w": "canina?",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 33.208,
+     "end": 33.574
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 34.066,
+   "end": 37.397,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 34.066,
+     "end": 34.466
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 34.466,
+     "end": 34.656
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 35.087,
+     "end": 35.245
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 35.245,
+     "end": 35.402
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 35.402,
+     "end": 35.91
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 35.91,
+     "end": 36.184
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 36.184,
+     "end": 36.458
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 36.458,
+     "end": 36.966
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 36.966,
+     "end": 37.123
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 37.123,
+     "end": 37.397
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 35.062,
+  "segments_found": 24,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.02,
+    "src_end": 2.63,
+    "start": 0.15,
+    "end": 2.76,
+    "text": "Si abriera una peluquería canina, no bajaría ni un euro."
+   },
+   {
+    "line": 1,
+    "src_start": 3.3,
+    "src_end": 4.55,
+    "start": 3.541,
+    "end": 4.791,
+    "text": "Y tendría lista de espera."
+   },
+   {
+    "line": 2,
+    "src_start": 5.16,
+    "src_end": 6.18,
+    "start": 5.623,
+    "end": 6.643,
+    "text": "Haría tres cosas."
+   },
+   {
+    "line": 3,
+    "src_start": 6.7,
+    "src_end": 9.21,
+    "start": 7.585,
+    "end": 10.095,
+    "text": "Uno: cada perro que sale guapo, a la web."
+   },
+   {
+    "line": 3,
+    "src_start": 9.79,
+    "src_end": 12.35,
+    "start": 10.786,
+    "end": 13.346,
+    "text": "El antes y el después. No hay mejor anuncio."
+   },
+   {
+    "line": 4,
+    "src_start": 12.9,
+    "src_end": 19.59,
+    "start": 14.318,
+    "end": 21.008,
+    "text": "Dos: a las seis semanas, un mensaje. «A Coco ya no se le ven los ojos. ¿Le guardo hueco el martes?»"
+   },
+   {
+    "line": 5,
+    "src_start": 20.17,
+    "src_end": 24.63,
+    "start": 22.01,
+    "end": 26.47,
+    "text": "Tres: que reserven en tres toques, a las once de la noche, mientras yo duermo."
+   },
+   {
+    "line": 6,
+    "src_start": 25.4,
+    "src_end": 29.08,
+    "start": 27.762,
+    "end": 31.442,
+    "text": "El corte dura seis semanas. El cliente, toda la vida del perro."
+   },
+   {
+    "line": 7,
+    "src_start": 29.78,
+    "src_end": 30.99,
+    "start": 32.364,
+    "end": 33.574,
+    "text": "¿Tienes peluquería canina?"
+   },
+   {
+    "line": 8,
+    "src_start": 31.26,
+    "src_end": 31.85,
+    "start": 34.066,
+    "end": 34.656,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 8,
+    "src_start": 32.17,
+    "src_end": 34.48,
+    "start": 35.087,
+    "end": 37.397,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 40.0
+}

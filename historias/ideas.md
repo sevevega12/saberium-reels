@@ -9,7 +9,7 @@ Una fila por día. Cambiado el 17 de diciembre de 2026: **en cada foto tiene que
 | 2026-12-16 | — | La puerta. Publicada | | |
 | 2026-12-17 | — | Regálate una web. Publicada | | |
 | 2026-12-18 | ¿TIENES UN NEGOCIO? | Te buscan en Google y encuentran *esto.* Hecha | Te hacemos *una web así.* | −20 % hasta el 31 de diciembre |
-| 2026-12-19 | ¡ATENCIÓN, CENTROS DE UÑAS! | «¿Precio?» 40 veces al día, *con las manos ocupadas.* | Cada diseño con su foto y su precio. *Y reserva.* | Te enseñamos gratis cómo quedaría |
+| 2026-12-19 | ¡ATENCIÓN, CENTROS DE UÑAS! | «¿Precio?» todo el día, *con las manos ocupadas.* Hecha (`2026-12-19-unas/`, bote de esmalte rojo, fondo ciruela) | Precio a la vista. *Y reserva sola.* (web «Nácar») | ¿Y la tuya? *Te la enseñamos gratis.* y −20 % |
 | 2026-12-20 | ¡ATENCIÓN, RESTAURANTES! | Tu carta es un PDF que hay que *ampliar con los dedos.* | La carta, a la primera. *Y mesa en tres toques.* | Te enseñamos gratis cómo quedaría |
 | 2026-12-21 | ¡ATENCIÓN, INMOBILIARIAS! | Tu web parece *la misma que la de al lado.* | Tus pisos, en grande. *Y la visita, por WhatsApp.* | Te enseñamos gratis cómo quedaría |
 | 2026-12-22 | ¡ATENCIÓN, TALLERES! | Que te encuentren *no debería ser lotería.* (bola de sorteo, por el día) | Qué arreglas, dónde estás *y cita hoy.* | Te enseñamos gratis cómo quedaría |

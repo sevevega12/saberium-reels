@@ -9,7 +9,7 @@
 |---|---|---|
 | 2026-12-17 | — | 5 cosas que mira tu cliente. Publicado |
 | 2026-12-18 | A | Si abriera una peluquería canina. Hecho |
-| 2026-12-19 | B | Misma cocina, *otra web*: antes y después de un restaurante |
+| 2026-12-19 | B | Misma cocina, *otra web*: antes y después de un restaurante. Hecho (`2026-12-19-misma-cocina/`, campana de servir y web «Casa Olmo») |
 | 2026-12-20 | A | Si abriera un centro de uñas: precios con foto, señal al reservar, aviso a las tres semanas |
 | 2026-12-21 | B | Cuatro webs de inmobiliaria que no parecen la misma |
 | 2026-12-22 | A | Si abriera un taller: presupuesto con una foto, aviso de la ITV, estado del coche en el móvil |

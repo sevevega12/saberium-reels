@@ -1,0 +1,848 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 8,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Si abriera un centro de uñas, no contestaría ni un «¿precio?» más. Y tendría la agenda llena.",
+   "start": 0.15,
+   "end": 6.204,
+   "words": [
+    {
+     "w": "Si",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.335
+    },
+    {
+     "w": "abriera",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.335,
+     "end": 0.795
+    },
+    {
+     "w": "un",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.795,
+     "end": 0.981
+    },
+    {
+     "w": "centro",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.981,
+     "end": 1.303
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.303,
+     "end": 1.489
+    },
+    {
+     "w": "uñas,",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.489,
+     "end": 1.811
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.811,
+     "end": 1.997
+    },
+    {
+     "w": "contestaría",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.997,
+     "end": 2.731
+    },
+    {
+     "w": "ni",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.731,
+     "end": 2.917
+    },
+    {
+     "w": "un",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.917,
+     "end": 3.102
+    },
+    {
+     "w": "«¿precio?»",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.102,
+     "end": 3.425
+    },
+    {
+     "w": "más.",
+     "screen": 1,
+     "row": 2,
+     "style": "nuance",
+     "start": 3.425,
+     "end": 3.61
+    },
+    {
+     "w": "Y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 4.044,
+     "end": 4.292
+    },
+    {
+     "w": "tendría",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 4.292,
+     "end": 4.908
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 4.908,
+     "end": 5.156
+    },
+    {
+     "w": "agenda",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 5.156,
+     "end": 5.772
+    },
+    {
+     "w": "llena.",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 5.772,
+     "end": 6.204
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Haría tres cosas.",
+   "start": 6.962,
+   "end": 8.022,
+   "words": [
+    {
+     "w": "Haría",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.962,
+     "end": 7.465
+    },
+    {
+     "w": "tres",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 7.465,
+     "end": 7.668
+    },
+    {
+     "w": "cosas.",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 7.668,
+     "end": 8.022
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Uno: cada diseño, en la web, con su foto y su precio. Que lleguen decididas.",
+   "start": 9.099,
+   "end": 14.468,
+   "words": [
+    {
+     "w": "Uno:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 9.099,
+     "end": 9.512
+    },
+    {
+     "w": "cada",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 9.512,
+     "end": 9.926
+    },
+    {
+     "w": "diseño,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 9.926,
+     "end": 10.516
+    },
+    {
+     "w": "en",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 10.516,
+     "end": 10.754
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 10.754,
+     "end": 10.991
+    },
+    {
+     "w": "web,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 10.991,
+     "end": 11.273
+    },
+    {
+     "w": "con",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 11.273,
+     "end": 11.511
+    },
+    {
+     "w": "su",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 11.511,
+     "end": 11.748
+    },
+    {
+     "w": "foto",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 11.748,
+     "end": 12.162
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 12.162,
+     "end": 12.4
+    },
+    {
+     "w": "su",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 12.4,
+     "end": 12.637
+    },
+    {
+     "w": "precio.",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 12.637,
+     "end": 13.051
+    },
+    {
+     "w": "Que",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 13.051,
+     "end": 13.289
+    },
+    {
+     "w": "lleguen",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 13.289,
+     "end": 13.703
+    },
+    {
+     "w": "decididas.",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 13.703,
+     "end": 14.468
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Dos: una señal al reservar. La que deja diez euros, viene.",
+   "start": 15.356,
+   "end": 18.967,
+   "words": [
+    {
+     "w": "Dos:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 15.356,
+     "end": 15.58
+    },
+    {
+     "w": "una",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.58,
+     "end": 15.968
+    },
+    {
+     "w": "señal",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 15.968,
+     "end": 16.356
+    },
+    {
+     "w": "al",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 16.356,
+     "end": 16.579
+    },
+    {
+     "w": "reservar.",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 16.579,
+     "end": 17.133
+    },
+    {
+     "w": "La",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.133,
+     "end": 17.356
+    },
+    {
+     "w": "que",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.356,
+     "end": 17.579
+    },
+    {
+     "w": "deja",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.579,
+     "end": 17.967
+    },
+    {
+     "w": "diez",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.967,
+     "end": 18.19
+    },
+    {
+     "w": "euros,",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 18.19,
+     "end": 18.578
+    },
+    {
+     "w": "viene.",
+     "screen": 2,
+     "row": 2,
+     "style": "nuance",
+     "start": 18.578,
+     "end": 18.967
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Tres: a las tres semanas, un mensaje. «Esa uña ya pide relleno. ¿Jueves a las cinco?»",
+   "start": 19.713,
+   "end": 26.614,
+   "words": [
+    {
+     "w": "Tres:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.713,
+     "end": 19.999
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.999,
+     "end": 20.285
+    },
+    {
+     "w": "las",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 20.285,
+     "end": 20.571
+    },
+    {
+     "w": "tres",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 20.571,
+     "end": 20.856
+    },
+    {
+     "w": "semanas,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 20.856,
+     "end": 21.565
+    },
+    {
+     "w": "un",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 21.565,
+     "end": 21.851
+    },
+    {
+     "w": "mensaje.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 21.851,
+     "end": 22.56
+    },
+    {
+     "w": "«Esa",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 22.56,
+     "end": 23.058
+    },
+    {
+     "w": "uña",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.058,
+     "end": 23.555
+    },
+    {
+     "w": "ya",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 23.555,
+     "end": 23.841
+    },
+    {
+     "w": "pide",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 23.841,
+     "end": 24.338
+    },
+    {
+     "w": "relleno.",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 24.338,
+     "end": 25.047
+    },
+    {
+     "w": "¿Jueves",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 25.047,
+     "end": 25.545
+    },
+    {
+     "w": "a",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 25.545,
+     "end": 25.83
+    },
+    {
+     "w": "las",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 25.83,
+     "end": 26.116
+    },
+    {
+     "w": "cinco?»",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 26.116,
+     "end": 26.614
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "Tú tienes las manos ocupadas. Que conteste la web.",
+   "start": 27.771,
+   "end": 30.311,
+   "words": [
+    {
+     "w": "Tú",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 27.771,
+     "end": 27.948
+    },
+    {
+     "w": "tienes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 27.948,
+     "end": 28.256
+    },
+    {
+     "w": "las",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 28.256,
+     "end": 28.433
+    },
+    {
+     "w": "manos",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 28.433,
+     "end": 28.74
+    },
+    {
+     "w": "ocupadas.",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 28.74,
+     "end": 29.31
+    },
+    {
+     "w": "Que",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 29.31,
+     "end": 29.487
+    },
+    {
+     "w": "conteste",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 29.487,
+     "end": 29.925
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.925,
+     "end": 30.102
+    },
+    {
+     "w": "web.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 30.102,
+     "end": 30.311
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "¿Tienes un centro de uñas?",
+   "start": 31.45,
+   "end": 32.609,
+   "words": [
+    {
+     "w": "¿Tienes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 31.45,
+     "end": 31.729
+    },
+    {
+     "w": "un",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 31.729,
+     "end": 31.89
+    },
+    {
+     "w": "centro",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 31.89,
+     "end": 32.169
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 32.169,
+     "end": 32.33
+    },
+    {
+     "w": "uñas?",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 32.33,
+     "end": 32.609
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 33.297,
+   "end": 36.541,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 33.297,
+     "end": 33.736
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 33.736,
+     "end": 33.947
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 34.351,
+     "end": 34.5
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 34.5,
+     "end": 34.649
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 34.649,
+     "end": 35.131
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 35.131,
+     "end": 35.39
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 35.39,
+     "end": 35.65
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 35.65,
+     "end": 36.132
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 36.132,
+     "end": 36.281
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 36.281,
+     "end": 36.541
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 33.437,
+  "segments_found": 26,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.02,
+    "src_end": 3.48,
+    "start": 0.15,
+    "end": 3.61,
+    "text": "Si abriera un centro de uñas, no contestaría ni un «¿precio?» más."
+   },
+   {
+    "line": 1,
+    "src_start": 3.77,
+    "src_end": 5.93,
+    "start": 4.044,
+    "end": 6.204,
+    "text": "Y tendría la agenda llena."
+   },
+   {
+    "line": 2,
+    "src_start": 6.4,
+    "src_end": 7.46,
+    "start": 6.962,
+    "end": 8.021,
+    "text": "Haría tres cosas."
+   },
+   {
+    "line": 3,
+    "src_start": 8.05,
+    "src_end": 13.42,
+    "start": 9.099,
+    "end": 14.469,
+    "text": "Uno: cada diseño, en la web, con su foto y su precio. Que lleguen decididas."
+   },
+   {
+    "line": 4,
+    "src_start": 13.82,
+    "src_end": 17.43,
+    "start": 15.356,
+    "end": 18.966,
+    "text": "Dos: una señal al reservar. La que deja diez euros, viene."
+   },
+   {
+    "line": 5,
+    "src_start": 17.61,
+    "src_end": 24.51,
+    "start": 19.713,
+    "end": 26.614,
+    "text": "Tres: a las tres semanas, un mensaje. «Esa uña ya pide relleno. ¿Jueves a las cinco?»"
+   },
+   {
+    "line": 6,
+    "src_start": 25.08,
+    "src_end": 27.62,
+    "start": 27.771,
+    "end": 30.312,
+    "text": "Tú tienes las manos ocupadas. Que conteste la web."
+   },
+   {
+    "line": 7,
+    "src_start": 28.47,
+    "src_end": 29.63,
+    "start": 31.45,
+    "end": 32.609,
+    "text": "¿Tienes un centro de uñas?"
+   },
+   {
+    "line": 8,
+    "src_start": 30.03,
+    "src_end": 30.68,
+    "start": 33.297,
+    "end": 33.947,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 8,
+    "src_start": 30.88,
+    "src_end": 33.07,
+    "start": 34.351,
+    "end": 36.541,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 39.14
+}

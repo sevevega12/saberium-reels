@@ -1,0 +1,736 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 6,
+ "cta_screen": "Comenta WEB y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Si el castillo de Disney pasara de sesenta metros, tendría que llevar una luz roja arriba, para que no chocaran los aviones.",
+   "start": 0.15,
+   "end": 6.8,
+   "words": [
+    {
+     "w": "Si",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.331
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.331,
+     "end": 0.511
+    },
+    {
+     "w": "castillo",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.511,
+     "end": 0.96
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.96,
+     "end": 1.14
+    },
+    {
+     "w": "Disney",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.14,
+     "end": 1.455
+    },
+    {
+     "w": "pasara",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.455,
+     "end": 1.903
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.903,
+     "end": 2.083
+    },
+    {
+     "w": "sesenta",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 2.083,
+     "end": 2.532
+    },
+    {
+     "w": "metros,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.532,
+     "end": 2.846
+    },
+    {
+     "w": "tendría",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.846,
+     "end": 3.294
+    },
+    {
+     "w": "que",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.294,
+     "end": 3.475
+    },
+    {
+     "w": "llevar",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.475,
+     "end": 3.789
+    },
+    {
+     "w": "una",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 3.789,
+     "end": 4.104
+    },
+    {
+     "w": "luz",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 4.104,
+     "end": 4.285
+    },
+    {
+     "w": "roja",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 4.285,
+     "end": 4.599
+    },
+    {
+     "w": "arriba,",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 4.599,
+     "end": 5.047
+    },
+    {
+     "w": "para",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 5.047,
+     "end": 5.362
+    },
+    {
+     "w": "que",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 5.362,
+     "end": 5.542
+    },
+    {
+     "w": "no",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 5.542,
+     "end": 5.723
+    },
+    {
+     "w": "chocaran",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 5.723,
+     "end": 6.171
+    },
+    {
+     "w": "los",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 6.171,
+     "end": 6.352
+    },
+    {
+     "w": "aviones.",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 6.352,
+     "end": 6.8
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Y ya nadie miraría el castillo. Solo la luz.",
+   "start": 8.112,
+   "end": 11.012,
+   "words": [
+    {
+     "w": "Y",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.112,
+     "end": 8.316
+    },
+    {
+     "w": "ya",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.316,
+     "end": 8.521
+    },
+    {
+     "w": "nadie",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.521,
+     "end": 8.877
+    },
+    {
+     "w": "miraría",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 8.877,
+     "end": 9.535
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 9.535,
+     "end": 9.74
+    },
+    {
+     "w": "castillo.",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 9.74,
+     "end": 10.247
+    },
+    {
+     "w": "Solo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 10.247,
+     "end": 10.603
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 10.603,
+     "end": 10.807
+    },
+    {
+     "w": "luz.",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 10.807,
+     "end": 11.012
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Una web antigua le hace lo mismo a tu negocio.",
+   "start": 12.354,
+   "end": 15.294,
+   "words": [
+    {
+     "w": "Una",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.354,
+     "end": 12.687
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.687,
+     "end": 12.913
+    },
+    {
+     "w": "antigua",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 12.913,
+     "end": 13.388
+    },
+    {
+     "w": "le",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.388,
+     "end": 13.579
+    },
+    {
+     "w": "hace",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.579,
+     "end": 13.912
+    },
+    {
+     "w": "lo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.912,
+     "end": 14.104
+    },
+    {
+     "w": "mismo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.104,
+     "end": 14.437
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 14.437,
+     "end": 14.628
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 14.628,
+     "end": 14.819
+    },
+    {
+     "w": "negocio.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 14.819,
+     "end": 15.294
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Tú trabajas bien, pero tu cliente no ve eso. Ve la web.",
+   "start": 16.276,
+   "end": 19.846,
+   "words": [
+    {
+     "w": "Tú",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.276,
+     "end": 16.501
+    },
+    {
+     "w": "trabajas",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.501,
+     "end": 17.058
+    },
+    {
+     "w": "bien,",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.058,
+     "end": 17.283
+    },
+    {
+     "w": "pero",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 17.283,
+     "end": 17.674
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 17.674,
+     "end": 17.899
+    },
+    {
+     "w": "cliente",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 17.899,
+     "end": 18.29
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 18.29,
+     "end": 18.514
+    },
+    {
+     "w": "ve",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 18.514,
+     "end": 18.739
+    },
+    {
+     "w": "eso.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 18.739,
+     "end": 19.13
+    },
+    {
+     "w": "Ve",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 19.13,
+     "end": 19.355
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 19.355,
+     "end": 19.58
+    },
+    {
+     "w": "web.",
+     "screen": 2,
+     "row": 0,
+     "style": "key",
+     "start": 19.58,
+     "end": 19.846
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Nosotros te la hacemos a tu altura: rápida, clara y pensada para el móvil.",
+   "start": 20.738,
+   "end": 24.868,
+   "words": [
+    {
+     "w": "Nosotros",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.738,
+     "end": 21.172
+    },
+    {
+     "w": "te",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 21.172,
+     "end": 21.346
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 21.346,
+     "end": 21.521
+    },
+    {
+     "w": "hacemos",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 21.521,
+     "end": 21.955
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 21.955,
+     "end": 22.13
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 22.13,
+     "end": 22.304
+    },
+    {
+     "w": "altura:",
+     "screen": 0,
+     "row": 1,
+     "style": "nuance",
+     "start": 22.304,
+     "end": 22.738
+    },
+    {
+     "w": "rápida,",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 22.738,
+     "end": 23.172
+    },
+    {
+     "w": "clara",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 23.172,
+     "end": 23.476
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.476,
+     "end": 23.651
+    },
+    {
+     "w": "pensada",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 23.651,
+     "end": 24.085
+    },
+    {
+     "w": "para",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.085,
+     "end": 24.389
+    },
+    {
+     "w": "el",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.389,
+     "end": 24.564
+    },
+    {
+     "w": "móvil.",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 24.564,
+     "end": 24.868
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 25.75,
+   "end": 29.401,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 25.75,
+     "end": 26.136
+    },
+    {
+     "w": "WEB,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 26.136,
+     "end": 26.32
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.051,
+     "end": 27.211
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.211,
+     "end": 27.371
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.371,
+     "end": 27.888
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 27.888,
+     "end": 28.167
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.167,
+     "end": 28.445
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.445,
+     "end": 28.962
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.962,
+     "end": 29.122
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.122,
+     "end": 29.401
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 27.353,
+  "segments_found": 15,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.01,
+    "src_end": 6.66,
+    "start": 0.15,
+    "end": 6.8,
+    "text": "Si el castillo de Disney pasara de sesenta metros, tendría que llevar una luz roja arriba, para que no chocaran los aviones."
+   },
+   {
+    "line": 2,
+    "src_start": 7.37,
+    "src_end": 10.27,
+    "start": 8.112,
+    "end": 11.012,
+    "text": "Y ya nadie miraría el castillo. Solo la luz."
+   },
+   {
+    "line": 3,
+    "src_start": 11.01,
+    "src_end": 13.95,
+    "start": 12.354,
+    "end": 15.294,
+    "text": "Una web antigua le hace lo mismo a tu negocio."
+   },
+   {
+    "line": 4,
+    "src_start": 14.63,
+    "src_end": 18.2,
+    "start": 16.276,
+    "end": 19.846,
+    "text": "Tú trabajas bien, pero tu cliente no ve eso. Ve la web."
+   },
+   {
+    "line": 5,
+    "src_start": 18.79,
+    "src_end": 22.92,
+    "start": 20.738,
+    "end": 24.868,
+    "text": "Nosotros te la hacemos a tu altura: rápida, clara y pensada para el móvil."
+   },
+   {
+    "line": 6,
+    "src_start": 23.5,
+    "src_end": 24.07,
+    "start": 25.75,
+    "end": 26.32,
+    "text": "Comenta WEB,"
+   },
+   {
+    "line": 6,
+    "src_start": 24.65,
+    "src_end": 27.0,
+    "start": 27.051,
+    "end": 29.401,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 32.0
+}

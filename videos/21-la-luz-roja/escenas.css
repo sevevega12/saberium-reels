@@ -1,0 +1,39 @@
+/* 21 · la luz roja: castillo de cuento en 3D al anochecer, baliza roja, móvil */
+.cast{left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.cast img{left:0;top:0;width:1080px;height:1920px}
+.glow{left:0;top:0;width:600px;height:600px;border-radius:50%;mix-blend-mode:screen;transform-origin:300px 300px;
+  background:radial-gradient(circle,rgba(255,235,225,1) 0 3%,rgba(255,60,40,.95) 7%,rgba(255,30,20,.45) 22%,rgba(255,20,10,.12) 45%,transparent 70%)}
+.halo{left:0;top:0;width:1080px;height:1920px;opacity:0;background:radial-gradient(circle at 50% 43%,#ff5a3c,#d0140c 40%,#6a0604 100%)}
+
+.cinta{left:0;top:0;width:1080px;height:1920px}
+.cinta .band{left:850px;top:0;width:64px;border-radius:6px 6px 0 0;background:linear-gradient(90deg,#c99a1a,#ffd54a 35%,#f2c02e 60%,#a87a10);
+  box-shadow:0 0 0 2px rgba(0,0,0,.25),0 20px 40px rgba(0,0,0,.4)}
+.cinta .band i{position:absolute;left:0;width:22px;height:3px;background:#2a1d05}
+.cinta .band i.big{width:40px;height:5px}
+.cinta .tag{left:610px;top:0;width:230px;height:84px;border-radius:20px;background:rgba(10,14,40,.72);backdrop-filter:blur(10px);
+  border:2px solid rgba(255,255,255,.35);color:#fff;font:700 50px/80px 'Poppins';text-align:center;letter-spacing:-1px;transform-origin:100% 50%}
+.cinta .tag span,.cinta .tag b{position:static !important;display:inline}
+.pie{left:0;top:1120px;width:1080px;height:800px;background:linear-gradient(180deg,rgba(4,5,28,0),rgba(4,5,28,.7) 40%,rgba(4,5,28,.9))}
+.cinta .tag.max{background:#e0201a;border-color:#ffd0c8;box-shadow:0 0 40px rgba(255,40,30,.7)}
+
+.avion{left:0;top:0;width:1080px;height:540px;transform-origin:540px 270px;filter:brightness(.8) drop-shadow(0 0 30px rgba(120,140,255,.25))}
+.avion img{left:0;top:0;width:1080px;height:540px}
+.avion .lz{width:22px;height:22px;border-radius:50%}
+.avion .roja{left:148px;top:345px;background:#ff3a2a;box-shadow:0 0 18px 6px rgba(255,50,30,.8)}
+.avion .verde{left:830px;top:208px;background:#4dff8a;box-shadow:0 0 18px 6px rgba(60,255,130,.7)}
+.avion .blanca{left:960px;top:112px;background:#fff;box-shadow:0 0 26px 10px rgba(255,255,255,.9)}
+
+.fondo{left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.fondo img{left:0;top:0;width:1080px;height:1920px}
+.rojo{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(circle at 50% 43%,#ff5a3c,#d0140c 40%,#6a0604 100%)}
+.mov{left:0;top:0;width:1080px;height:1920px;transform-origin:540px 900px}
+.mov img{left:0;top:0;width:1080px;height:1920px}
+.glow2{left:232px;top:-60px;width:600px;height:600px;border-radius:50%;mix-blend-mode:screen;
+  background:radial-gradient(circle,rgba(255,60,40,.9) 0 4%,rgba(255,30,20,.4) 18%,rgba(255,20,10,.1) 40%,transparent 65%)}
+.barrido{left:150px;width:780px;height:16px;margin-top:-8px;border-radius:8px;background:#9CC8FF;box-shadow:0 0 40px 14px rgba(10,34,241,.8),0 0 0 3px #fff}
+.lab{left:320px;top:430px;padding:18px 40px;border-radius:30px;background:rgba(255,255,255,.88);color:#04051C;font:700 60px/1.1 'Poppins';letter-spacing:-1px;
+  box-shadow:0 20px 50px rgba(0,0,0,.35);transform-origin:50% 100%}
+.chip{left:56px;padding:20px 32px;border-radius:26px;background:#0A22F1;color:#fff;font:700 46px/1.1 'Poppins';letter-spacing:-1px;
+  box-shadow:0 0 0 3px #9CC8FF,0 18px 40px rgba(10,34,241,.5);white-space:nowrap;transform-origin:0 50%}
+.suelo{left:0;top:1180px;width:1080px;height:740px;background:linear-gradient(180deg,rgba(4,5,28,0),rgba(4,5,28,.85) 45%,#04051C)}
+.tinte{left:240px;top:385px;width:590px;height:1290px;border-radius:50px;transform:rotate(-1.5deg);mix-blend-mode:multiply;background:radial-gradient(ellipse 120% 70% at 50% 0%,rgba(255,70,50,.75),rgba(255,120,100,.35) 60%,rgba(255,160,150,.2))}

@@ -27,4 +27,4 @@ Decidido por Seve el 16 de diciembre de 2026: una idea distinta cada día, de un
 
 ## Cómo se hacen
 
-Desde `historias/motor/`: `pip install bpy --break-system-packages`, `mkdir -p work`, `python3 escena.py p1 34 24` (prueba, unos segundos) y `python3 escena.py p1 100 56` (final, unos 3 minutos). Escenas hechas: p1, p2 y p3 (la puerta), nav y desc. Cada idea nueva añade su escena a `escena.py` y sus textos a `textos.py`. `python3 textos.py 100 ESCENA` pone los textos.
+Desde `historias/motor/`: `pip install bpy --break-system-packages`, `mkdir -p work`, `python3 escena.py p1 34 24` (prueba, unos segundos) y `python3 escena.py p1 100 56` (final, unos 3 minutos). Escenas hechas: p1, p2 y p3 (la puerta), nav y desc. Cada idea nueva añade su escena a `escena.py` y sus textos a `textos.py`. Desde el 18 de diciembre las escenas con móvil se hacen en `carruseles/motor/` (`esmalte.py`, `lupa.py`) y los textos en `historias/motor/textos-AAAA-MM-DD.py`. `lupa.py` (m1, m2, m3) trae una lupa de latón cuya lente enseña una imagen ampliada de verdad (`zoom=`). `python3 textos.py 100 ESCENA` pone los textos.

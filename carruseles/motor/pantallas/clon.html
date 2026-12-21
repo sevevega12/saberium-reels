@@ -1,0 +1,17 @@
+<style>*{margin:0;box-sizing:border-box}body{width:390px;height:844px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;background:#eef0f2;color:#333}
+.top{background:#3b5a7a;color:#fff;padding:46px 14px 12px;display:flex;align-items:center;gap:10px}.lg{width:34px;height:34px;border:2px solid #fff;border-radius:4px;display:grid;place-items:center;font-size:18px}
+.top b{font-size:17px}.top small{display:block;font-size:10px;opacity:.8}.hb{margin-left:auto;font-size:24px}
+.ban{height:170px;background:linear-gradient(#9aa7b4,#7d8b99);position:relative;display:grid;place-items:center;color:#fff;font-size:20px;font-weight:bold;text-shadow:0 1px 2px #0006}
+.ban:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,#ffffff10 0 12px,#00000008 12px 24px)}
+.bus{background:#fff;margin:-22px 12px 0;position:relative;padding:12px;border:1px solid #ccd;border-radius:3px}.bus div{border:1px solid #bbc;padding:8px;font-size:12px;color:#777;margin-bottom:6px}
+.bus a{display:block;background:#e8862a;color:#fff;text-align:center;font-weight:bold;padding:9px;font-size:13px}
+h2{font-size:14px;color:#3b5a7a;padding:14px 12px 6px;text-transform:uppercase;border-bottom:2px solid #e8862a;margin:0 12px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px}.c{background:#fff;border:1px solid #dde}.c i{display:block;height:66px;background:linear-gradient(135deg,#c6ccd3,#aab3bd)}.c p{font-size:10px;padding:5px;line-height:1.3}.c b{color:#e8862a;font-size:11px}
+.ft{font-size:9px;color:#999;text-align:center;padding:6px}</style>
+<div class=top><div class=lg>⌂</div><div><b id=n>Inmobiliaria García</b><small>Compra · Venta · Alquiler</small></div><div class=hb>≡</div></div>
+<div class=ban>Bienvenidos a nuestra web</div>
+<div class=bus><div>Tipo de inmueble ▾</div><div>Zona ▾</div><div>Precio máximo ▾</div><a>BUSCAR</a></div>
+<h2>Inmuebles destacados</h2>
+<div class=g><div class=c><i></i><p>Piso en venta<br><b>Consultar precio</b></p></div><div class=c><i></i><p>Piso en venta<br><b>Consultar precio</b></p></div><div class=c><i></i><p>Chalet en venta<br><b>Consultar precio</b></p></div><div class=c><i></i><p>Local en alquiler<br><b>Consultar precio</b></p></div></div>
+<div class=ft>© Todos los derechos reservados · Aviso legal · Cookies</div>
+<script>const q=new URLSearchParams(location.search).get('n');if(q)document.getElementById('n').textContent=decodeURIComponent(q)</script>

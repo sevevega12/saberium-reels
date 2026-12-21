@@ -1,6 +1,6 @@
 # 27 · Si abriera un centro de uñas
 
-- **Publicación:** lunes 21 de diciembre de 2026 · **Estado:** vídeo aprobado (montado por la tarea de producción el 19-12-2026, control sin errores, examen 33/40): `reels/2026-12-21-centro-de-unas.mp4`, 39 s
+- **Publicación:** lunes 21 de diciembre de 2026 · **Estado:** publicado el 21-12-2026 a las 9:52 (https://www.instagram.com/reel/DhNFzruis2u/, id 18100747553153245) · vídeo aprobado (montado por la tarea de producción el 19-12-2026, control sin errores, examen 33/40): `reels/2026-12-21-centro-de-unas.mp4`, 39 s
 - **Formato:** `docs/formato-si-abriera.md`
 - **Problema:** mensajes de «¿precio?» todo el día, plantones y clientas que no vuelven a tiempo · **Solución:** catálogo con precios, señal al reservar y aviso a las tres semanas
 - **E de valor:** enseñar

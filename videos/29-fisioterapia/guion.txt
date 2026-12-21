@@ -1,0 +1,15 @@
+# 29 · Si abriera una clínica de fisio. Publicación: lunes 28 de diciembre de 2026.
+formato: si-abriera
+duracion: 45
+silencio: 0.115
+voz: voz.mp3
+1 | Si abriera / una clínica de [fisio], | no esperaría / a que volvieran / con *dolor*.
+1 | Y mis pacientes / me mandarían / a toda su [familia].
+2 | Haría [tres] cosas.
+3 +0.2 | Uno: | los ejercicios de casa, / en [vídeo], / en la web. | Uno por lesión. | El papel con monigotes / acaba en la *lavadora*.
+4 +0.2 | Dos: | a los diez días / del alta, / un mensaje. | «¿Qué tal / esa [espalda]? | Si vuelve a tirar, / el jueves / tengo *hueco*.»
+5 +0.2 | Tres: | que reserven / desde la web / marcando dónde les [duele]. | Y que lleguen / con la ficha / ya *rellena*.
+6 +0.3 | La lesión / se cura / en la [camilla]. | El paciente / se gana / *fuera* de ella.
+7 | ¿Tienes / una clínica de fisio?
+8 | Comenta [WEB],
+8 | y te enseñamos *gratis* / cómo quedaría la tuya.

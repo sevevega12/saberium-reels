@@ -1,0 +1,15 @@
+# 30 · Si abriera una floristería. Publicación: miércoles 30 de diciembre de 2026.
+formato: si-abriera
+duracion: 44
+silencio: 0.115
+voz: voz.mp3
+1 | Si abriera / una [floristería], | no viviría / de San *Valentín*.
+1 | Y vendería ramos / todas las semanas / del [año].
+2 | Haría [tres] cosas.
+3 +0.2 | Uno: | cada ramo, / con su tarjeta / escrita a [mano]. | Y por detrás, / mi web. | Las flores se secan; / la tarjeta / se *guarda*.
+4 +0.2 | Dos: | apunto la fecha / de cada encargo. | A los once meses: | «El año pasado / le mandaste rosas / a [Marta]. | ¿Repetimos / el día *tres*?»
+5 +0.2 | Tres: | que encarguen / desde la [web] / mientras monto ramos. | Eligen el ramo, / escriben la tarjeta / y la hora de *entrega*.
+6 +0.3 | San Valentín / cae un [día]. | Los aniversarios, / *todos* los días.
+7 | ¿Tienes / una floristería?
+8 | Comenta [WEB],
+8 | y te enseñamos *gratis* / cómo quedaría la tuya.

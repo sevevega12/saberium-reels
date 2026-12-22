@@ -108,7 +108,8 @@ const ctaWords = [];
 function buildCTA() {
   const root = $('#cta');
   const said = CTA.words; const norm = s => s.toLowerCase().replace(/[.,:;]/g, '');
-  const rows = [['Comenta', 'WEB'], ['y', 'te', 'enseñamos', 'gratis'], ['cómo', 'quedaría', 'la', 'tuya']];
+  const KW = (TM.cta_screen || 'Comenta WEB').split(' ')[1];   // 'palabra:' en guion.txt
+  const rows = [['Comenta', KW], ['y', 'te', 'enseñamos', 'gratis'], ['cómo', 'quedaría', 'la', 'tuya']];
   let si = 0;
   rows.forEach((r, ri) => {
     const ln = el('div', 'ctaLn txt', root); ln.style.top = (Reel.opts.ctaTop || 760) + ri * 128 + 'px';
@@ -117,8 +118,8 @@ function buildCTA() {
       while (si < said.length && norm(said[si].w) !== norm(word)) si++;
       const w = said[si] || said[said.length - 1]; si++;
       const wd = el('span', 'wd' + (word === 'gratis' ? ' nu' : ''), inn);
-      const pill = el('span', 'pill' + (word === 'WEB' ? ' web' : ''), wd); el('span', 'tx', wd, word);
-      ctaWords.push({ w, wd, pill, web: word === 'WEB', row: ri, inn });
+      const pill = el('span', 'pill' + (word === KW ? ' web' : ''), wd); el('span', 'tx', wd, word);
+      ctaWords.push({ w, wd, pill, web: word === KW, row: ri, inn });
     });
   });
   const ec = $('#endcard');

@@ -11,7 +11,7 @@ Cambiado el 22 de diciembre de 2026: **solo inmobiliarias, sin 3D, y nunca lo mi
 | 2026-12-27 | Escaparate de inmobiliaria cerrado un domingo. «Domingo, 20:40. Está mirando pisos» · «¿Quién le contesta?» |
 | 2026-12-28 | Nota del móvil: lista de un propietario antes de llamar («que no me llamen 20», «ver a quién ha vendido aquí») |
 | 2026-12-29 | Cartel de «ABSTENERSE AGENCIAS» en una farola. «No odia a las agencias. Está cansado de que todas digan lo mismo» |
-| 2026-12-30 | Captura inventada: tres webs de agencia iguales. «Tapa el logo. ¿Cuál es la tuya?» |
+| 2026-12-30 | Nota del móvil de un agente a última hora: «llamar a Marta, llamar a Luis, llamar a los del ático…». «Mañana. Otra vez mañana» |
 | 2026-12-31 | Una foto: mesa de despacho vacía. «Último día del −20 % en tu web». Responde PISOS |
 | 2027-01-01 | Una foto: calle vacía por la mañana. «En enero se deciden muchas mudanzas» |
 | 2027-01-02 | Manos dando unas llaves. «Le da las llaves a alguien a quien ha buscado antes» |

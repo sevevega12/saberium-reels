@@ -1,0 +1,16 @@
+# 33 · Si abriera una inmobiliaria, no llamaría a un solo «se vende particular». Publicación: domingo 27 de diciembre de 2026.
+formato: si-abriera
+duracion: 45
+palabra: PISOS
+silencio: 0.115
+voz: voz.mp3
+1 | Si abriera / una [inmobiliaria], | no llamaría / a un solo | «se vende *particular*».
+1 | Que me llamen / [ellos].
+2 | Haría [tres] cosas.
+3 +0.2 | Uno: | una página / para cada [barrio]. | «¿Vendes tu piso / en Chamberí?» | El dueño deja / su calle | y su *teléfono*.
+4 +0.2 | Dos: | a las once / de la noche | contesta / el [WhatsApp]. | Pregunta los metros, / la planta, | y me deja / la llamada *preparada*.
+5 +0.2 | Tres: | subo el piso / una [vez] / a mi programa. | Y sale solo / en la *web*.
+6 +0.3 | Todas las agencias / [llaman]. | Yo querría ser / a la que *llaman*.
+7 | ¿Tienes / una inmobiliaria?
+8 | Comenta [PISOS],
+8 | y te enseñamos *gratis* / cómo quedaría la tuya.

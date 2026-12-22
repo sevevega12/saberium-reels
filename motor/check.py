@@ -18,7 +18,7 @@ MOTOR = os.path.dirname(os.path.abspath(__file__))
 TOP, BOTTOM = 384, 1536
 DMIN, DMAX = 28.0, 35.0
 LARGO = (34.0, 50.0)   # 'formato: si-abriera' en guion.txt (Seve, 17-12-2026)
-CTA_SCREEN = "Comenta WEB y te enseñamos gratis cómo quedaría la tuya"
+HISTORIA = (28.0, 45.0)   # 'formato: historia', escenas del oficio para inmobiliarias (22-12-2026)
 
 
 def probe(mp4):
@@ -38,7 +38,8 @@ def main(vdir, mp4):
     final = os.path.basename(mp4) == 'reel.mp4'
     g = os.path.join(vdir, 'guion.txt')
     largo = os.path.exists(g) and any(l.replace(' ', '').startswith('formato:si-abriera') for l in open(g, encoding='utf-8'))
-    dmin, dmax = LARGO if largo else (DMIN, DMAX)
+    hist = os.path.exists(g) and any(l.replace(' ', '').startswith('formato:historia') for l in open(g, encoding='utf-8'))
+    dmin, dmax = LARGO if largo else HISTORIA if hist else (DMIN, DMAX)
     if not dmin <= dur <= dmax:
         errors.append(f"dura {dur:.1f} s; tiene que estar entre {dmin:.0f} y {dmax:.0f}")
     if final:
@@ -64,7 +65,7 @@ def main(vdir, mp4):
     last = json.load(open(lay))[-1]['boxes']
     shown = ' '.join(b['txt'] for b in last if b['txt'] and b['txt'] != 'saberium.com · @saberium.studio')
     norm = lambda s: ' '.join(s.replace('\xa0', ' ').split())
-    if CTA_SCREEN not in norm(shown):
+    if tm.get('cta_screen', 'Comenta WEB y te enseñamos gratis cómo quedaría la tuya') not in norm(shown):
         errors.append(f"la frase de cierre no está literal al final; se ve: «{norm(shown)[:90]}»")
     if tm['duration'] - an.get('end0', tm['duration']) < 1.6:
         errors.append("la tarjeta final dura menos de 1,6 s")

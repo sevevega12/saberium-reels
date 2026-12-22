@@ -95,3 +95,7 @@ El primer subtítulo ya sale puesto en el fotograma 0, para que la miniatura ten
 Necesita Chrome en `/usr/bin/google-chrome` (o la variable `CHROME`), Playwright para Python, ffmpeg, numpy, scipy y las fuentes Poppins, Lora, Inter y DejaVu Sans Mono.
 
 El código del vídeo de la puerta (`codigo/02-la-puerta/`) se queda como ejemplo de un vídeo completo con escenas muy trabajadas, hecho antes del motor.
+
+## Palabra del cierre y formatos (22-12-2026)
+
+`palabra: PISOS` en `guion.txt` cambia la palabra del cierre en pantalla y en el control (sin ella, WEB). `formato: historia` acepta de 28 a 45 segundos.

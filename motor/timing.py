@@ -309,7 +309,7 @@ def main(vdir):
         L['words'] += p['words']; L['txt'].append(plain(p['markup']))
     out = {"fps": 30,
            "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
-           "cta_line": phrases[-1]['line'], "cta_screen": CTA_SCREEN, "lines": []}
+           "cta_line": phrases[-1]['line'], "cta_screen": CTA_SCREEN.replace("WEB", meta.get("palabra", "WEB")), "lines": []}
     if voice_info:
         out["voice"] = voice_info
     for n in sorted(lines):

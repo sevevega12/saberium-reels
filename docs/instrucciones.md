@@ -15,7 +15,10 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 - **Decisión del 22 de diciembre de 2026 (manda sobre lo anterior):** la **tarea de producción genera las voces** con el conector de ElevenLabs, que Seve deja conectado un mes (**hasta el 22 de enero de 2027 incluido**). Solo de guiones ya aprobados y que no tengan voz. Los pasos están en el apartado 4, «Voz». Pasada esa fecha, o si el conector no está, la fila va a «falta voz» y se avisa a Seve.
 - **Decisiones del 22 de diciembre de 2026 (mandan sobre todo lo anterior):**
   - **Historias y carruseles: solo inmobiliarias, sin 3D y distintos entre sí.** Normas en `historias/README.md` y `carruseles/README.md`; referencias en `docs/referencias-inmobiliarias.md`.
-  - **Enfocarse solo en inmobiliarias también en los vídeos:** Seve lo plantea; falta su confirmación. Mientras tanto no se aprueban los guiones 28 a 32.
+  - **Todo es solo para inmobiliarias, también los vídeos** (confirmado por Seve). La oferta son tres cosas y nada más: `docs/oferta.md`.
+  - **Cierre nuevo:** «Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya». Sustituye a «Comenta WEB» en voz, pantalla y descripción de los vídeos nuevos.
+  - **Vídeos para que un agente se los mande a otro:** escenas del oficio, con humor o verdad, y la web al final. Dibujo plano. Los vídeos 28 a 32 quedan aplazados.
+  - La regla de no repetir problema y sector se relaja: el sector siempre es el mismo; cambian la escena, el objeto y el gancho.
 - **Decisiones del 17 de diciembre de 2026 (mandan sobre todo lo anterior):**
   - **Formato principal de los vídeos automáticos: «Si abriera…»** (`docs/formato-si-abriera.md`), sacado del perfil @interwebdesigns (`docs/perfil-interweb.md`). Se habla del negocio del que mira, no de la web. Duran de 38 a 48 segundos, con `formato: si-abriera` en `guion.txt`.
   - **Carrusel cada día** e historias cada día, sin aprobación de Seve.

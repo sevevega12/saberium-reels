@@ -1,0 +1,14 @@
+# 35 · Domingo, once y diez de la noche. Una pareja acaba de decidir que vende su piso. Publicación: miércoles 30 de diciembre de 2026.
+formato: historia
+duracion: 38
+palabra: PISOS
+silencio: 0.115
+voz: voz.mp3
+1 | Domingo, / once y diez / de la [noche]. | Una pareja / acaba de decidir | que vende su *piso*.
+2 | Escribe / a [tres] / inmobiliarias.
+3 +0.2 | La primera contesta / el [lunes] / a mediodía. | La segunda, / el [martes].
+4 +0.2 | La tercera, / en el *acto*: | «¿En qué [calle] está? | ¿Cuántos metros / tiene? | ¿A qué hora / os llamamos / [mañana]?»
+5 +0.3 | En la oficina / no había [nadie]. | Era su *WhatsApp*.
+6 +0.3 | El lunes / a mediodía | llama la primera. | Y ya es / la [segunda].
+7 | Comenta [PISOS],
+7 | y te enseñamos *gratis* / cómo quedaría la tuya.

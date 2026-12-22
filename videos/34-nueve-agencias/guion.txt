@@ -1,0 +1,14 @@
+# 34 · He puesto mi piso en venta a las diez. A las once ya habían llamado nueve agencias. Publicación: lunes 28 de diciembre de 2026.
+formato: historia
+duracion: 38
+palabra: PISOS
+silencio: 0.115
+voz: voz.mp3
+1 | He puesto mi piso / en [venta] | a las diez. | A las once / ya habían llamado | [nueve] agencias.
+2 | Y las nueve / tenían un [comprador] / para mi piso. | Las *nueve*.
+3 +0.3 | Por la noche / he buscado [yo].
+4 | Una tenía / una página / de mi [barrio], | los pisos / que ha vendido / en mi calle, | y la cara / de quien iba a venir / a mi *casa*.
+5 +0.3 | Esa no me había / llamado. | La he llamado / [yo].
+6 | ¿Tienes / una inmobiliaria?
+7 | Comenta [PISOS],
+7 | y te enseñamos *gratis* / cómo quedaría la tuya.

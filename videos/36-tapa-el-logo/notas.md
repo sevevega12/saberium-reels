@@ -1,5 +1,6 @@
 # 36 · Tapa el logo de tu web. ¿Sabrías decir cuál es la tuya?
 
+- **Formato de la prueba:** C · Útil (`docs/prueba-formatos.md`)
 - **Publicación:** viernes 1 de enero de 2027 · **Estado:** guion aprobado (Seve ya no aprueba guiones uno a uno desde el 22-12-2026).
 - **Oferta:** `docs/oferta.md`. **Problema:** Muchas webs de agencia usan la misma plantilla · **Solución:** Diseño propio sin cambiar de CRM · **E de valor:** enseñar
 - **Para quién:** un agente que se lo mande a otro. Primero la escena del oficio; la web, al final.

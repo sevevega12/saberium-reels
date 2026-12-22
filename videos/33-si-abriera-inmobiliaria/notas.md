@@ -1,5 +1,6 @@
 # 33 · Si abriera una inmobiliaria, no llamaría a un solo «se vende particular».
 
+- **Formato de la prueba:** C · Útil (`docs/prueba-formatos.md`)
 - **Publicación:** domingo 3 de enero de 2027 · **Estado:** guion aprobado (Seve ya no aprueba guiones uno a uno desde el 22-12-2026).
 - **Oferta:** `docs/oferta.md`. **Problema:** Todos llaman a los mismos dueños · **Solución:** Página por barrio, WhatsApp que contesta y web conectada al CRM · **E de valor:** enseñar
 - **Para quién:** un agente que se lo mande a otro. Primero la escena del oficio; la web, al final.

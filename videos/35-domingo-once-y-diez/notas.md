@@ -1,5 +1,6 @@
 # 35 · Domingo, once y diez de la noche. Una pareja acaba de decidir que vende su piso.
 
+- **Formato de la prueba:** B · Historia (`docs/prueba-formatos.md`)
 - **Publicación:** miércoles 30 de diciembre de 2026 · **Estado:** guion aprobado (Seve ya no aprueba guiones uno a uno desde el 22-12-2026).
 - **Oferta:** `docs/oferta.md`. **Problema:** Nadie contesta fuera de horario y el dueño queda con otra · **Solución:** WhatsApp automatizado que pregunta y deja la llamada preparada · **E de valor:** emocionar
 - **Para quién:** un agente que se lo mande a otro. Primero la escena del oficio; la web, al final.

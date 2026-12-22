@@ -1,5 +1,6 @@
 # 37 · Diccionario inmobiliario
 
+- **Formato de la prueba:** A · Humor (`docs/prueba-formatos.md`)
 - **Publicación:** domingo 27 de diciembre de 2026 · **Estado:** guion aprobado (Seve ya no aprueba guiones uno a uno desde el 22-12-2026).
 - **Problema:** todas las webs de agencia usan las mismas frases · **Solución:** una web con textos y diseño propios · **E de valor:** entretener
 - **Por qué el primero:** lo entiende cualquiera que haya buscado piso, no solo un agente. Es el que más fácil se manda.

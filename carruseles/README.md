@@ -9,6 +9,7 @@ A Seve no le gustaban: «las historias y los carruseles son lo mismo, tienen que
 - **La historia y el carrusel del mismo día no comparten tema, foto, colores ni frases.**
 - Palabra para responder o comentar: **PISOS**.
 - **Las dos palabras (Seve, 22-12-2026): NUEVO y GRATIS.** El cierre es: «NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio» y «Comenta PISOS y te la enseñamos». Van en mayúsculas o en grande, una vez cada una. Manda sobre cualquier otro cierre. Lo gratis es el **diseño de esa página para verla**, nunca la web entera: que no se entienda otra cosa.
+- **La última lámina enseña la página** (`historias/motor/pagina-movil.png` u otro dibujo) con NUEVO y GRATIS en amarillo. Nada de solo texto blanco sobre azul: a Seve le parece plano.
 - **Sin descuentos:** el −20 % deja de anunciarse.
 - Referencias miradas en Instagram el 22 de diciembre: `docs/referencias-inmobiliarias.md`.
 - **El carrusel enseña algo que se guarda:** una lista, una prueba para hacer ahora en su web, un guion para una llamada, un antes y después. Plano y tipográfico: portada azul con una frase enorme, láminas blancas y trozos de web dibujados en HTML. Sin fotos de móviles.

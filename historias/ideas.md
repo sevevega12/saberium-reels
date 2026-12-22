@@ -12,9 +12,13 @@ Cambiado el 22 de diciembre de 2026: **solo inmobiliarias, sin 3D, y nunca lo mi
 | 2026-12-28 | Nota del móvil: lista de un propietario antes de llamar («que no me llamen 20», «ver a quién ha vendido aquí») |
 | 2026-12-29 | Cartel de «ABSTENERSE AGENCIAS» en una farola. «No odia a las agencias. Está cansado de que todas digan lo mismo» |
 | 2026-12-30 | Nota del móvil de un agente a última hora: «llamar a Marta, llamar a Luis, llamar a los del ático…». «Mañana. Otra vez mañana» |
-| 2026-12-31 | Una foto: mesa de despacho vacía con una libreta. «Propósito de enero: que los pisos vengan a mí» · la oferta NUEVO y GRATIS |
+| 2026-12-31 | Una foto: mesa de despacho vacía con una libreta. «Propósito de enero: que los pisos vengan a mí» · segunda foto: la oferta con el diseño de la página en el móvil y el regalo de Reyes |
 | 2027-01-01 | Una foto: calle vacía por la mañana. «En enero se deciden muchas mudanzas» |
 | 2027-01-02 | Manos dando unas llaves. «Le da las llaves a alguien a quien ha buscado antes» |
+| 2027-01-03 | El papel de la calle, versión Reyes: «REGALO DE REYES. Tu página para captar pisos, GRATIS, y te decimos cómo sales en Google y en ChatGPT. Hasta el 6 de enero» |
+| 2027-01-04 | Nota del móvil: carta a los Reyes de un agente («que los dueños cojan el teléfono», «una exclusiva, aunque sea pequeña») |
+| 2027-01-05 | La página en el móvil dentro de una caja de regalo abierta, dibujo plano. «Mañana se acaba el regalo de Reyes» · Responde PISOS |
+| 2027-01-06 | Una foto: roscón y café en una mesa. «Hoy es el último día para pedir el regalo» · Responde PISOS |
 
 ## Anteriores (formato viejo, no copiar)
 

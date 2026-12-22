@@ -9,8 +9,8 @@ A Seve no le gustaban: «las historias y los carruseles son lo mismo, tienen que
 - **La historia y el carrusel del mismo día no comparten tema, foto, colores ni frases.**
 - Palabra para responder o comentar: **PISOS**.
 - **Las dos palabras (Seve, 22-12-2026): NUEVO y GRATIS.** El cierre es: «NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio» y «Responde PISOS». Van en mayúsculas o en grande, una vez cada una. Manda sobre cualquier otro cierre. Lo gratis es el **diseño de esa página para verla**, nunca la web entera: que no se entienda otra cosa.
-- **La historia de la oferta no es un recuadro azul plano (Seve, 22-12-2026):** siempre con algo que mirar en el centro. Diseños de partida en `motor/opciones.py`: la página en el móvil, el papel de la calle, el edificio al anochecer y el mapa del barrio. Se van alternando, y nunca el mismo que en el carrusel de ese día. El móvil plano con la página sí vale.
-- **Sin descuentos:** el −20 % deja de anunciarse.
+- **La historia de la oferta no es un recuadro azul plano (Seve, 22-12-2026):** siempre con algo que mirar en el centro. Diseños de partida en `motor/opciones.py`: la página en el móvil, el papel de la calle, el edificio al anochecer y el mapa del barrio. **A Seve le gustan sobre todo la página en el móvil y el papel de la calle:** son las dos principales; las otras, de vez en cuando. Nunca el mismo que en el carrusel de ese día. El móvil plano con la página sí vale.
+- **Sin descuentos:** el −20 % deja de anunciarse. Las ofertas especiales, con sus fechas, están en `docs/ofertas.md`.
 - Referencias miradas en Instagram el 22 de diciembre: `docs/referencias-inmobiliarias.md`.
 - **La historia parece hecha con el móvil:** una foto realista de la calle, un portal, una cocina o una oficina, con una o dos frases cortas en etiqueta blanca, como las que pone cualquiera en Instagram. Una o dos fotos, no tres.
 - Solo la última lleva el recuadro azul con el logo, «Hacemos webs para inmobiliarias» y «Responde PISOS».
@@ -25,7 +25,7 @@ Decidido por Seve el 16 de diciembre de 2026: una idea distinta cada día, de un
 
 ## Descuento vigente
 
-**Ninguno.** El −20 % se retiró el 22 de diciembre de 2026: no se anuncia.
+**Ninguno.** El −20 % se retiró el 22 de diciembre de 2026: no se anuncia. Sí hay un regalo de Reyes del 26 de diciembre al 6 de enero: `docs/ofertas.md`.
 
 ## Que se vea lo que vendemos (Seve, 17 de diciembre de 2026)
 

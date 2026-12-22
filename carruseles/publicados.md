@@ -7,3 +7,4 @@
 | 2026-12-19 | 2026-12-19-misma-cocina | 18590970280072883 · https://www.instagram.com/p/DhH8ZjvDn38/ |
 | 2026-12-20 | 2026-12-20-centro-de-unas | 18656908120019522 · https://www.instagram.com/p/DhKhad8DApR/ |
 | 2026-12-21 | 2026-12-21-cuatro-inmobiliarias | 18011429627795606 · https://www.instagram.com/p/DhNGJXJCLAZ/ |
+| 2026-12-22 | 2026-12-22-taller | 17890011318512628 · https://www.instagram.com/p/DhPqwu_DqYE/ |

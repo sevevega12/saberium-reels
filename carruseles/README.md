@@ -1,5 +1,18 @@
 # Carruseles de Instagram
 
+## Norma nueva (Seve, 22 de diciembre de 2026: manda sobre todo lo demás de este archivo)
+
+A Seve no le gustaban: «las historias y los carruseles son lo mismo, tienen que ser diferentes» y «usas demasiado 3D».
+
+- **Solo inmobiliarias.** Se habla de lo que les preocupa: conseguir pisos que vender (captación), propietarios, exclusivas, llamadas y portales. La web es la herramienta, no el tema.
+- **Nada de 3D:** ni objetos gigantes ni móviles 3D.
+- **La historia y el carrusel del mismo día no comparten tema, foto, colores ni frases.**
+- Palabra para responder o comentar: **PISOS**.
+- Referencias miradas en Instagram el 22 de diciembre: `docs/referencias-inmobiliarias.md`.
+- **El carrusel enseña algo que se guarda:** una lista, una prueba para hacer ahora en su web, un guion para una llamada, un antes y después. Plano y tipográfico: portada azul con una frase enorme, láminas blancas y trozos de web dibujados en HTML. Sin fotos de móviles.
+- Tiene que servirle al agente aunque no nos contrate.
+- Modelo: `2026-12-23-el-que-vende/`, con `motor/plano-inmo.py CARPETA` (se cambia la lista `S`). Que no salgan todos con la misma composición: cambia lo que se dibuja en cada uno.
+
 Decidido por Seve: **uno cada día** (17 de diciembre de 2026; antes, martes y jueves), **sin su aprobación**. El objetivo es conseguir leads.
 
 - **Ideas:** `ideas.md`, con fecha. Se turnan las listas útiles y los antes y después de un sector, con webs y negocios inventados.

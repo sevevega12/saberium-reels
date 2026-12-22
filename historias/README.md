@@ -1,5 +1,19 @@
 # Historias de Instagram
 
+## Norma nueva (Seve, 22 de diciembre de 2026: manda sobre todo lo demás de este archivo)
+
+A Seve no le gustaban: «las historias y los carruseles son lo mismo, tienen que ser diferentes» y «usas demasiado 3D».
+
+- **Solo inmobiliarias.** Se habla de lo que les preocupa: conseguir pisos que vender (captación), propietarios, exclusivas, llamadas y portales. La web es la herramienta, no el tema.
+- **Nada de 3D:** ni objetos gigantes ni móviles 3D.
+- **La historia y el carrusel del mismo día no comparten tema, foto, colores ni frases.**
+- Palabra para responder o comentar: **PISOS**.
+- Referencias miradas en Instagram el 22 de diciembre: `docs/referencias-inmobiliarias.md`.
+- **La historia parece hecha con el móvil:** una foto realista de la calle, un portal, una cocina o una oficina, con una o dos frases cortas en etiqueta blanca, como las que pone cualquiera en Instagram. Una o dos fotos, no tres.
+- Solo la última lleva el recuadro azul con el logo, «Hacemos webs para inmobiliarias» y «Responde PISOS».
+- Modelo: `2026-12-23-el-balcon/`. Se monta con `motor/foto.py` (ejemplo en `motor/2026-12-23.py`). Las fotos están en `fotos/`; las genera el chat jefe con ElevenLabs. **Si no queda ninguna sin usar,** se hace una captura inventada (una nota del móvil, un chat entre dos agentes, un anuncio de «se vende»), nunca 3D.
+- No se presenta una foto de IA como un cliente, un piso o un caso real.
+
 Decidido por Seve el 16 de diciembre de 2026: una idea distinta cada día, de una a tres fotos sencillas pero brutales, sin encuestas. **Se publican solas, sin su aprobación.** El objetivo es conseguir leads.
 
 - **Ideas:** `ideas.md`, con fecha.

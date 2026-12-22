@@ -1,6 +1,6 @@
 # 35 · Domingo, once y diez de la noche. Una pareja acaba de decidir que vende su piso. Publicación: miércoles 30 de diciembre de 2026.
 formato: historia
-duracion: 38
+duracion: 35
 palabra: PISOS
 silencio: 0.115
 voz: voz.mp3

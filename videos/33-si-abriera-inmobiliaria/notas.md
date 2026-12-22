@@ -1,6 +1,6 @@
 # 33 · Si abriera una inmobiliaria, no llamaría a un solo «se vende particular».
 
-- **Publicación:** domingo 27 de diciembre de 2026 · **Estado:** guion pendiente (chat jefe, 22-12-2026). Falta que Seve lo apruebe.
+- **Publicación:** domingo 3 de enero de 2027 · **Estado:** guion aprobado (Seve ya no aprueba guiones uno a uno desde el 22-12-2026).
 - **Oferta:** `docs/oferta.md`. **Problema:** Todos llaman a los mismos dueños · **Solución:** Página por barrio, WhatsApp que contesta y web conectada al CRM · **E de valor:** enseñar
 - **Para quién:** un agente que se lo mande a otro. Primero la escena del oficio; la web, al final.
 
@@ -16,7 +16,7 @@ Tres: subo el piso una vez a mi programa. Y sale solo en la web.
 
 Todas las agencias llaman. Yo querría ser a la que llaman.
 
-¿Tienes una inmobiliaria? Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.
+¿Tienes una inmobiliaria? Comenta pisos, y te enseñamos gratis cómo quedaría la tuya.
 
 ## Imagen
 

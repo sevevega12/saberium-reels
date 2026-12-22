@@ -1,6 +1,6 @@
 # 36 · Tapa el logo de tu web. ¿Sabrías decir cuál es la tuya?
 
-- **Publicación:** viernes 1 de enero de 2027 · **Estado:** guion pendiente (chat jefe, 22-12-2026). Falta que Seve lo apruebe.
+- **Publicación:** viernes 1 de enero de 2027 · **Estado:** guion aprobado (Seve ya no aprueba guiones uno a uno desde el 22-12-2026).
 - **Oferta:** `docs/oferta.md`. **Problema:** Muchas webs de agencia usan la misma plantilla · **Solución:** Diseño propio sin cambiar de CRM · **E de valor:** enseñar
 - **Para quién:** un agente que se lo mande a otro. Primero la escena del oficio; la web, al final.
 
@@ -8,13 +8,13 @@
 
 Tapa el logo de tu web. ¿Sabrías decir cuál es la tuya?
 
-El mismo buscador. La misma foto de unas llaves. La misma frase: «Tu hogar es nuestra pasión».
+El mismo buscador. La misma foto de unas llaves. Los mismos tres iconos. Hasta el mismo azul.
 
 Ahora ponte en el dueño que duda entre tres agencias. Y las tres son la misma.
 
 No hace falta cambiar de programa. Subes los pisos donde siempre, y salen solos. Lo que cambia es lo que se ve.
 
-¿Tienes una inmobiliaria? Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.
+¿Tienes una inmobiliaria? Comenta pisos, y te enseñamos gratis cómo quedaría la tuya.
 
 ## Imagen
 

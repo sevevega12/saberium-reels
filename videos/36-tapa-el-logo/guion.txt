@@ -1,11 +1,11 @@
 # 36 · Tapa el logo de tu web. ¿Sabrías decir cuál es la tuya? Publicación: viernes 1 de enero de 2027.
 formato: historia
-duracion: 38
+duracion: 32
 palabra: PISOS
 silencio: 0.115
 voz: voz.mp3
 1 | Tapa el [logo] / de tu web. | ¿Sabrías decir / cuál es la *tuya*?
-2 | El mismo / [buscador]. | La misma foto / de unas llaves. | La misma frase: | «Tu hogar / es nuestra *pasión*».
+2 | El mismo / [buscador]. | La misma foto / de unas llaves. | Los mismos / tres [iconos]. | Hasta el mismo / *azul*.
 3 +0.3 | Ahora ponte / en el [dueño] | que duda / entre tres agencias. | Y las tres / son la *misma*.
 4 +0.3 | No hace falta / cambiar / de [programa]. | Subes los pisos / donde siempre, | y salen [solos]. | Lo que cambia / es lo que se *ve*.
 5 | ¿Tienes / una inmobiliaria?

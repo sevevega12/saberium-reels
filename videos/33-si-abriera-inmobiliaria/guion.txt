@@ -1,6 +1,6 @@
-# 33 · Si abriera una inmobiliaria, no llamaría a un solo «se vende particular». Publicación: domingo 27 de diciembre de 2026.
+# 33 · Si abriera una inmobiliaria, no llamaría a un solo «se vende particular». Publicación: domingo 3 de enero de 2027.
 formato: si-abriera
-duracion: 45
+duracion: 40
 palabra: PISOS
 silencio: 0.115
 voz: voz.mp3

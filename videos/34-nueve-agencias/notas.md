@@ -1,6 +1,6 @@
 # 34 · He puesto mi piso en venta a las diez. A las once ya habían llamado nueve agencias.
 
-- **Publicación:** lunes 28 de diciembre de 2026 · **Estado:** guion pendiente (chat jefe, 22-12-2026). Falta que Seve lo apruebe.
+- **Publicación:** lunes 28 de diciembre de 2026 · **Estado:** guion aprobado (Seve ya no aprueba guiones uno a uno desde el 22-12-2026).
 - **Oferta:** `docs/oferta.md`. **Problema:** Para el dueño todas las agencias dicen lo mismo · **Solución:** Una web que enseña barrio, ventas cercanas y quién va a ir · **E de valor:** entretener
 - **Para quién:** un agente que se lo mande a otro. Primero la escena del oficio; la web, al final.
 
@@ -12,7 +12,7 @@ Por la noche he buscado yo. Una tenía una página de mi barrio, los pisos que h
 
 Esa no me había llamado. La he llamado yo.
 
-¿Tienes una inmobiliaria? Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.
+¿Tienes una inmobiliaria? Comenta pisos, y te enseñamos gratis cómo quedaría la tuya.
 
 ## Imagen
 

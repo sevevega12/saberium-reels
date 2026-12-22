@@ -1,6 +1,6 @@
 # 34 · He puesto mi piso en venta a las diez. A las once ya habían llamado nueve agencias. Publicación: lunes 28 de diciembre de 2026.
 formato: historia
-duracion: 38
+duracion: 31.5
 palabra: PISOS
 silencio: 0.115
 voz: voz.mp3

@@ -6,7 +6,7 @@ Hay dos copias idénticas: `claude/prompt-maestro-reel.md` en el proyecto y `doc
 
 ## Lo que recibes
 
-- La carpeta `videos/NN-nombre/` con `guion.txt` (ya aprobado por Seve), `notas.md` (idea visual, metáfora, mundo visual, pieza protagonista, descripción y hashtags) y `voz.mp3`.
+- La carpeta `videos/NN-nombre/` con `guion.txt` (ya aprobado por Seve), `notas.md` (idea visual, metáfora, mundo visual, pieza protagonista, descripción y hashtags) y `voz.mp3`. Si falta la voz y el guion está aprobado, la tarea de producción la genera con ElevenLabs hasta el 22 de enero de 2027 (`docs/instrucciones.md`, apartado 4, «Voz»).
 - El motor (`motor/README.md`) y el modelo `videos/00-plantilla/`. Léelos antes de escribir nada.
 - `docs/instrucciones.md`: identidad visual, reglas que no se saltan y lo que ya se probó.
 
@@ -40,5 +40,5 @@ Hay dos copias idénticas: `claude/prompt-maestro-reel.md` en el proyecto y `doc
 - Lemas inventados. La tarjeta final lleva el logo y el cierre, nada más.
 - Usar o imitar la web, el logo o la interfaz de un negocio o una aplicación real. La web «mala» es genérica e inventada.
 - Inventar clientes, reseñas, cifras o resultados; prometer ventas o posiciones en Google; dar precios.
-- Generar otra voz, cambiar su velocidad o su tono, o reordenar sus palabras.
-- Publicar o gastar créditos de pago. Publicar es trabajo de la tarea de las 9:50, y solo con el vídeo aprobado.
+- Generar otra voz cuando ya existe `voz.mp3`, cambiar su velocidad o su tono, o reordenar sus palabras.
+- Publicar, o gastar créditos de pago en algo que no sea la voz de un guion aprobado. Publicar es trabajo de la tarea de las 9:50, y solo con el vídeo aprobado.

@@ -22,6 +22,10 @@ Formato principal de los vídeos automáticos desde el 17 de diciembre de 2026. 
 - Sin cifras de resultados, sin clientes inventados presentados como reales y sin promesas. «Si abriera…» es una suposición, y se nota.
 - Si un sector funciona (más de tres veces la mediana de la cuenta), los tres vídeos siguientes son de ese sector.
 
-**Sectores por hacer:** peluquería canina (26), centro de uñas (27), clínica dental, fisioterapia, estudio de tatuajes, inmobiliaria, taller, autoescuela, floristería, centro de estética, academia de baile, veterinario, reformas, cafetería.
+**Sectores hechos o escritos:** peluquería canina (26), centro de uñas (27), taller (28), fisioterapia (29), floristería (30), autoescuela (31) y gimnasio (32).
+
+**Antes de escribir,** busca en Instagram si otra cuenta ya ha hecho ese sector con este formato (`docs/referencias-encontradas.md`): no se repite ni su gancho ni su primer fotograma.
+
+**Sectores por hacer:** clínica dental, estudio de tatuajes, inmobiliaria, centro de estética, academia de baile, veterinario, reformas, cafetería.
 
 **Fechas ocupadas:** antes de escribir, mira `registro.md`. Si un día ya tiene vídeo, no se escribe guion para ese día. El domingo 20 de diciembre solo hacen falta dos: domingo 27 y lunes 28.

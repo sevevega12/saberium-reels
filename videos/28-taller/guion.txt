@@ -8,7 +8,7 @@ voz: voz.mp3
 2 | Haría [tres] cosas.
 3 +0.2 | Uno: | antes de cambiar / una pieza, | foto al móvil / del [cliente]. | La vieja / al lado de la nueva. | Nadie discute / lo que *ve*.
 4 +0.2 | Dos: | un mes antes / de la [ITV], / un mensaje. | «Tu Ibiza pasa la ITV / el día catorce. | ¿Le echamos un ojo / el *lunes*?»
-5 +0.2 | Tres: | en la [web], / cómo va su coche. | Recibido, / en el elevador, / [listo]. | Ni una llamada / de «¿está *ya*?».
+5 +0.2 | Tres: | en la [web], / un botón / para cada *ruido*. | Chirría, / golpea / o silba. | Lo pulsan, / piden [hora], | y yo ya sé / por dónde *empezar*.
 6 +0.3 | Al mecánico / no se le elige / por [precio]. | Se le elige / porque se *fía*.
 7 | ¿Tienes / un taller?
 8 | Comenta [WEB],

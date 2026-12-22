@@ -1,0 +1,15 @@
+# 32 · Si abriera un gimnasio. Publicación: viernes 1 de enero de 2027.
+formato: si-abriera
+duracion: 43
+silencio: 0.115
+voz: voz.mp3
+1 | Si abriera / un [gimnasio], | no presumiría / de *enero*.
+1 | Presumiría / de [marzo].
+2 | Haría [tres] cosas.
+3 +0.2 | Uno: | el primer día, / alguien te [espera]. | Sabe tu nombre / y tiene / tu rutina hecha. | Nadie vuelve / adonde pasó *vergüenza*.
+4 +0.2 | Dos: | si alguien falta / dos semanas, / un mensaje. | «Dani, / hoy no hace falta / entrenar. | Solo [venir]. | ¿Te espero / a las *siete*?»
+5 +0.2 | Tres: | en la [web], / a qué hora / hay menos gente. | Y el alta, / ahí mismo. | Quien empieza / no busca máquinas: | busca / que no le *miren*.
+6 +0.3 | Apuntarse / es [fácil]. | Lo difícil / es el segundo / *martes*.
+7 | ¿Tienes / un gimnasio?
+8 | Comenta [WEB],
+8 | y te enseñamos *gratis* / cómo quedaría la tuya.

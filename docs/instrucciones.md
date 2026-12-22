@@ -12,6 +12,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 
 ## 2. Decisiones cerradas
 
+- **Decisión del 22 de diciembre de 2026 (manda sobre lo anterior):** la **tarea de producción genera las voces** con el conector de ElevenLabs, que Seve deja conectado un mes (**hasta el 22 de enero de 2027 incluido**). Solo de guiones ya aprobados y que no tengan voz. Los pasos están en el apartado 4, «Voz». Pasada esa fecha, o si el conector no está, la fila va a «falta voz» y se avisa a Seve.
 - **Decisiones del 17 de diciembre de 2026 (mandan sobre todo lo anterior):**
   - **Formato principal de los vídeos automáticos: «Si abriera…»** (`docs/formato-si-abriera.md`), sacado del perfil @interwebdesigns (`docs/perfil-interweb.md`). Se habla del negocio del que mira, no de la web. Duran de 38 a 48 segundos, con `formato: si-abriera` en `guion.txt`.
   - **Carrusel cada día** e historias cada día, sin aprobación de Seve.
@@ -53,7 +54,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
   > #diseñoweb #paginaweb #negocioslocales #webparanegocios #saberium **Reparto de herramientas (Seve, 11 de diciembre de 2026):** Windsor.ai publica los reels hechos con IA (los del motor, como hasta ahora); Metricool publica los vídeos que no están hechos con IA y llevan música (los humanos, apartado 13) y es la herramienta de los análisis de datos. **Cambio del 15 de diciembre de 2026 (Seve):** los vídeos que llevan una canción conocida de Instagram (cortos, motion y réplicas con música, como C01 y C02) los sube Seve desde la app con la cuenta de Creador, porque la de Empresa no deja usar ese tipo de música y Metricool da error 403 con el catálogo de música. Claude le deja el MP4, la descripción, los hashtags, la canción propuesta y la mejor hora. Metricool queda para estadísticas y para vídeos sin música de Instagram.
 - **Los comentarios los responde Seve.** Claude solo los lee y los analiza.
 - **Revisión de datos** cada lunes, contra la **línea base** de la cuenta: cada vídeo se compara con la media de los anteriores a la misma edad (por ejemplo, a las 72 horas), no con cifras absolutas. Métrica principal para saber si el vídeo engancha: **tiempo medio de visionado y retención**. Después, envíos y comentarios. El objetivo del mes sigue siendo conversaciones reales.
-- Seve no quiere tener que pasar material. Desde el 17 de diciembre tampoco la voz: la genera Claude en el chat jefe (ver «Voz» en el apartado 4).
+- Seve no quiere tener que pasar material. Desde el 17 de diciembre tampoco la voz: la genera Claude; desde el 22 de diciembre, en la tarea de producción (ver «Voz» en el apartado 4).
 - Se pueden enseñar los proyectos reales: Amperiza, Atlantis Charters y The Barber Kingdom.
 - No se depende del ordenador de Seve. Todo vive en la nube, en el proyecto y en el repositorio.
 - El reel de prueba del 17 de noviembre se queda en el perfil.
@@ -85,7 +86,7 @@ Tres tareas programadas, sin subagentes. Su texto exacto está en `docs/tareas.m
 
 **Cómo aprueba Seve:** lo dice en cualquier chat del proyecto («apruebo los guiones», «apruebo el 05», «el 07 cámbialo así…»). Ese chat cambia el estado en `registro.md` y lo sube al repositorio. Si Seve pide cambios en un guion, el chat edita `guion.txt` y deja el estado en «guion aprobado» cuando Seve lo confirme. Si pide cambios en un vídeo, el chat vuelve a montarlo con el motor.
 
-**Voz:** la genera Claude desde el 17 de diciembre de 2026, a petición de Seve, en el chat jefe y con el conector de ElevenLabs (plan Starter). Solo con el guion ya aprobado: voz «Sofia - Natural Conversations» (`eZxqQzb5CuYo3Kl6EXfZ`), modelo `eleven_multilingual_v2`, una toma, sin tocar los ajustes. Se descarga de `elevenlabsusercontent.com`, se guarda como `videos/NN-nombre/voz.mp3`, se comprueba con `motor/timing.py` y con una transcripción, y Seve la escucha. Las tareas programadas no tienen ese conector: no generan voces. Sin voz no se monta: la fila pasa a «falta voz» y se avisa.
+**Voz:** la genera Claude desde el 17 de diciembre de 2026, a petición de Seve, en el chat jefe y con el conector de ElevenLabs (plan Starter). Solo con el guion ya aprobado: voz «Sofia - Natural Conversations» (`eZxqQzb5CuYo3Kl6EXfZ`), modelo `eleven_multilingual_v2`, una toma, sin tocar los ajustes. Se descarga de `elevenlabsusercontent.com`, se guarda como `videos/NN-nombre/voz.mp3`, se comprueba con `motor/timing.py` y con una transcripción, y Seve la escucha. **Desde el 22 de diciembre de 2026 y hasta el 22 de enero de 2027, la genera la tarea de producción** antes de montar: `creative_generate_speech` (una sola toma), `creative_get_flow_run_status` hasta que termine, descarga con curl y `creative_transcribe_audio` para comprobar que dice lo mismo que el guion. Nunca se genera una voz que ya existe ni se repite una generación sin motivo: cada una gasta créditos (unos 260 por guion). Sin voz no se monta: la fila pasa a «falta voz» y se avisa.
 
 ## 5. El motor
 

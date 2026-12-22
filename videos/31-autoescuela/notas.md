@@ -1,11 +1,12 @@
 # 31 · Si abriera una autoescuela
 
-- **Publicación:** viernes 1 de enero de 2027 · **Estado:** guion pendiente (escrito por la tarea de guiones el 21-12-2026). Falta que Seve lo apruebe y la voz.
+- **Publicación:** domingo 3 de enero de 2027 (pasado del 1 al 3 el 22-12-2026: el 1 va el gimnasio, 32) · **Estado:** guion pendiente (escrito por la tarea de guiones el 21-12-2026). Falta que Seve lo apruebe y la voz.
 - **Formato:** `docs/formato-si-abriera.md` (estructura de «Si abriera un gimnasio…», de @interwebdesigns, el otro sector de propósitos de año nuevo; referencia A02 de `docs/referencias-encontradas.md`). Ideas, frases, objetos y personajes son nuestros.
 - **Problema:** en enero se compite regalando la matrícula, el alumno no sabe cuánto se va a gastar, deja los test a medias y las prácticas se cuadran por WhatsApp · **Solución:** prácticas medias explicadas en la web, mensaje cuando alguien deja los test y reserva de prácticas desde la web
 - **¿Qué pierde el dueño?** El alumno que pregunta, no ve claro el gasto y se apunta en la de enfrente; y el que se apunta y desaparece en febrero.
 - **E de valor:** enseñar (con un mensaje que hace gracia)
-- **Por qué esta fecha:** el 1 de enero es el día de los propósitos: «este año me saco el carnet».
+- **Por qué esta fecha:** primera semana del año, la de los propósitos: «este año me saco el carnet».
+- **Ojo:** solo se ha encontrado otro vídeo de autoescuelas con este formato (@adri.automations, 1.827 visitas). Va de celebrar a los aprobados con una alumna llamada Lucía; por eso la nuestra se llama Nerea y no se enseñan carnets de aprobado.
 
 ## Voz (para copiar)
 
@@ -13,7 +14,7 @@ Si abriera una autoescuela, no regalaría la matrícula en enero. Y aun así se 
 
 Uno: en la web, cuántas prácticas suele necesitar quien empieza de cero. Dicho claro. Asusta más no saberlo que el precio.
 
-Dos: si alguien deja los test, un mensaje. «Lucía, llevas una semana sin test. La rotonda de la estación te echa de menos.»
+Dos: si alguien deja los test, un mensaje. «Nerea, llevas una semana sin test. La rotonda de la estación te echa de menos.»
 
 Tres: que cada alumno reserve sus prácticas desde la web, con su profesor y su hora. Sin cuadrar nada por WhatsApp.
 

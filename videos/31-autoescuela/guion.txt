@@ -1,4 +1,4 @@
-# 31 · Si abriera una autoescuela. Publicación: viernes 1 de enero de 2027.
+# 31 · Si abriera una autoescuela. Publicación: domingo 3 de enero de 2027.
 formato: si-abriera
 duracion: 45
 silencio: 0.115
@@ -7,7 +7,7 @@ voz: voz.mp3
 1 | Y aun así / se apuntaría / medio [barrio].
 2 | Haría [tres] cosas.
 3 +0.2 | Uno: | en la web, / cuántas [prácticas] / suele necesitar / quien empieza de cero. | Dicho claro. | Asusta más / no saberlo / que el *precio*.
-4 +0.2 | Dos: | si alguien / deja los test, / un mensaje. | «Lucía, / llevas una semana / sin [test]. | La rotonda / de la estación / te echa de *menos*.»
+4 +0.2 | Dos: | si alguien / deja los test, / un mensaje. | «Nerea, / llevas una semana / sin [test]. | La rotonda / de la estación / te echa de *menos*.»
 5 +0.2 | Tres: | que cada alumno / reserve sus prácticas / desde la [web], | con su profesor / y su hora. | Sin cuadrar nada / por *WhatsApp*.
 6 +0.3 | En enero / se apunta [cualquiera]. | Al examen llegan / los que alguien / *empuja*.
 7 | ¿Tienes / una autoescuela?

@@ -26,7 +26,7 @@ S = [
  ('6-formulario', '''<div class=n>4</div><h1>Un formulario de <mark>tres datos</mark></h1><p>Calle, metros y teléfono. El resto se lo preguntas tú.</p>
   <div class=v><div class=in>Calle y número</div><div class=in>Metros, más o menos</div><div class=in style="margin-bottom:30px">Tu teléfono</div><div class=btn>Valorar mi piso</div></div>'''),
  ('7-cierre', '''<h1>Abre tu web y busca dónde pulsa un dueño.</h1><p style="font-size:46px">Si no lo encuentras, él tampoco.</p>
-  <div style="position:absolute;bottom:0"><div style="font-size:58px;font-weight:700;line-height:1.18;letter-spacing:-.02em">Comenta PISOS y te enseñamos gratis cómo quedaría en tu web.</div></div>'''),
+  <div style="position:absolute;bottom:0"><div style="display:inline-block;background:#fff;color:#0A22F1;font-weight:700;font-size:38px;padding:8px 24px;border-radius:8px;margin-bottom:28px">NUEVO</div><div style="font-size:60px;font-weight:700;line-height:1.18;letter-spacing:-.02em">Te diseñamos <mark>GRATIS</mark> la página para captar pisos en tu barrio.</div><div style="font-size:46px;font-weight:600;margin-top:26px">Comenta PISOS y te la enseñamos.</div></div>'''),
 ]
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 with sync_playwright() as p:

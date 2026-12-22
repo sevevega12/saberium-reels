@@ -15,6 +15,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
 - **Decisión del 22 de diciembre de 2026 (manda sobre lo anterior):** la **tarea de producción genera las voces** con el conector de ElevenLabs, que Seve deja conectado un mes (**hasta el 22 de enero de 2027 incluido**). Solo de guiones ya aprobados y que no tengan voz. Los pasos están en el apartado 4, «Voz». Pasada esa fecha, o si el conector no está, la fila va a «falta voz» y se avisa a Seve.
 - **Decisiones del 22 de diciembre de 2026 (mandan sobre todo lo anterior):**
   - **Historias y carruseles: solo inmobiliarias, sin 3D y distintos entre sí.** Normas en `historias/README.md` y `carruseles/README.md`; referencias en `docs/referencias-inmobiliarias.md`.
+  - **NUEVO y GRATIS** en todas las publicaciones: «NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio». En los vídeos, en la descripción y, si cabe, en el último plano. El camino del contacto está en `docs/leads.md`.
   - **Prueba de formatos hasta el 17 de enero:** `docs/prueba-formatos.md`. Quien escribe guiones la lee, elige los formatos que tocan y rellena la tabla de resultados. Un vídeo al día como mucho.
   - **Seve ya no aprueba guiones** (22-12-2026, «no me hagas aprobar guiones»). Quien los escribe los critica, los mejora y los deja en «guion aprobado · sin revisión». Cambia lo que digan otros apartados sobre su aprobación. Lo que se busca: visitas y seguidores.
   - **Todo es solo para inmobiliarias, también los vídeos** (confirmado por Seve). La oferta son cuatro cosas y nada más (leads, diseño conectado al CRM, WhatsApp automatizado, SEO y GEO): `docs/oferta.md`.
@@ -30,7 +31,7 @@ Saberium es un estudio de diseño y desarrollo web (saberium.com). Trabaja la we
   - **El objetivo son los leads:** que el dueño de un negocio escriba. El precio da igual.
   - **Historias cada día, sin aprobación de Seve:** de una a tres fotos sencillas pero brutales, una idea distinta cada día. Todo está en `historias/README.md`.
   - **Carruseles los martes y jueves, sin aprobación de Seve.** Todo está en `carruseles/README.md`.
-  - **Descuento vigente: −20 % en cualquier web nueva encargada hasta el 31 de diciembre de 2026.** Es la única excepción a la norma de no dar precios.
+  - **Descuento:** ninguno. El −20 % se retiró el 22 de diciembre de 2026.
   - **Unos vídeos en 3D y otros no.** Sencillos, pero emocionantes. Ninguno pasa de 90 minutos de montaje.
 - **Decisiones del 15 de diciembre de 2026 (mandan sobre lo que diga cualquier otro apartado):**
   - **Ninguna música generada por Claude.** A Seve no le gusta. Los vídeos automáticos llevan solo la voz de Seve; el motor ya no pone música, salvo que Seve deje una pista suya en `musica.mp3`.

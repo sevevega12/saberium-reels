@@ -22,6 +22,6 @@ Tu web puede ser un escaparate o puede trabajar contigo. 🏡
 
 Enseña tus pisos, apunta visitas y contesta aunque la oficina esté cerrada.
 
-Comenta WEB y te enseñamos gratis cómo quedaría la tuya.
+🆕 NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio. Comenta WEB y te la enseñamos.
 
 #inmobiliaria #agenteinmobiliario #marketinginmobiliario #paginaweb

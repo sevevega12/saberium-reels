@@ -38,6 +38,6 @@ Las webs de las agencias también tienen su diccionario: «trato personalizado»
 
 ¿Qué palabra falta? Déjala en comentarios y mándaselo a quien escribe los anuncios en tu oficina. 😏
 
-Comenta PISOS y te enseñamos gratis cómo quedaría la tuya.
+🆕 NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio. Comenta PISOS y te la enseñamos.
 
 #inmobiliaria #agenteinmobiliario #buscarpiso #humorinmobiliario #saberium

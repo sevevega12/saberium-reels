@@ -31,7 +31,7 @@ Si no sabe si es la tuya o la de la competencia, el propietario tampoco. Y puede
 
 ¿Ha pasado la prueba?
 
-Comenta PISOS y te enseñamos gratis cómo quedaría la tuya.
+🆕 NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio. Comenta PISOS y te la enseñamos.
 
 *Es una historia inventada para explicar una idea.
 

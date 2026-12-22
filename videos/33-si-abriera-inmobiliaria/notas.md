@@ -33,7 +33,7 @@ Todas las agencias llaman al mismo «se vende particular». El dueño ya no coge
 
 ¿Cuál de las tres te falta?
 
-Comenta PISOS y te enseñamos gratis cómo quedaría la tuya.
+🆕 NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio. Comenta PISOS y te la enseñamos.
 
 *Es una historia inventada para explicar una idea.
 

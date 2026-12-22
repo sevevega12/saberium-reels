@@ -31,7 +31,7 @@ Se decide en el sofá, un domingo por la noche. Y en ese momento se escribe a do
 
 ¿Qué pasa hoy si te escriben un domingo a las once?
 
-Comenta PISOS y te enseñamos gratis cómo quedaría la tuya.
+🆕 NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio. Comenta PISOS y te la enseñamos.
 
 *Es una historia inventada para explicar una idea.
 

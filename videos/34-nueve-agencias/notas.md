@@ -29,7 +29,7 @@ Si trabajas en una inmobiliaria, sabes de lo que hablamos. El dueño oye lo mism
 
 Mándaselo a un compañero que haya dicho alguna vez «tengo un comprador».
 
-Comenta PISOS y te enseñamos gratis cómo quedaría la tuya.
+🆕 NUEVO: te diseñamos GRATIS la página para captar pisos en tu barrio. Comenta PISOS y te la enseñamos.
 
 *Es una historia inventada para explicar una idea.
 

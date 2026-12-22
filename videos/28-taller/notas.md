@@ -23,6 +23,14 @@ Al mecánico no se le elige por precio. Se le elige porque se fía.
 
 (112 palabras, unos 39 s de voz y 44 s de vídeo.)
 
+## Versión 2 propuesta (22-12-2026) · esperando el sí de Seve
+
+Cambia solo el «tres». Motivo: @hectorvolandor (A04) ya cuenta lo de seguir el coche desde el móvil, y nuestro carrusel del 22 de diciembre también lo enseña. `guion.txt` sigue con la versión 1 hasta que Seve diga que sí.
+
+> Tres: en la web, un botón para cada ruido. Chirría, golpea o silba. Lo pulsan, piden hora, y yo ya sé por dónde empezar.
+
+**Qué se ve:** web «Biela» muy de cerca con tres botones grandes. Cada uno, al pulsarlo, hace temblar el móvil de una forma. Al final, «Cita reservada: golpea al frenar». (117 palabras en total.)
+
 ## Ganchos (5) y el elegido
 
 | # | Voz | Primer fotograma | Nota |

@@ -23,6 +23,24 @@ San Valentín cae un día. Los aniversarios, todos los días.
 
 (108 palabras, unos 38 s de voz y 44 s de vídeo.)
 
+## Versión 2 propuesta (22-12-2026) · esperando el sí de Seve
+
+Motivo: @torna.club (A05, 91.600 visitas) tiene casi el mismo gancho («los días que no son San Valentín») y el mismo primer fotograma (un calendario donde solo florece un día). La versión 1 parecería una copia. `guion.txt` sigue con la versión 1 hasta que Seve diga que sí.
+
+> Si abriera una floristería, no vendería ramos. Vendería no dormir en el sofá. Haría tres cosas.
+>
+> Uno: cada ramo, con su tarjeta escrita a mano. Y por detrás, mi web. El ramo se tira; la tarjeta se guarda.
+>
+> Dos: apunto la fecha de cada encargo. A los once meses, un mensaje. «El año pasado le mandaste rosas a Marta. El día tres toca otra vez. ¿Te salvo?»
+>
+> Tres: que encarguen desde la web la noche de antes. Eligen el ramo, escriben la tarjeta y la hora de entrega. Yo lo veo al abrir.
+>
+> Las flores duran una semana. Un olvido, años.
+>
+> ¿Tienes una floristería? Comenta WEB, y te enseñamos gratis cómo quedaría la tuya.
+
+(114 palabras.) **Primer fotograma:** un sofá enorme con cojines de cactus y un hombre intentando dormir tapado con papel de ramo. **Final:** el mismo sofá, vacío, con un ramo encima y la tarjeta con «WEB». El calendario desaparece del guion gráfico.
+
 ## Ganchos (5) y el elegido
 
 | # | Voz | Primer fotograma | Nota |

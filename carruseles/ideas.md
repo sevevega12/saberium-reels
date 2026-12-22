@@ -12,7 +12,7 @@
 | 2026-12-19 | B | Misma cocina, *otra web*: antes y después de un restaurante. Hecho (`2026-12-19-misma-cocina/`, campana de servir y web «Casa Olmo») |
 | 2026-12-20 | A | Si abriera un centro de uñas: precios con foto, señal al reservar, aviso a las tres semanas. Hecho (`2026-12-20-centro-de-unas/`, bote «Nácar» con «99+» y web «Nácar») |
 | 2026-12-21 | B | Cuatro webs de inmobiliaria que no parecen la misma. Hecho (`2026-12-21-cuatro-inmobiliarias/`, llave «3º B» y webs «Albar», «Portal 7», «Cielo» y «Nido») |
-| 2026-12-22 | A | Si abriera un taller: presupuesto con una foto, aviso de la ITV, estado del coche en el móvil |
+| 2026-12-22 | A | Si abriera un taller: foto de la pieza antes de cambiarla, aviso de la ITV, estado del coche en la web. Hecho (`2026-12-22-taller/`, tornillo de acero gigante, tornillo oxidado y web «Biela») |
 | 2026-12-23 | B | La misma barbería con tres webs: 2009, 2016 y hoy |
 | 2026-12-24 | B | Tu web, lista para 2027: horarios de fiestas, teléfono que se pulsa, fotos de este año |
 | 2026-12-25 | B | Un regalo: tres webs para mirar hoy (ejemplos nuestros, inventados) |

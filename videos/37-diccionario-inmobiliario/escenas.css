@@ -1,0 +1,85 @@
+/* 37 · Diccionario inmobiliario: páginas de papel con dibujos a tinta, web de agencia y mosaico */
+.fnd{left:0;top:0;width:1080px;height:1920px}
+.motas{left:0;top:0;width:1080px;height:2400px}
+.mota{border-radius:50%;background:#fff}
+
+.libro{perspective:4200px;transform-origin:50% 50%}
+.libro .tapa{left:-14px;top:-12px;width:968px;height:886px;border-radius:10px 22px 22px 10px;background:linear-gradient(90deg,#20140c,#3b2414 8%,#2a190e);box-shadow:0 40px 80px rgba(0,0,0,.55),0 10px 24px rgba(0,0,0,.4)}
+.libro .canto{left:930px;top:6px;width:20px;height:850px;border-radius:0 8px 8px 0;
+  background:repeating-linear-gradient(180deg,#efe6d0 0 3px,#cdbf9e 3px 4px);box-shadow:inset 4px 0 6px rgba(0,0,0,.25)}
+.tab{left:938px;width:62px;height:96px;border-radius:0 16px 16px 0;background:#d9cba8;color:#5b4a2e;font:700 40px/96px 'Lora';text-align:center;padding-left:6px;
+  box-shadow:3px 4px 10px rgba(0,0,0,.35);z-index:0}
+.tab.on{left:946px;background:#0A22F1;color:#fff;box-shadow:0 0 0 3px #9CC8FF,4px 6px 14px rgba(0,0,0,.45)}
+.hoja{left:0;top:0;width:940px;height:856px;transform-origin:0 50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform-style:preserve-3d}
+.hoja .cara{left:0;top:0;width:940px;height:856px;border-radius:4px 14px 14px 4px;background-size:470px 430px;overflow:hidden;
+  box-shadow:inset 26px 0 30px -18px rgba(80,55,20,.35)}
+.hoja .amarillo{left:0;top:0;width:940px;height:856px;background:radial-gradient(ellipse 75% 70% at 52% 50%,transparent 62%,rgba(176,132,62,.22) 100%)}
+.hoja .sombraflip{left:0;top:0;width:940px;height:856px;border-radius:4px 14px 14px 4px;background:linear-gradient(90deg,rgba(0,0,0,.2),rgba(0,0,0,.7));opacity:0;pointer-events:none}
+.sombrahoja{left:0;top:0;width:940px;height:856px;background:linear-gradient(90deg,rgba(10,6,2,.55),rgba(10,6,2,0) 70%);opacity:0;z-index:60;pointer-events:none}
+.hdr{left:60px;top:30px;font:700 22px 'DejaVu Sans Mono';letter-spacing:5px;color:#7a6a4c}
+.pag{right:60px;top:30px;font:700 22px 'DejaVu Sans Mono';color:#7a6a4c}
+.hw{left:56px;width:840px;font-family:'Lora';font-weight:700;line-height:1.02;color:#1d2140;letter-spacing:-2px;white-space:nowrap}
+.gram{left:62px;font:400 40px 'Lora';color:#7d3b28;white-space:pre}
+.gram i{position:relative !important;font-style:italic;font-weight:600}
+.gram span{position:relative !important;font:400 34px 'DejaVu Sans Mono';color:#7a6a4c}
+.regla{left:60px;width:820px;height:3px;background:#1d2140;opacity:.75}
+.dib{left:40px;bottom:30px;width:860px;height:520px}
+.dib svg{position:absolute;left:0;top:0}
+
+/* the agency web, as the last page */
+.hoja.web{z-index:1;border-radius:18px;overflow:hidden;background:#f6f7fb;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.web .barra{left:0;top:0;width:940px;height:62px;background:#e4e6ee}
+.web .barra i{top:22px;width:18px;height:18px;border-radius:50%;background:#c3c7d3}
+.web .barra i:nth-child(1){left:24px}.web .barra i:nth-child(2){left:52px}.web .barra i:nth-child(3){left:80px}
+.web .barra b{left:130px;top:14px;width:640px;height:34px;border-radius:17px;background:#fff}
+.web .nav{left:0;top:62px;width:940px;height:96px;background:#fff;border-bottom:2px solid #e6e8ef}
+.web .logo{left:40px;top:26px;padding:4px 16px;border:4px solid #8a8fa3;font:800 30px 'Poppins';color:#8a8fa3;letter-spacing:3px}
+.web .menu{right:40px;top:32px;font:500 26px 'Poppins';color:#666b80;white-space:nowrap}
+.web .hero{left:0;top:158px;width:940px;height:520px;overflow:hidden;background:#8fb3cf}
+.web .edif{left:0;top:0;width:940px;height:520px}
+.web .bloque{bottom:0;border-top:6px solid rgba(0,0,0,.15)}
+.web .ventanita{width:18px;height:28px;background:rgba(40,50,80,.45)}
+.web .velo{left:0;top:0;width:940px;height:520px;background:linear-gradient(180deg,rgba(10,14,40,.25),rgba(10,14,40,.62))}
+.web .h1{left:60px;top:120px;width:820px;height:120px;text-align:center;font:800 84px/120px 'Poppins';color:#fff;letter-spacing:-2px;white-space:nowrap;
+  text-shadow:0 4px 18px rgba(0,0,0,.4);--hl:0}
+.web .h1 .tx{position:relative !important;background:rgba(156,200,255,calc(var(--hl)*.9));color:#fff;border-radius:10px;padding:0 10px}
+.web .h1 .caret{position:relative !important;display:inline-block;width:8px;height:96px;background:#fff;vertical-align:-14px;margin-left:4px}
+.web .h1.vacio{outline:5px dashed rgba(255,255,255,.85);outline-offset:-6px;border-radius:14px}
+.web .sub{left:0;top:262px;width:940px;text-align:center;font:500 38px 'Poppins';color:#eef1ff;white-space:nowrap}
+.web .btn{left:350px;top:350px;width:240px;height:76px;border-radius:38px;background:#d0d3dd;color:#3a3f55;font:700 32px/76px 'Poppins';text-align:center}
+.web .fichas{left:40px;top:704px;width:860px;height:150px}
+.web .ficha{top:0;width:268px;height:150px;border-radius:14px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.web .ficha:nth-child(1){left:0}.web .ficha:nth-child(2){left:296px}.web .ficha:nth-child(3){left:592px}
+.web .ft{left:0;top:0;width:268px;height:84px;border-radius:14px 14px 0 0;background:#cfd6e2}
+.web .fl{left:16px;top:100px;width:180px;height:14px;border-radius:7px;background:#d9dce6}
+.web .fl2{left:16px;top:124px;width:120px;height:12px;border-radius:6px;background:#e5e7ee}
+
+/* mosaic of identical webs */
+.mosaico{left:80px;top:440px;width:920px;height:842px}
+.carta{width:296px;height:270px;border-radius:16px;overflow:hidden;background:#f6f7fb;box-shadow:0 18px 40px rgba(0,0,0,.45);transform-origin:50% 50%}
+.carta .cb{left:0;top:0;width:296px;height:30px;background:#e4e6ee}
+.carta .ch{left:0;top:30px;width:296px;height:160px;background:#7f9fbd;overflow:hidden}
+.carta .ced{left:0;top:0;width:296px;height:160px;background:
+  linear-gradient(180deg,rgba(10,14,40,.2),rgba(10,14,40,.6)),
+  linear-gradient(90deg,#c98f6e 0 18%,transparent 18% 22%,#e2c39a 22% 40%,transparent 40% 44%,#9fb1c4 44% 62%,transparent 62% 66%,#d7a27c 66% 84%,transparent 84% 88%,#b8c7a6 88%);
+  background-size:100% 100%,100% 70%;background-position:0 0,0 100%;background-repeat:no-repeat}
+.carta .ct{left:0;top:34px;width:296px;text-align:center;font:800 30px/36px 'Poppins';color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.carta .cf{left:18px;top:210px;width:170px;height:14px;border-radius:7px;background:#d4d8e2}
+.carta .cf2{left:18px;top:236px;width:110px;height:12px;border-radius:6px;background:#e2e4ec}
+.nuestra{left:0;top:0;width:296px;height:270px;background:radial-gradient(ellipse at 30% 20%,#1d3cff,#0A22F1 45%,#04051C);opacity:0;transform-origin:50% 50%}
+.nuestra .nb{left:0;top:0;width:296px;height:30px;background:#04051C}
+.nuestra .nk{left:18px;top:46px;padding:2px 10px;border-radius:8px;background:#9CC8FF;color:#04051C;font:800 18px/26px 'Poppins';letter-spacing:2px}
+.nuestra .nt{left:18px;top:84px;width:270px;font:800 27px/33px 'Poppins';color:#fff;white-space:nowrap}
+.nuestra .nm{left:18px;top:160px;width:260px;height:44px;border-radius:10px;background:
+  repeating-linear-gradient(45deg,rgba(156,200,255,.25) 0 6px,transparent 6px 16px),rgba(255,255,255,.08);border:2px solid rgba(156,200,255,.5)}
+.nuestra .nbtn{left:18px;top:216px;padding:0 18px;height:38px;border-radius:19px;background:#fff;color:#0A22F1;font:700 19px/38px 'Poppins';white-space:nowrap}
+.marco{left:-10px;top:-10px;width:316px;height:290px;border-radius:22px;border:8px solid #9CC8FF;box-shadow:0 0 30px rgba(156,200,255,.8),inset 0 0 20px rgba(156,200,255,.5);z-index:8}
+.cursor{left:0;top:0;z-index:9;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+
+/* the cierre keeps the mosaic visible behind */
+#ctaScrim{background:radial-gradient(ellipse 90% 60% at 50% 48%,rgba(4,5,28,.80),rgba(4,5,28,.86)) !important}
+.oferta{left:0;top:1290px;width:1080px;text-align:center;font:500 40px/56px 'Poppins';color:#fff;opacity:0}
+.oferta b{position:relative !important;font-weight:800;color:#9CC8FF}
+.dib{transform-origin:50% 100%;outline:5px solid #1d2140;border-radius:2px}
+.letra{left:0;top:-170px;width:1080px;text-align:center;font:700 640px/1 'Lora';color:#fff;opacity:0}
+#capScrim{top:1310px !important;height:610px !important}

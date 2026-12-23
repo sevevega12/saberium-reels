@@ -5,7 +5,7 @@ palabra: PISOS
 silencio: 0.115
 voz: voz.mp3
 1 | [Diccionario] / inmobiliario. | «Coqueto»: | la cama toca / las cuatro *paredes*.
-2 +0.2 | «[Luminoso]»: | tiene *una* ventana.
+2 +0.2 | [«Luminoso»]: | tiene *una* ventana.
 3 +0.2 | «Muchas / [posibilidades]»: | todas empiezan / por *tirarlo*.
 4 +0.2 | «Bien / [comunicado]»: | el metro pasa / por debajo / del *salón*.
 5 +0.2 | «Zona con / mucha [vida]»: | no vas / a *dormir*.

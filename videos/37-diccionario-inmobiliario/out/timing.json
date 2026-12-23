@@ -1,0 +1,704 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 8,
+ "cta_screen": "Comenta PISOS y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Diccionario inmobiliario. «Coqueto»: la cama toca las cuatro paredes.",
+   "start": 0.15,
+   "end": 4.62,
+   "words": [
+    {
+     "w": "Diccionario",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 0.15,
+     "end": 0.894
+    },
+    {
+     "w": "inmobiliario.",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.894,
+     "end": 1.808
+    },
+    {
+     "w": "«Coqueto»:",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.808,
+     "end": 2.381
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.381,
+     "end": 2.611
+    },
+    {
+     "w": "cama",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.611,
+     "end": 3.013
+    },
+    {
+     "w": "toca",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.013,
+     "end": 3.415
+    },
+    {
+     "w": "las",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 3.415,
+     "end": 3.646
+    },
+    {
+     "w": "cuatro",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 3.646,
+     "end": 4.047
+    },
+    {
+     "w": "paredes.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 4.047,
+     "end": 4.62
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "«Luminoso»: tiene una ventana.",
+   "start": 5.525,
+   "end": 7.375,
+   "words": [
+    {
+     "w": "«Luminoso»:",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 5.525,
+     "end": 6.174
+    },
+    {
+     "w": "tiene",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.174,
+     "end": 6.525
+    },
+    {
+     "w": "una",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 6.525,
+     "end": 6.876
+    },
+    {
+     "w": "ventana.",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 6.876,
+     "end": 7.375
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "«Muchas posibilidades»: todas empiezan por tirarlo.",
+   "start": 8.36,
+   "end": 11.22,
+   "words": [
+    {
+     "w": "«Muchas",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.36,
+     "end": 8.712
+    },
+    {
+     "w": "posibilidades»:",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 8.712,
+     "end": 9.663
+    },
+    {
+     "w": "todas",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 9.663,
+     "end": 10.015
+    },
+    {
+     "w": "empiezan",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 10.015,
+     "end": 10.517
+    },
+    {
+     "w": "por",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 10.517,
+     "end": 10.719
+    },
+    {
+     "w": "tirarlo.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 10.719,
+     "end": 11.22
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "«Bien comunicado»: el metro pasa por debajo del salón.",
+   "start": 12.095,
+   "end": 15.225,
+   "words": [
+    {
+     "w": "«Bien",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.095,
+     "end": 12.295
+    },
+    {
+     "w": "comunicado»:",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 12.295,
+     "end": 13.087
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.087,
+     "end": 13.287
+    },
+    {
+     "w": "metro",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.287,
+     "end": 13.634
+    },
+    {
+     "w": "pasa",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.634,
+     "end": 13.982
+    },
+    {
+     "w": "por",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 13.982,
+     "end": 14.182
+    },
+    {
+     "w": "debajo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 14.182,
+     "end": 14.678
+    },
+    {
+     "w": "del",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 14.678,
+     "end": 14.878
+    },
+    {
+     "w": "salón.",
+     "screen": 1,
+     "row": 2,
+     "style": "nuance",
+     "start": 14.878,
+     "end": 15.225
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "«Zona con mucha vida»: no vas a dormir.",
+   "start": 16.05,
+   "end": 18.14,
+   "words": [
+    {
+     "w": "«Zona",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.05,
+     "end": 16.382
+    },
+    {
+     "w": "con",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.382,
+     "end": 16.573
+    },
+    {
+     "w": "mucha",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 16.573,
+     "end": 16.905
+    },
+    {
+     "w": "vida»:",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 16.905,
+     "end": 17.237
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 17.237,
+     "end": 17.427
+    },
+    {
+     "w": "vas",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 17.427,
+     "end": 17.618
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.618,
+     "end": 17.808
+    },
+    {
+     "w": "dormir.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 17.808,
+     "end": 18.14
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "Y en la web de una agencia, «trato personalizado»: no sabíamos qué poner.",
+   "start": 19.335,
+   "end": 23.575,
+   "words": [
+    {
+     "w": "Y",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.335,
+     "end": 19.521
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.521,
+     "end": 19.707
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.707,
+     "end": 19.893
+    },
+    {
+     "w": "web",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.893,
+     "end": 20.113
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.113,
+     "end": 20.299
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.299,
+     "end": 20.622
+    },
+    {
+     "w": "agencia,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.622,
+     "end": 21.084
+    },
+    {
+     "w": "«trato",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.084,
+     "end": 21.407
+    },
+    {
+     "w": "personalizado»:",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 21.407,
+     "end": 22.281
+    },
+    {
+     "w": "no",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 22.281,
+     "end": 22.467
+    },
+    {
+     "w": "sabíamos",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 22.467,
+     "end": 23.066
+    },
+    {
+     "w": "qué",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 23.066,
+     "end": 23.252
+    },
+    {
+     "w": "poner.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 23.252,
+     "end": 23.575
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "Si todas dicen lo mismo, el dueño elige al azar.",
+   "start": 24.77,
+   "end": 27.14,
+   "words": [
+    {
+     "w": "Si",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 24.77,
+     "end": 24.926
+    },
+    {
+     "w": "todas",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 24.926,
+     "end": 25.198
+    },
+    {
+     "w": "dicen",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 25.198,
+     "end": 25.47
+    },
+    {
+     "w": "lo",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 25.47,
+     "end": 25.626
+    },
+    {
+     "w": "mismo,",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 25.626,
+     "end": 25.898
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 25.898,
+     "end": 26.054
+    },
+    {
+     "w": "dueño",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.054,
+     "end": 26.325
+    },
+    {
+     "w": "elige",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 26.325,
+     "end": 26.713
+    },
+    {
+     "w": "al",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 26.713,
+     "end": 26.869
+    },
+    {
+     "w": "azar.",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 26.869,
+     "end": 27.14
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "text": "Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 28.065,
+   "end": 31.438,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 28.065,
+     "end": 28.547
+    },
+    {
+     "w": "PISOS,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 28.547,
+     "end": 28.885
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 29.198,
+     "end": 29.35
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 29.35,
+     "end": 29.503
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 29.503,
+     "end": 29.995
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 29.995,
+     "end": 30.261
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.261,
+     "end": 30.527
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.527,
+     "end": 31.019
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 31.019,
+     "end": 31.172
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 31.172,
+     "end": 31.438
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 29.861,
+  "segments_found": 18,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.02,
+    "src_end": 4.49,
+    "start": 0.15,
+    "end": 4.62,
+    "text": "Diccionario inmobiliario. «Coqueto»: la cama toca las cuatro paredes."
+   },
+   {
+    "line": 2,
+    "src_start": 5.09,
+    "src_end": 6.94,
+    "start": 5.525,
+    "end": 7.375,
+    "text": "«Luminoso»: tiene una ventana."
+   },
+   {
+    "line": 3,
+    "src_start": 7.62,
+    "src_end": 10.48,
+    "start": 8.36,
+    "end": 11.22,
+    "text": "«Muchas posibilidades»: todas empiezan por tirarlo."
+   },
+   {
+    "line": 4,
+    "src_start": 11.05,
+    "src_end": 14.18,
+    "start": 12.095,
+    "end": 15.225,
+    "text": "«Bien comunicado»: el metro pasa por debajo del salón."
+   },
+   {
+    "line": 5,
+    "src_start": 14.7,
+    "src_end": 16.79,
+    "start": 16.05,
+    "end": 18.14,
+    "text": "«Zona con mucha vida»: no vas a dormir."
+   },
+   {
+    "line": 6,
+    "src_start": 17.58,
+    "src_end": 21.82,
+    "start": 19.335,
+    "end": 23.575,
+    "text": "Y en la web de una agencia, «trato personalizado»: no sabíamos qué poner."
+   },
+   {
+    "line": 7,
+    "src_start": 22.61,
+    "src_end": 24.98,
+    "start": 24.77,
+    "end": 27.14,
+    "text": "Si todas dicen lo mismo, el dueño elige al azar."
+   },
+   {
+    "line": 8,
+    "src_start": 25.8,
+    "src_end": 26.62,
+    "start": 28.065,
+    "end": 28.885,
+    "text": "Comenta PISOS,"
+   },
+   {
+    "line": 8,
+    "src_start": 26.84,
+    "src_end": 29.08,
+    "start": 29.198,
+    "end": 31.438,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 34.04
+}

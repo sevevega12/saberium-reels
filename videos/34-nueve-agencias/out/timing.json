@@ -1,0 +1,792 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 7,
+ "cta_screen": "Comenta PISOS y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "He puesto mi piso en venta a las diez. A las once ya habían llamado nueve agencias.",
+   "start": 0.15,
+   "end": 4.77,
+   "words": [
+    {
+     "w": "He",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.334
+    },
+    {
+     "w": "puesto",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.334,
+     "end": 0.654
+    },
+    {
+     "w": "mi",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.654,
+     "end": 0.837
+    },
+    {
+     "w": "piso",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.837,
+     "end": 1.157
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.157,
+     "end": 1.341
+    },
+    {
+     "w": "venta",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.341,
+     "end": 1.661
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.661,
+     "end": 1.844
+    },
+    {
+     "w": "las",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.844,
+     "end": 2.028
+    },
+    {
+     "w": "diez.",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.028,
+     "end": 2.212
+    },
+    {
+     "w": "A",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.212,
+     "end": 2.395
+    },
+    {
+     "w": "las",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.395,
+     "end": 2.579
+    },
+    {
+     "w": "once",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 2.579,
+     "end": 2.899
+    },
+    {
+     "w": "ya",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 2.899,
+     "end": 3.083
+    },
+    {
+     "w": "habían",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 3.083,
+     "end": 3.538
+    },
+    {
+     "w": "llamado",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 3.538,
+     "end": 3.994
+    },
+    {
+     "w": "nueve",
+     "screen": 3,
+     "row": 0,
+     "style": "key",
+     "start": 3.994,
+     "end": 4.314
+    },
+    {
+     "w": "agencias.",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 4.314,
+     "end": 4.77
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Y las nueve tenían un comprador para mi piso. Las nueve.",
+   "start": 5.878,
+   "end": 8.978,
+   "words": [
+    {
+     "w": "Y",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.878,
+     "end": 6.061
+    },
+    {
+     "w": "las",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.061,
+     "end": 6.244
+    },
+    {
+     "w": "nueve",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.244,
+     "end": 6.563
+    },
+    {
+     "w": "tenían",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.563,
+     "end": 7.017
+    },
+    {
+     "w": "un",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 7.017,
+     "end": 7.2
+    },
+    {
+     "w": "comprador",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 7.2,
+     "end": 7.655
+    },
+    {
+     "w": "para",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 7.655,
+     "end": 7.974
+    },
+    {
+     "w": "mi",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 7.974,
+     "end": 8.157
+    },
+    {
+     "w": "piso.",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 8.157,
+     "end": 8.476
+    },
+    {
+     "w": "Las",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 8.476,
+     "end": 8.659
+    },
+    {
+     "w": "nueve.",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 8.659,
+     "end": 8.978
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Por la noche he buscado yo.",
+   "start": 10.346,
+   "end": 11.816,
+   "words": [
+    {
+     "w": "Por",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 10.346,
+     "end": 10.524
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 10.524,
+     "end": 10.703
+    },
+    {
+     "w": "noche",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 10.703,
+     "end": 11.014
+    },
+    {
+     "w": "he",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 11.014,
+     "end": 11.193
+    },
+    {
+     "w": "buscado",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 11.193,
+     "end": 11.637
+    },
+    {
+     "w": "yo.",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 11.637,
+     "end": 11.816
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Una tenía una página de mi barrio, los pisos que ha vendido en mi calle, y la cara de quien iba a venir a mi casa.",
+   "start": 12.744,
+   "end": 18.834,
+   "words": [
+    {
+     "w": "Una",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.744,
+     "end": 13.029
+    },
+    {
+     "w": "tenía",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 13.029,
+     "end": 13.437
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.437,
+     "end": 13.722
+    },
+    {
+     "w": "página",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.722,
+     "end": 14.129
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.129,
+     "end": 14.294
+    },
+    {
+     "w": "mi",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 14.294,
+     "end": 14.458
+    },
+    {
+     "w": "barrio,",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 14.458,
+     "end": 14.743
+    },
+    {
+     "w": "los",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.743,
+     "end": 14.907
+    },
+    {
+     "w": "pisos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.907,
+     "end": 15.193
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.193,
+     "end": 15.357
+    },
+    {
+     "w": "ha",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.357,
+     "end": 15.521
+    },
+    {
+     "w": "vendido",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 15.521,
+     "end": 15.928
+    },
+    {
+     "w": "en",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 15.928,
+     "end": 16.093
+    },
+    {
+     "w": "mi",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 16.093,
+     "end": 16.257
+    },
+    {
+     "w": "calle,",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 16.257,
+     "end": 16.542
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.542,
+     "end": 16.706
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.706,
+     "end": 16.871
+    },
+    {
+     "w": "cara",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 16.871,
+     "end": 17.156
+    },
+    {
+     "w": "de",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.156,
+     "end": 17.32
+    },
+    {
+     "w": "quien",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.32,
+     "end": 17.484
+    },
+    {
+     "w": "iba",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.484,
+     "end": 17.77
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.77,
+     "end": 17.934
+    },
+    {
+     "w": "venir",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 17.934,
+     "end": 18.22
+    },
+    {
+     "w": "a",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 18.22,
+     "end": 18.384
+    },
+    {
+     "w": "mi",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 18.384,
+     "end": 18.548
+    },
+    {
+     "w": "casa.",
+     "screen": 2,
+     "row": 2,
+     "style": "nuance",
+     "start": 18.548,
+     "end": 18.834
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Esa no me había llamado. La he llamado yo.",
+   "start": 19.962,
+   "end": 22.372,
+   "words": [
+    {
+     "w": "Esa",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.962,
+     "end": 20.257
+    },
+    {
+     "w": "no",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.257,
+     "end": 20.427
+    },
+    {
+     "w": "me",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.427,
+     "end": 20.597
+    },
+    {
+     "w": "había",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.597,
+     "end": 21.019
+    },
+    {
+     "w": "llamado.",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 21.019,
+     "end": 21.44
+    },
+    {
+     "w": "La",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.44,
+     "end": 21.61
+    },
+    {
+     "w": "he",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.61,
+     "end": 21.78
+    },
+    {
+     "w": "llamado",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.78,
+     "end": 22.202
+    },
+    {
+     "w": "yo.",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 22.202,
+     "end": 22.372
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "¿Tienes una inmobiliaria?",
+   "start": 23.41,
+   "end": 24.53,
+   "words": [
+    {
+     "w": "¿Tienes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 23.41,
+     "end": 23.672
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 23.672,
+     "end": 23.933
+    },
+    {
+     "w": "inmobiliaria?",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 23.933,
+     "end": 24.53
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 25.288,
+   "end": 28.902,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 25.288,
+     "end": 25.77
+    },
+    {
+     "w": "PISOS,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 25.77,
+     "end": 26.108
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.612,
+     "end": 26.768
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.768,
+     "end": 26.924
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.924,
+     "end": 27.427
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 27.427,
+     "end": 27.699
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 27.699,
+     "end": 27.971
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 27.971,
+     "end": 28.474
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.474,
+     "end": 28.63
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.63,
+     "end": 28.902
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 27.075,
+  "segments_found": 16,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.06,
+    "src_end": 4.68,
+    "start": 0.15,
+    "end": 4.77,
+    "text": "He puesto mi piso en venta a las diez. A las once ya habían llamado nueve agencias."
+   },
+   {
+    "line": 2,
+    "src_start": 5.56,
+    "src_end": 8.66,
+    "start": 5.878,
+    "end": 8.978,
+    "text": "Y las nueve tenían un comprador para mi piso. Las nueve."
+   },
+   {
+    "line": 3,
+    "src_start": 9.5,
+    "src_end": 10.97,
+    "start": 10.346,
+    "end": 11.816,
+    "text": "Por la noche he buscado yo."
+   },
+   {
+    "line": 4,
+    "src_start": 11.67,
+    "src_end": 17.76,
+    "start": 12.744,
+    "end": 18.834,
+    "text": "Una tenía una página de mi barrio, los pisos que ha vendido en mi calle, y la cara de quien iba a venir a mi casa."
+   },
+   {
+    "line": 5,
+    "src_start": 18.36,
+    "src_end": 20.77,
+    "start": 19.962,
+    "end": 22.372,
+    "text": "Esa no me había llamado. La he llamado yo."
+   },
+   {
+    "line": 6,
+    "src_start": 21.58,
+    "src_end": 22.7,
+    "start": 23.41,
+    "end": 24.53,
+    "text": "¿Tienes una inmobiliaria?"
+   },
+   {
+    "line": 7,
+    "src_start": 23.23,
+    "src_end": 24.05,
+    "start": 25.288,
+    "end": 26.108,
+    "text": "Comenta PISOS,"
+   },
+   {
+    "line": 7,
+    "src_start": 24.44,
+    "src_end": 26.73,
+    "start": 26.612,
+    "end": 28.902,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 31.5
+}

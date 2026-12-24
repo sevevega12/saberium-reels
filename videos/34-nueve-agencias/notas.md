@@ -15,6 +15,13 @@ Esa no me había llamado. La he llamado yo.
 
 ¿Tienes una inmobiliaria? Comenta pisos, y te enseñamos gratis cómo quedaría la tuya.
 
+## Montaje (tarea de producción, 24-12-2026)
+
+- **Punto flojo del vídeo anterior (37) que se arregla aquí:** sus dibujos eran planos, sin luz ni sombra, y la solución salía medio segundo antes del cierre. Aquí todo lo dibujado lleva luz de la ventana por un lado y sombra suave (pared, azulejos, reloj, taza, móvil, bocadillos), y la solución (la web, la cara y la llamada) dura unos 12 segundos antes de «Comenta PISOS».
+- **Mejora nueva y concreta:** un solo objeto que viaja y se transforma. Cada llamada sale del móvil y se apila en la pared; la pila se abre en nueve bocadillos iguales, se junta con un sello «×9» y vuelve a entrar en el móvil. Después, la cara de la agente sale de la web, repasa la lista de llamadas perdidas sin encontrarse y acaba siendo la foto de la llamada que hace el dueño. La cocina pasa de día a noche con el mismo decorado (reloj que gira de las 11:00 a las 23:40, lámpara que se enciende).
+- **Guion gráfico:** gancho con el móvil vibrando y un «9» enorme · cocina de día, el reloj salta de 10:00 a 11:00 y el contador sube de 0 a 9 · nueve bocadillos «Tengo un comprador para tu piso.» con «comprador» subrayado a la vez · «Las nueve»: pila y sello «×9» · se hace de noche, el móvil sube, teclado y búsqueda · web «Nido»: su barrio, «VENDIDO» en su calle, la cara de Marta que sale del móvil · lista de llamadas perdidas · «La he llamado yo»: llamada en curso con el contador corriendo hasta el final.
+- Sin 3D y sin música. Agencias, web y agente inventadas.
+
 ## Imagen
 
 - **Primer fotograma:** Un móvil vibrando que casi se cae de la mesa, con «9 llamadas perdidas» ocupando media pantalla. Se entiende parado y sin sonido.

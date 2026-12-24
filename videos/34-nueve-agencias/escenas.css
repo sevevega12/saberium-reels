@@ -1,0 +1,134 @@
+/* 34 · Nueve agencias: cocina de casa en dibujo plano con luz de un lado, móvil que no para y la web que sí convence */
+.rel{position:relative !important}
+.mundo{left:0;top:0;width:1080px;height:1920px;transform-origin:540px 900px}
+/* pared y azulejos */
+.pared{left:-200px;top:-200px;width:1480px;height:1500px;background:linear-gradient(100deg,#f6e4c4 0%,#ecd3ab 45%,#d9bb8f 100%)}
+.azulejos{left:-200px;top:820px;width:1480px;height:520px;
+  background:
+   linear-gradient(100deg,rgba(255,250,235,.35),rgba(0,0,0,0) 40%,rgba(60,40,20,.18)),
+   radial-gradient(circle at 50% 50%,#2f5fa8 0 9px,transparent 10px),
+   radial-gradient(circle at 50% 50%,transparent 0 26px,#5d86c4 27px 30px,transparent 31px),
+   linear-gradient(#f4f1ea,#e6e0d2);
+  background-size:100% 100%,92px 92px,92px 92px,92px 92px;box-shadow:inset 0 3px 0 #fff,inset 0 -2px 0 #c7bca7}
+.juntas{left:-200px;top:820px;width:1480px;height:520px;background:
+  repeating-linear-gradient(90deg,transparent 0 89px,#cfc6b4 89px 92px),repeating-linear-gradient(0deg,transparent 0 89px,#cfc6b4 89px 92px)}
+.cenefa{left:-200px;top:800px;width:1480px;height:30px;background:linear-gradient(#244a8a,#1a3a70);box-shadow:0 6px 10px rgba(0,0,0,.18)}
+/* ventana */
+.ventana{left:70px;top:300px;width:360px;height:440px;border-radius:8px;background:#f8f4ec;
+  box-shadow:12px 18px 30px rgba(60,35,10,.28),inset -6px -6px 0 #ddd3c2}
+.cielo{left:22px;top:22px;width:316px;height:396px;overflow:hidden;border-radius:3px}
+.cielo .dia,.cielo .noche{left:0;top:0;width:316px;height:396px}
+.cielo .dia{background:linear-gradient(#7fbde8,#cfe8f4 75%,#f3e8cf)}
+.cielo .noche{background:linear-gradient(#0a1033,#1b2468 70%,#2b2f72)}
+.edif{bottom:0;border-radius:3px 3px 0 0}
+.edif i{width:16px;height:22px;border-radius:2px}
+.luna{left:220px;top:46px;width:58px;height:58px;border-radius:50%;background:#fff3c8;box-shadow:0 0 40px #fff3c8aa}
+.marco{left:22px;top:22px;width:316px;height:396px;border-left:0;
+  background:linear-gradient(#f8f4ec,#f8f4ec) 157px 0/12px 100% no-repeat,linear-gradient(#f8f4ec,#f8f4ec) 0 190px/100% 12px no-repeat}
+.alfeizar{left:46px;top:732px;width:410px;height:30px;border-radius:6px;background:linear-gradient(#fffaf0,#e6dccb);box-shadow:8px 14px 18px rgba(60,35,10,.25)}
+/* reloj de pared */
+.reloj{left:610px;top:380px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle at 38% 34%,#ffffff,#f1ece2 60%,#d9d1c1);
+  box-shadow:0 0 0 18px #2c2f45,0 0 0 22px #1b1d2e,20px 30px 40px rgba(60,35,10,.35)}
+.reloj .mk{left:166px;top:12px;width:8px;height:30px;border-radius:4px;background:#2c2f45;transform-origin:4px 158px}
+.reloj .num{width:80px;height:50px;font:700 42px/50px 'Poppins';color:#2c2f45;text-align:center}
+.reloj .ag{left:164px;top:170px;width:12px;border-radius:6px;background:#1b1d2e;transform-origin:6px 0;box-shadow:3px 4px 4px rgba(0,0,0,.25)}
+.reloj .ag.h{height:96px;margin-top:-90px;transform-origin:6px 90px}
+.reloj .ag.m{height:140px;width:8px;left:166px;margin-top:-132px;transform-origin:4px 132px}
+.reloj .eje{left:158px;top:158px;width:24px;height:24px;border-radius:50%;background:#d63b2a;box-shadow:0 0 0 4px #1b1d2e}
+/* lámpara */
+.cable{left:538px;top:-200px;width:4px;height:420px;background:#2b2b33}
+.pantalla{left:430px;top:212px;width:220px;height:110px;border-radius:110px 110px 12px 12px;background:linear-gradient(100deg,#f2f2ee,#c8c7c0);box-shadow:8px 14px 20px rgba(0,0,0,.25)}
+.bombi{left:515px;top:300px;width:50px;height:34px;border-radius:0 0 25px 25px;background:#fff2b8}
+.cono{left:140px;top:320px;width:800px;height:1100px;background:radial-gradient(ellipse 50% 60% at 50% 0%,rgba(255,226,150,.55),rgba(255,226,150,.12) 55%,transparent 75%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%)}
+/* mesa y objetos */
+.mesa{left:-200px;top:1300px;width:1480px;height:700px;background:linear-gradient(100deg,#c98d5a,#b27645 50%,#8e5a33);box-shadow:inset 0 10px 0 #d9a06b,inset 0 14px 0 #7a4a29}
+.vetas{left:-200px;top:1320px;width:1480px;height:680px;opacity:.35;background:repeating-linear-gradient(178deg,transparent 0 34px,#7b4a2a 34px 36px,transparent 36px 70px,#d9a06b 70px 71px)}
+.taza{left:110px;top:1150px;width:190px;height:180px}
+.taza .cu{left:0;top:30px;width:150px;height:150px;border-radius:12px 12px 40px 40px;background:linear-gradient(100deg,#fdfcf8,#e7e2d6 60%,#c9c2b2);box-shadow:14px 18px 22px rgba(50,25,5,.35)}
+.taza .as{left:132px;top:62px;width:62px;height:70px;border-radius:0 40px 40px 0;border:16px solid #e2dccf;border-left:0}
+.taza .ca{left:8px;top:26px;width:134px;height:22px;border-radius:50%;background:radial-gradient(#5a3418,#2e1a0b);box-shadow:0 -3px 0 #fdfcf8}
+.taza .va{left:40px;top:-70px;width:70px;height:90px;opacity:.5}
+.llaves{left:300px;top:1395px;width:240px;height:120px;filter:drop-shadow(10px 12px 8px rgba(50,25,5,.35))}
+/* móvil */
+.movil{left:0;top:0;width:500px;height:1020px;border-radius:74px;background:linear-gradient(100deg,#3a3c4e,#15161f 45%,#0b0b12);
+  box-shadow:inset 0 0 0 3px #555870,inset 6px 0 6px rgba(255,255,255,.18),30px 46px 60px rgba(20,10,0,.45),10px 14px 18px rgba(20,10,0,.35);transform-origin:250px 510px}
+.movil .pant{left:18px;top:18px;width:464px;height:984px;border-radius:56px;overflow:hidden;background:#000}
+.movil .isla{left:182px;top:34px;width:136px;height:38px;border-radius:20px;background:#000;z-index:30}
+.movil .brillo{left:18px;top:18px;width:464px;height:984px;border-radius:56px;z-index:31;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 35%)}
+.scr{left:0;top:0;width:464px;height:984px;font-family:'Inter';color:#111;overflow:hidden}
+.sb{left:44px;top:26px;width:376px;height:40px;font:600 26px/40px 'Inter';color:#fff;z-index:20}
+.sb .b{right:0;top:9px;width:44px;height:22px;border-radius:6px;border:3px solid #fff;opacity:.9}
+/* bloqueo */
+.bloq{background:radial-gradient(ellipse at 50% 20%,#3b4e8c,#141c3d 70%)}
+.bloq .hora{left:0;top:110px;width:464px;text-align:center;font:600 120px/1 'Inter';color:#fff;letter-spacing:-3px}
+.bloq .cnt{left:0;top:290px;width:464px;text-align:center;font:700 330px/1 'Poppins';color:#fff;letter-spacing:-12px}
+.bloq .lbl{left:0;top:640px;width:464px;text-align:center;font:600 44px/1.15 'Inter';color:#fff}
+.bloq .avisos{left:22px;top:770px;width:420px;height:200px}
+.aviso{left:0;width:420px;height:104px;border-radius:26px;background:rgba(255,255,255,.88);padding:16px 22px;font:500 26px/1.3 'Inter';color:#222;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.aviso b{position:relative !important;display:block;font-weight:700;color:#c8281b}
+/* buscador */
+.busc{background:#f5f6fa}
+.busc .bar{left:20px;top:110px;width:424px;height:90px;border-radius:45px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.12);font:500 33px/90px 'Inter';padding-left:30px;color:#111;white-space:nowrap;overflow:hidden}
+.busc .car{width:3px;height:40px;top:22px;background:#0A22F1}
+.res{left:26px;width:412px;border-radius:22px;background:#fff;padding:22px 24px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.res .u{position:relative !important;display:block;font:400 25px 'Inter';color:#5b6173}
+.res .t{position:relative !important;display:block;font:700 34px/1.18 'Poppins';color:#0A22F1;margin-top:6px}
+.res .g{position:relative !important;display:block;height:14px;border-radius:7px;background:#e7e8ee;margin-top:12px}
+.toque{width:90px;height:90px;border-radius:50%;background:rgba(10,34,241,.25);border:4px solid rgba(10,34,241,.5)}
+/* la web de la agencia que sí */
+.web{background:#fbf8f2}
+.web .larga{left:0;top:0;width:464px;height:3000px}
+.web .nav{left:0;top:0;width:464px;height:150px;background:#fbf8f2;z-index:5;box-shadow:0 2px 0 #ece6da}
+.web .logo{left:34px;top:84px;font:700 36px 'Poppins';color:#16324f;letter-spacing:-1px}
+.web .logo i{position:relative !important;display:inline-block;width:20px;height:20px;border-radius:4px 4px 0 0;background:#e0753a;margin-right:10px;top:-2px}
+.web .ham{right:34px;top:92px;width:40px;height:24px;border-top:4px solid #16324f;border-bottom:4px solid #16324f}
+.web .ham:after{content:'';position:absolute;left:0;top:6px;width:40px;height:4px;background:#16324f}
+.web .ilu{left:0;top:150px;width:464px;height:330px;overflow:hidden;background:linear-gradient(#f9d9a8,#f3b98a)}
+.web .h{left:34px;width:400px;font:700 52px/1.08 'Poppins';color:#16324f;letter-spacing:-1.5px}
+.web .p{left:34px;width:396px;font:500 34px/1.3 'Inter';color:#4a5565}
+.web .bt{left:34px;width:396px;height:86px;border-radius:16px;background:#e0753a;color:#fff;font:700 31px/86px 'Poppins';text-align:center;box-shadow:0 8px 0 #b85a26}
+.web .sec{left:34px;font:700 24px 'Inter';letter-spacing:3px;color:#e0753a}
+.vend{left:34px;width:396px;height:150px;border-radius:20px;background:#fff;box-shadow:0 6px 18px rgba(60,40,10,.1)}
+.vend .f{left:16px;top:16px;width:118px;height:118px;border-radius:14px;overflow:hidden}
+.vend .c{left:152px;top:20px;width:236px;font:700 32px/1.12 'Poppins';color:#16324f}
+.vend .d{left:152px;top:98px;font:500 27px 'Inter';color:#6b7380}
+.sello{left:8px;top:58px;padding:1px 6px;border:4px solid #c8281b;border-radius:8px;color:#c8281b;font:800 21px 'Poppins';letter-spacing:2px;background:rgba(255,255,255,.85);transform-origin:50% 50%}
+.agente{left:34px;width:396px;height:520px;border-radius:26px;background:#16324f;box-shadow:0 14px 30px rgba(10,20,40,.3)}
+.agente .foto{left:98px;top:40px;width:200px;height:200px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 35% 30%,#ffd9b0,#f2b27c);box-shadow:0 0 0 6px #fbf8f2}
+.agente .n{left:0;top:268px;width:396px;text-align:center;font:700 50px 'Poppins';color:#fff}
+.agente .r{left:20px;top:334px;width:356px;text-align:center;font:500 29px/1.3 'Inter';color:#c9d6e6}
+.agente .w{left:40px;top:420px;width:316px;height:74px;border-radius:37px;background:#2fbf63;color:#fff;font:700 29px/74px 'Poppins';text-align:center}
+/* recientes */
+.reci{background:#fff}
+.reci .tit{left:32px;top:96px;font:700 56px 'Inter';color:#111;letter-spacing:-1px}
+.fila{left:32px;width:400px;height:86px;border-bottom:2px solid #eee}
+.fila .n{left:0;top:10px;font:600 33px 'Inter';color:#d8261b;white-space:nowrap}
+.fila .s{left:0;top:52px;font:400 22px 'Inter';color:#8a8f99}
+.fila .h{right:0;top:22px;font:400 24px 'Inter';color:#8a8f99}
+/* llamada */
+.llam{background:linear-gradient(#2a3b5c,#101a2e)}
+.llam .foto{left:132px;top:200px;width:200px;height:200px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 35% 30%,#ffd9b0,#f2b27c)}
+.llam .n{left:0;top:440px;width:464px;text-align:center;font:600 50px 'Inter';color:#fff}
+.llam .e{left:0;top:510px;width:464px;text-align:center;font:400 34px 'Inter';color:#c9d3e6}
+.llam .colg{left:182px;top:800px;width:100px;height:100px;border-radius:50%;background:#e5372c}
+.onda{left:132px;top:200px;width:200px;height:200px;border-radius:50%;border:4px solid rgba(255,255,255,.6)}
+/* las nueve llamadas como bocadillos */
+.burbuja{width:300px;height:250px;border-radius:30px 30px 30px 6px;background:linear-gradient(100deg,#ffffff,#f1f2f6);padding:26px 26px;
+  box-shadow:0 2px 0 #fff inset,14px 20px 30px rgba(10,10,30,.35),4px 6px 10px rgba(10,10,30,.25);transform-origin:50% 100%}
+.burbuja .q{left:24px;top:22px;width:252px;height:44px;font:700 24px/44px 'Inter';color:#6b7080;white-space:nowrap}
+.burbuja .q i{position:relative !important;display:inline-block;width:44px;height:44px;border-radius:50%;color:#fff;text-align:center;font:700 24px/44px 'Poppins';margin-right:10px;font-style:normal}
+.burbuja .m{left:24px;top:84px;width:256px;font:700 37px/1.18 'Poppins';color:#111;letter-spacing:-.5px}
+.burbuja .m em{position:relative !important;font-style:normal;border-radius:8px;padding:0 4px;margin:0 -4px}
+.x9{left:0;top:0;padding:4px 30px;border:9px solid #c8281b;border-radius:18px;color:#c8281b;font:800 120px/1.05 'Poppins';background:rgba(255,248,240,.92);letter-spacing:-2px}
+.oscuro{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 45%,rgba(8,10,30,.55),rgba(8,10,30,.85))}
+.vib{width:70px;height:220px;border:10px double rgba(255,255,255,.95);border-radius:50%;border-left-color:transparent;border-top-color:transparent;border-bottom-color:transparent}
+.oferta{left:0;top:1290px;width:1080px;text-align:center;font:500 40px/56px 'Poppins';color:#fff}
+.oferta b{position:relative !important;font-weight:800;color:#FFD84D}
+.teclado{left:0;top:620px;width:464px;height:364px;background:#d3d6de}
+.tecla{width:40px;height:66px;border-radius:9px;background:#fff;box-shadow:0 2px 0 #9ea3ae;font:400 30px/66px 'Inter';color:#111;text-align:center}
+.tecla.on{background:#c3c8d4;transform:translateY(-6px) scale(1.25)}
+.tecla.az{background:#0A22F1;color:#fff}
+.sug{left:40px;width:390px;height:80px;font:500 30px/80px 'Inter';color:#555b6b;border-bottom:2px solid #e3e5ec;padding-left:54px;white-space:nowrap}
+.sug:before{content:'';position:absolute;left:4px;top:24px;width:24px;height:24px;border-radius:50%;border:4px solid #8a90a0}

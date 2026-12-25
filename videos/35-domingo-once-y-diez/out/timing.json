@@ -1,0 +1,776 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 7,
+ "cta_screen": "Comenta PISOS y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Domingo, once y diez de la noche. Una pareja acaba de decidir que vende su piso.",
+   "start": 0.15,
+   "end": 5.19,
+   "words": [
+    {
+     "w": "Domingo,",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.638
+    },
+    {
+     "w": "once",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.638,
+     "end": 0.98
+    },
+    {
+     "w": "y",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.98,
+     "end": 1.177
+    },
+    {
+     "w": "diez",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.177,
+     "end": 1.374
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 1.374,
+     "end": 1.57
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 1.57,
+     "end": 1.767
+    },
+    {
+     "w": "noche.",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 1.767,
+     "end": 2.109
+    },
+    {
+     "w": "Una",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.109,
+     "end": 2.452
+    },
+    {
+     "w": "pareja",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.452,
+     "end": 2.939
+    },
+    {
+     "w": "acaba",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.939,
+     "end": 3.427
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.427,
+     "end": 3.624
+    },
+    {
+     "w": "decidir",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 3.624,
+     "end": 4.112
+    },
+    {
+     "w": "que",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 4.112,
+     "end": 4.309
+    },
+    {
+     "w": "vende",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 4.309,
+     "end": 4.651
+    },
+    {
+     "w": "su",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 4.651,
+     "end": 4.848
+    },
+    {
+     "w": "piso.",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 4.848,
+     "end": 5.19
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Escribe a tres inmobiliarias.",
+   "start": 5.898,
+   "end": 7.458,
+   "words": [
+    {
+     "w": "Escribe",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 5.898,
+     "end": 6.357
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 6.357,
+     "end": 6.542
+    },
+    {
+     "w": "tres",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 6.542,
+     "end": 6.726
+    },
+    {
+     "w": "inmobiliarias.",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 6.726,
+     "end": 7.458
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "La primera contesta el lunes a mediodía. La segunda, el martes.",
+   "start": 8.366,
+   "end": 12.016,
+   "words": [
+    {
+     "w": "La",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.366,
+     "end": 8.557
+    },
+    {
+     "w": "primera",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.557,
+     "end": 9.03
+    },
+    {
+     "w": "contesta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 9.03,
+     "end": 9.503
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 9.503,
+     "end": 9.694
+    },
+    {
+     "w": "lunes",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 9.694,
+     "end": 10.026
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 10.026,
+     "end": 10.216
+    },
+    {
+     "w": "mediodía.",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 10.216,
+     "end": 10.83
+    },
+    {
+     "w": "La",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 10.83,
+     "end": 11.021
+    },
+    {
+     "w": "segunda,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 11.021,
+     "end": 11.494
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 11.494,
+     "end": 11.685
+    },
+    {
+     "w": "martes.",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 11.685,
+     "end": 12.016
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "La tercera, en el acto: «¿En qué calle está? ¿Cuántos metros tiene? ¿A qué hora os llamamos mañana?»",
+   "start": 12.634,
+   "end": 18.544,
+   "words": [
+    {
+     "w": "La",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.634,
+     "end": 12.848
+    },
+    {
+     "w": "tercera,",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 12.848,
+     "end": 13.379
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.379,
+     "end": 13.593
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 13.593,
+     "end": 13.807
+    },
+    {
+     "w": "acto:",
+     "screen": 0,
+     "row": 1,
+     "style": "nuance",
+     "start": 13.807,
+     "end": 14.179
+    },
+    {
+     "w": "«¿En",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.179,
+     "end": 14.393
+    },
+    {
+     "w": "qué",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.393,
+     "end": 14.607
+    },
+    {
+     "w": "calle",
+     "screen": 1,
+     "row": 0,
+     "style": "key",
+     "start": 14.607,
+     "end": 14.979
+    },
+    {
+     "w": "está?",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 14.979,
+     "end": 15.352
+    },
+    {
+     "w": "¿Cuántos",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 15.352,
+     "end": 15.724
+    },
+    {
+     "w": "metros",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 15.724,
+     "end": 16.096
+    },
+    {
+     "w": "tiene?",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 16.096,
+     "end": 16.469
+    },
+    {
+     "w": "¿A",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 16.469,
+     "end": 16.683
+    },
+    {
+     "w": "qué",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 16.683,
+     "end": 16.897
+    },
+    {
+     "w": "hora",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 16.897,
+     "end": 17.269
+    },
+    {
+     "w": "os",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 17.269,
+     "end": 17.483
+    },
+    {
+     "w": "llamamos",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 17.483,
+     "end": 18.014
+    },
+    {
+     "w": "mañana?»",
+     "screen": 3,
+     "row": 2,
+     "style": "key",
+     "start": 18.014,
+     "end": 18.544
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "En la oficina no había nadie. Era su WhatsApp.",
+   "start": 19.602,
+   "end": 22.912,
+   "words": [
+    {
+     "w": "En",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.602,
+     "end": 19.824
+    },
+    {
+     "w": "la",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.824,
+     "end": 20.046
+    },
+    {
+     "w": "oficina",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 20.046,
+     "end": 20.761
+    },
+    {
+     "w": "no",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.761,
+     "end": 20.982
+    },
+    {
+     "w": "había",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.982,
+     "end": 21.533
+    },
+    {
+     "w": "nadie.",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 21.533,
+     "end": 21.919
+    },
+    {
+     "w": "Era",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.919,
+     "end": 22.305
+    },
+    {
+     "w": "su",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 22.305,
+     "end": 22.526
+    },
+    {
+     "w": "WhatsApp.",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 22.526,
+     "end": 22.912
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "El lunes a mediodía llama la primera. Y ya es la segunda.",
+   "start": 23.76,
+   "end": 28.36,
+   "words": [
+    {
+     "w": "El",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 23.76,
+     "end": 24.007
+    },
+    {
+     "w": "lunes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 24.007,
+     "end": 24.436
+    },
+    {
+     "w": "a",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 24.436,
+     "end": 24.682
+    },
+    {
+     "w": "mediodía",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 24.682,
+     "end": 25.476
+    },
+    {
+     "w": "llama",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 25.476,
+     "end": 25.905
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 25.905,
+     "end": 26.152
+    },
+    {
+     "w": "primera.",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 26.152,
+     "end": 26.763
+    },
+    {
+     "w": "Y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 26.763,
+     "end": 27.01
+    },
+    {
+     "w": "ya",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 27.01,
+     "end": 27.256
+    },
+    {
+     "w": "es",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 27.256,
+     "end": 27.503
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 27.503,
+     "end": 27.749
+    },
+    {
+     "w": "segunda.",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 27.749,
+     "end": 28.36
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 28.868,
+   "end": 32.457,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 28.868,
+     "end": 29.374
+    },
+    {
+     "w": "PISOS,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 29.374,
+     "end": 29.728
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 30.257,
+     "end": 30.407
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 30.407,
+     "end": 30.557
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 30.557,
+     "end": 31.041
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 31.041,
+     "end": 31.302
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 31.302,
+     "end": 31.563
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 31.563,
+     "end": 32.046
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 32.046,
+     "end": 32.196
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 32.196,
+     "end": 32.457
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 30.65,
+  "segments_found": 17,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.01,
+    "src_end": 5.05,
+    "start": 0.15,
+    "end": 5.19,
+    "text": "Domingo, once y diez de la noche. Una pareja acaba de decidir que vende su piso."
+   },
+   {
+    "line": 2,
+    "src_start": 5.6,
+    "src_end": 7.16,
+    "start": 5.898,
+    "end": 7.458,
+    "text": "Escribe a tres inmobiliarias."
+   },
+   {
+    "line": 3,
+    "src_start": 7.71,
+    "src_end": 11.36,
+    "start": 8.366,
+    "end": 12.016,
+    "text": "La primera contesta el lunes a mediodía. La segunda, el martes."
+   },
+   {
+    "line": 4,
+    "src_start": 11.56,
+    "src_end": 17.47,
+    "start": 12.634,
+    "end": 18.544,
+    "text": "La tercera, en el acto: «¿En qué calle está? ¿Cuántos metros tiene? ¿A qué hora os llamamos mañana?»"
+   },
+   {
+    "line": 5,
+    "src_start": 18.07,
+    "src_end": 21.38,
+    "start": 19.602,
+    "end": 22.912,
+    "text": "En la oficina no había nadie. Era su WhatsApp."
+   },
+   {
+    "line": 6,
+    "src_start": 21.77,
+    "src_end": 26.37,
+    "start": 23.76,
+    "end": 28.36,
+    "text": "El lunes a mediodía llama la primera. Y ya es la segunda."
+   },
+   {
+    "line": 7,
+    "src_start": 26.72,
+    "src_end": 27.58,
+    "start": 28.868,
+    "end": 29.728,
+    "text": "Comenta PISOS,"
+   },
+   {
+    "line": 7,
+    "src_start": 28.03,
+    "src_end": 30.23,
+    "start": 30.257,
+    "end": 32.457,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 35.06
+}

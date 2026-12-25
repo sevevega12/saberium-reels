@@ -17,6 +17,14 @@ El lunes a mediodía llama la primera. Y ya es la segunda.
 
 Comenta pisos, y te enseñamos gratis cómo quedaría la tuya.
 
+## Montaje (tarea de producción, 25-12-2026)
+
+- **Punto flojo del vídeo anterior (34) que se arregla aquí:** de los 10 a los 25 s todo pasaba en el mismo móvil en el centro, con la cocina desenfocada detrás, y en el plano ancho lo importante quedaba pequeño. Aquí cada idea tiene su lugar y su encuadre (calle, fachada, móvil, calle otra vez, chat a pantalla casi completa, oficina vacía, calle de día) y lo que cuenta va grande: las tres preguntas ocupan el ancho del vídeo, a 54 px.
+- **Mejora nueva y concreta:** el tiempo se ve en un solo objeto que viaja: el reloj gigante del gancho se encoge a una esquina, se convierte en un calendario de hojas que pasa de domingo a lunes y martes y **vuelve atrás** hasta el domingo a las 23:10 cuando contesta la tercera; y el chat de la tercera se encoge hasta caber en la pantalla del ordenador de una oficina vacía. Calle de noche y de día con el mismo decorado (persianas que suben).
+- **Guion gráfico:** gancho: reloj gigante a las 23:10 con «DOM» en la esfera sobre tres persianas bajadas · «Una pareja»: el reloj sube a la esquina y entra la fachada; una ventana encendida con dos siluetas y, en «piso», un «SE VENDE» pegado al cristal · «Escribe a tres»: el móvil sale de la ventana, el mensaje se triplica y vuela a las tres persianas · calendario: lunes (sube la persiana de la primera), martes (la segunda) y vuelta al domingo: la tercera se enciende en verde · las tres preguntas, enormes, en el chat · el chat se encoge en el ordenador de una oficina vacía y a oscuras; «WhatsApp»: el ordenador se enciende y la etiqueta «Contesta solo, a cualquier hora» · lunes de día: llama la primera y un sello «2ª» cae sobre la llamada mientras arriba entra «Puerta Sur · llamada hecha ✓ · Visita a vuestro piso: martes, 17:00» · cierre sobre la calle de noche con el rótulo verde encendido.
+- Sin 3D y sin música. Agencias y pareja inventadas.
+- **Examen (25-12-2026):** gancho 4, objeto 4, movimiento 4, transiciones 4, composición 4, texto 5, mensaje 4, originalidad 4 = 33/40. Control sin errores. Render final en unos 3 minutos; unos 40 minutos de montaje.
+
 ## Imagen
 
 - **Primer fotograma:** Un reloj de pared gigante marcando las 23:10 sobre tres persianas de inmobiliaria bajadas. Se entiende parado y sin sonido.

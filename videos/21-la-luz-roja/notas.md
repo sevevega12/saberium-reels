@@ -1,6 +1,6 @@
 # 21 · La luz roja (réplica adaptada)
 
-- **Estado:** vídeo aprobado (montado por la tarea de producción el 20-12-2026, control sin errores, examen 32/40): `reels/2026-12-25-la-luz-roja.mp4`, 32 s. Se publica el viernes 25 de diciembre.
+- **Estado:** publicado el 25-12-2026 (https://www.instagram.com/reel/DhXY-6cuJh9/, id 18065608232800209; en la descripción «campanario» pasó a «castillo», como en el vídeo). Antes: vídeo aprobado (montado por la tarea de producción el 20-12-2026, control sin errores, examen 32/40): `reels/2026-12-25-la-luz-roja.mp4`, 32 s. Se publica el viernes 25 de diciembre.
 - **Referencia:** vídeo que pasó Seve el 15-12-2026 (39,9 s, voz en inglés, subtítulo corto abajo). Archivo snapgram 0jmvgpqhr4y3. No se usan sus imágenes, su castillo ni su marca.
 - **Estructura de la referencia:** 0–3,5 s la grúa coloca la punta del castillo; 3,5–4 s una flecha roja mide la altura; 4–6,5 s se monta la luz roja; 6,5–9 s cabina de avión y avión que pasa; 9–11 s folleto y pulgar abajo; 11–18 s web antigua con la misma luz roja encima y etiquetas de fallos; 18–21,5 s la web mala en el móvil; 21,5 s barrido de luz que la convierte en la buena; 24–28 s tres tarjetas; 28–33 s precio; 33–37 s «Comment DEMO»; 37–40 s logo.
 - **Por qué funciona:** empieza con una curiosidad que no parece un anuncio, y el objeto (la luz roja) vuelve encima de la web.

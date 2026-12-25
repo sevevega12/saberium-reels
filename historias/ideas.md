@@ -6,7 +6,7 @@ Cambiado el 22 de diciembre de 2026: **solo inmobiliarias, sin 3D, y nunca lo mi
 |---|---|
 | 2026-12-23 | Balcón con «SE VENDE» y dueño mirando el móvil. Hecha (`2026-12-23-el-balcon/`) |
 | 2026-12-24 | Una foto: portal de noche con luces de Navidad. «Felices fiestas a los que hoy todavía enseñan un piso» · Hecha (`2026-12-24-nochebuena/`): no había foto de portal, así que la 1 es una pantalla bloqueada inventada en HTML (avisos de visita, mensaje y llamadas perdidas) y la 2 la oferta con el edificio al anochecer y guirnalda. `fotos/cocina.png` queda sin usar, para el 25 |
-| 2026-12-25 | Una foto: llaves en una mesa después de comer. «Hoy en la sobremesa alguien ha dicho: ¿y si vendemos el piso de la abuela?» |
+| 2026-12-25 | Una foto: llaves en una mesa después de comer. «Hoy en la sobremesa alguien ha dicho: ¿y si vendemos el piso de la abuela?» · Hecha (`2026-12-25-sobremesa/`): la 1 es `fotos/cocina.png` con el móvil buscando «inmobiliaria para vender piso heredado» y «Esta tarde ya busca quién se lo vende»; la 2, la oferta con la página en el móvil («¿Heredaste un piso en Chamberí?») sobre la misma cocina desenfocada. Ya no quedan fotos sin usar en `fotos/` |
 | 2026-12-26 | Buzones de un portal llenos de papeles de agencias. «Tu folleto es uno de estos» · «Tu web puede ser solo una» |
 | 2026-12-27 | Escaparate de inmobiliaria cerrado un domingo. «Domingo, 20:40. Está mirando pisos» · «¿Quién le contesta?» |
 | 2026-12-28 | Nota del móvil: lista de un propietario antes de llamar («que no me llamen 20», «ver a quién ha vendido aquí») |

@@ -7,7 +7,7 @@ Cambiado el 22 de diciembre de 2026: **solo inmobiliarias, sin 3D, y nunca lo mi
 | 2026-12-23 | Tu web le habla al que compra. ¿Y al que vende? Hecho (`2026-12-23-el-que-vende/`) |
 | 2026-12-24 | Qué busca un propietario en internet antes de llamarte: cinco búsquedas y qué debería encontrar en cada una. Hecho (`2026-12-24-cinco-busquedas/`, `motor/plano-busquedas.py`: fondo papel claro, barras de búsqueda dibujadas y un trozo de web por búsqueda; Ruzafa) |
 | 2026-12-25 | Descanso: no se publica carrusel |
-| 2026-12-26 | La página de «Vende tu piso», trozo a trozo: qué va arriba, en medio y al final |
+| 2026-12-26 | La página de «Vende tu piso», trozo a trozo: qué va arriba, en medio y al final. Hecho (`2026-12-26-vende-tu-piso/`, `motor/plano-pagina.py`: papel crema, tinta negra y anotaciones en rojo como una página corregida a mano; plano de la página arriba a la derecha que marca el trozo de cada lámina; Triana; cierre en fondo negro) |
 | 2026-12-27 | La ficha de un piso: la que manda todo el mundo y la que hace que llamen (antes y después) |
 | 2026-12-28 | Lo que la web de tu agencia puede hacer y un portal no. Y al revés, con honestidad |
 | 2026-12-29 | Subes el piso una vez a tu programa: qué pasa después, paso a paso (web conectada a Inmovilla) |

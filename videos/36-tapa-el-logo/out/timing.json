@@ -1,0 +1,760 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 6,
+ "cta_screen": "Comenta PISOS y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Tapa el logo de tu web. ¿Sabrías decir cuál es la tuya?",
+   "start": 0.15,
+   "end": 3.32,
+   "words": [
+    {
+     "w": "Tapa",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.482
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.482,
+     "end": 0.672
+    },
+    {
+     "w": "logo",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 0.672,
+     "end": 1.004
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.004,
+     "end": 1.195
+    },
+    {
+     "w": "tu",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.195,
+     "end": 1.386
+    },
+    {
+     "w": "web.",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 1.386,
+     "end": 1.611
+    },
+    {
+     "w": "¿Sabrías",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.611,
+     "end": 2.084
+    },
+    {
+     "w": "decir",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 2.084,
+     "end": 2.416
+    },
+    {
+     "w": "cuál",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.416,
+     "end": 2.607
+    },
+    {
+     "w": "es",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.607,
+     "end": 2.798
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.798,
+     "end": 2.988
+    },
+    {
+     "w": "tuya?",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 2.988,
+     "end": 3.32
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "El mismo buscador. La misma foto de unas llaves. Los mismos tres iconos. Hasta el mismo azul.",
+   "start": 4.208,
+   "end": 9.928,
+   "words": [
+    {
+     "w": "El",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.208,
+     "end": 4.423
+    },
+    {
+     "w": "mismo",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 4.423,
+     "end": 4.797
+    },
+    {
+     "w": "buscador.",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 4.797,
+     "end": 5.33
+    },
+    {
+     "w": "La",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 5.33,
+     "end": 5.545
+    },
+    {
+     "w": "misma",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 5.545,
+     "end": 5.919
+    },
+    {
+     "w": "foto",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 5.919,
+     "end": 6.293
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 6.293,
+     "end": 6.507
+    },
+    {
+     "w": "unas",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 6.507,
+     "end": 6.881
+    },
+    {
+     "w": "llaves.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 6.881,
+     "end": 7.255
+    },
+    {
+     "w": "Los",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 7.255,
+     "end": 7.47
+    },
+    {
+     "w": "mismos",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 7.47,
+     "end": 7.844
+    },
+    {
+     "w": "tres",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 7.844,
+     "end": 8.059
+    },
+    {
+     "w": "iconos.",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 8.059,
+     "end": 8.592
+    },
+    {
+     "w": "Hasta",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 8.592,
+     "end": 8.966
+    },
+    {
+     "w": "el",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 8.966,
+     "end": 9.18
+    },
+    {
+     "w": "mismo",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 9.18,
+     "end": 9.554
+    },
+    {
+     "w": "azul.",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 9.554,
+     "end": 9.928
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Ahora ponte en el dueño que duda entre tres agencias. Y las tres son la misma.",
+   "start": 11.226,
+   "end": 16.106,
+   "words": [
+    {
+     "w": "Ahora",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 11.226,
+     "end": 11.76
+    },
+    {
+     "w": "ponte",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 11.76,
+     "end": 12.135
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 12.135,
+     "end": 12.35
+    },
+    {
+     "w": "el",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 12.35,
+     "end": 12.566
+    },
+    {
+     "w": "dueño",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 12.566,
+     "end": 12.941
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 12.941,
+     "end": 13.156
+    },
+    {
+     "w": "duda",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 13.156,
+     "end": 13.531
+    },
+    {
+     "w": "entre",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 13.531,
+     "end": 13.905
+    },
+    {
+     "w": "tres",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 13.905,
+     "end": 14.121
+    },
+    {
+     "w": "agencias.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 14.121,
+     "end": 14.655
+    },
+    {
+     "w": "Y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 14.655,
+     "end": 14.87
+    },
+    {
+     "w": "las",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 14.87,
+     "end": 15.086
+    },
+    {
+     "w": "tres",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 15.086,
+     "end": 15.301
+    },
+    {
+     "w": "son",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 15.301,
+     "end": 15.516
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 15.516,
+     "end": 15.731
+    },
+    {
+     "w": "misma.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 15.731,
+     "end": 16.106
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "No hace falta cambiar de programa. Subes los pisos donde siempre, y salen solos. Lo que cambia es lo que se ve.",
+   "start": 17.334,
+   "end": 23.544,
+   "words": [
+    {
+     "w": "No",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.334,
+     "end": 17.535
+    },
+    {
+     "w": "hace",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.535,
+     "end": 17.885
+    },
+    {
+     "w": "falta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 17.885,
+     "end": 18.235
+    },
+    {
+     "w": "cambiar",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 18.235,
+     "end": 18.585
+    },
+    {
+     "w": "de",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 18.585,
+     "end": 18.786
+    },
+    {
+     "w": "programa.",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 18.786,
+     "end": 19.285
+    },
+    {
+     "w": "Subes",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.285,
+     "end": 19.635
+    },
+    {
+     "w": "los",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.635,
+     "end": 19.836
+    },
+    {
+     "w": "pisos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 19.836,
+     "end": 20.186
+    },
+    {
+     "w": "donde",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.186,
+     "end": 20.536
+    },
+    {
+     "w": "siempre,",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 20.536,
+     "end": 20.886
+    },
+    {
+     "w": "y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 20.886,
+     "end": 21.087
+    },
+    {
+     "w": "salen",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 21.087,
+     "end": 21.437
+    },
+    {
+     "w": "solos.",
+     "screen": 2,
+     "row": 0,
+     "style": "key",
+     "start": 21.437,
+     "end": 21.787
+    },
+    {
+     "w": "Lo",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 21.787,
+     "end": 21.988
+    },
+    {
+     "w": "que",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 21.988,
+     "end": 22.189
+    },
+    {
+     "w": "cambia",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 22.189,
+     "end": 22.539
+    },
+    {
+     "w": "es",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 22.539,
+     "end": 22.74
+    },
+    {
+     "w": "lo",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 22.74,
+     "end": 22.941
+    },
+    {
+     "w": "que",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 22.941,
+     "end": 23.142
+    },
+    {
+     "w": "se",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 23.142,
+     "end": 23.343
+    },
+    {
+     "w": "ve.",
+     "screen": 3,
+     "row": 1,
+     "style": "nuance",
+     "start": 23.343,
+     "end": 23.544
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "¿Tienes una inmobiliaria?",
+   "start": 24.402,
+   "end": 25.472,
+   "words": [
+    {
+     "w": "¿Tienes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 24.402,
+     "end": 24.652
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 24.652,
+     "end": 24.903
+    },
+    {
+     "w": "inmobiliaria?",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 24.903,
+     "end": 25.472
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 25.97,
+   "end": 29.419,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 25.97,
+     "end": 26.458
+    },
+    {
+     "w": "PISOS,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 26.458,
+     "end": 26.8
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.239,
+     "end": 27.388
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.388,
+     "end": 27.536
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 27.536,
+     "end": 28.015
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 28.015,
+     "end": 28.274
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.274,
+     "end": 28.533
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 28.533,
+     "end": 29.012
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.012,
+     "end": 29.16
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.16,
+     "end": 29.419
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 27.817,
+  "segments_found": 17,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.1,
+    "src_end": 3.27,
+    "start": 0.15,
+    "end": 3.32,
+    "text": "Tapa el logo de tu web. ¿Sabrías decir cuál es la tuya?"
+   },
+   {
+    "line": 2,
+    "src_start": 3.92,
+    "src_end": 9.64,
+    "start": 4.208,
+    "end": 9.928,
+    "text": "El mismo buscador. La misma foto de unas llaves. Los mismos tres iconos. Hasta el mismo azul."
+   },
+   {
+    "line": 3,
+    "src_start": 10.4,
+    "src_end": 15.28,
+    "start": 11.226,
+    "end": 16.106,
+    "text": "Ahora ponte en el dueño que duda entre tres agencias. Y las tres son la misma."
+   },
+   {
+    "line": 4,
+    "src_start": 15.97,
+    "src_end": 22.18,
+    "start": 17.334,
+    "end": 23.544,
+    "text": "No hace falta cambiar de programa. Subes los pisos donde siempre, y salen solos. Lo que cambia es lo que se ve."
+   },
+   {
+    "line": 5,
+    "src_start": 22.8,
+    "src_end": 23.87,
+    "start": 24.402,
+    "end": 25.472,
+    "text": "¿Tienes una inmobiliaria?"
+   },
+   {
+    "line": 6,
+    "src_start": 24.11,
+    "src_end": 24.94,
+    "start": 25.97,
+    "end": 26.8,
+    "text": "Comenta PISOS,"
+   },
+   {
+    "line": 6,
+    "src_start": 25.26,
+    "src_end": 27.44,
+    "start": 27.239,
+    "end": 29.419,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 32.02
+}

@@ -1,0 +1,105 @@
+/* 36 · Tapa el logo: pared clara con luz de ventana, mesa de madera oscura, móviles con webs de inmobiliaria y un pulgar con volumen */
+#stage{background:#d9d4ca}
+#stage .flow div,#stage .flow span,#stage .flow b,#stage .flow i,#stage .flow svg{position:relative}
+#brand img{filter:invert(1) brightness(.15)}
+#brand span{color:#2a2620;text-shadow:none}
+#ctaScrim{background:linear-gradient(180deg,rgba(4,12,10,.15),rgba(4,12,10,.55) 22%,rgba(4,12,10,.62) 70%,rgba(4,12,10,.3))}
+#capScrim{background:linear-gradient(180deg,rgba(10,6,3,0),rgba(10,6,3,.35) 30%,rgba(10,6,3,.4) 70%,rgba(10,6,3,.2))}
+
+/* sala */
+.pared{left:0;top:0;width:1080px;height:1200px;background:
+  radial-gradient(ellipse 70% 55% at 30% 30%,rgba(255,250,238,.9),rgba(255,250,238,0) 70%),
+  linear-gradient(180deg,#e9e4da,#d6cfc2 85%,#c9c1b2)}
+.luzV{left:-200px;top:-100px;width:900px;height:1300px;background:linear-gradient(115deg,rgba(255,244,214,0) 30%,rgba(255,244,214,.55) 42%,rgba(255,244,214,0) 52%,rgba(255,244,214,0) 58%,rgba(255,244,214,.4) 66%,rgba(255,244,214,0) 76%);mix-blend-mode:screen}
+.zocalo{left:0;top:1150px;width:1080px;height:40px;background:linear-gradient(#b9b0a0,#a69c8b)}
+.mesa{left:-40px;top:1180px;width:1160px;height:760px;background:
+  repeating-linear-gradient(93deg,rgba(0,0,0,.10) 0 2px,transparent 2px 23px,rgba(255,255,255,.03) 23px 25px,transparent 25px 61px),
+  linear-gradient(180deg,#6a4a33,#4a3222 25%,#2b1c12 80%)}
+.canto{left:-40px;top:1172px;width:1160px;height:16px;background:linear-gradient(#9a7454,#5b3e2a);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.reflejo{left:200px;top:1190px;width:700px;height:300px;background:radial-gradient(ellipse at 50% 0,rgba(255,240,210,.16),rgba(255,240,210,0) 70%)}
+
+/* móvil */
+.mv{width:400px;height:820px;border-radius:52px;background:linear-gradient(145deg,#3a3a40,#0d0d10 30%,#050507 70%,#2a2a30);
+  box-shadow:0 0 0 2px #55555c,0 40px 70px rgba(40,25,10,.45),0 12px 20px rgba(40,25,10,.3)}
+.mv .pan{left:12px;top:12px;width:376px;height:796px;border-radius:42px;overflow:hidden;background:#fff}
+.mv .isla{left:148px;top:22px;width:104px;height:30px;border-radius:15px;background:#000;z-index:5}
+.mv .brillo{left:0;top:0;width:400px;height:820px;border-radius:52px;z-index:6;pointer-events:none;
+  background:linear-gradient(118deg,rgba(255,255,255,.16) 0,rgba(255,255,255,.04) 22%,transparent 22.2%)}
+
+/* webs: tamaño de diseño 376 x 796 */
+.web{left:0;top:0;width:376px;height:796px;overflow:hidden;font-family:Inter;color:#1b2333;background:#fff}
+.web .nav{height:92px;padding:44px 22px 0;display:flex;justify-content:space-between;align-items:center}
+.web .logo{display:flex;align-items:center;gap:8px;font:800 19px Poppins;letter-spacing:.5px;color:#1F5FD6}
+.web .ham{font-size:26px;color:#1b2333}
+.web .hero{height:280px;margin:0 14px;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#7d93b8,#3d5a8c)}
+.web .hero h3{position:absolute !important;left:22px;bottom:26px;right:22px;font:700 29px/1.12 Poppins;color:#fff;letter-spacing:-.5px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.web .busca{margin:-30px 26px 0;height:62px;border-radius:14px;background:#fff;box-shadow:0 8px 22px rgba(20,30,60,.18);display:flex;align-items:center;padding:0 8px 0 18px;gap:10px;font-size:15px;color:#7a8296;z-index:2}
+.web .busca b{margin-left:auto;background:#1F5FD6;color:#fff;font:600 15px Poppins;padding:12px 16px;border-radius:10px}
+.web .ico{display:flex;justify-content:space-around;margin:26px 18px 0}
+.web .ico div{width:90px;text-align:center;font:600 14px Poppins;color:#1b2333}
+.web .ico span{display:flex;width:62px;height:62px;margin:0 auto 8px;border-radius:50%;background:#1F5FD6;align-items:center;justify-content:center}
+.web .dest{margin:26px 20px 0;font:700 19px Poppins}
+.web .fichas{display:flex;gap:12px;margin:12px 20px 0}
+.web .ficha{width:162px;height:150px;border-radius:14px;background:#eef1f6;overflow:hidden}
+.web .ficha i{display:block;height:92px;background:linear-gradient(160deg,#c9d3e3,#a9b6cc)}
+.web .ficha s{display:block;text-decoration:none;font:600 13px Poppins;padding:8px 10px 0;color:#1b2333}
+
+/* web propia */
+.pro{background:#f4efe4;color:#14201b}
+.pro .nav{background:#f4efe4}
+.pro .logo{font:italic 600 25px Lora;color:#0f3b2e;letter-spacing:0}
+.pro .boton{font:600 14px Poppins;background:#0f3b2e;color:#f4efe4;padding:9px 14px;border-radius:30px}
+.pro .hero2{height:330px;background:#0f3b2e;padding:30px 24px}
+.pro .hero2 .k{font:700 12px 'DejaVu Sans Mono';letter-spacing:3px;color:#e3b04b}
+.pro .hero2 h3{font:italic 600 44px/1.02 Lora;color:#f4efe4;margin-top:14px}
+.pro .hero2 p{font:400 15px/1.4 Inter;color:#cfd8d1;margin-top:14px}
+.pro .hero2 b{display:inline-block;margin-top:18px;background:#e3b04b;color:#14201b;font:700 15px Poppins;padding:12px 18px;border-radius:30px}
+.pro .lista{padding:22px 20px 0}
+.pro .lista h4{font:700 18px Poppins;margin-bottom:12px}
+.pro .fp{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:10px;margin-bottom:10px;box-shadow:0 4px 12px rgba(20,32,27,.08)}
+.pro .fp i{display:block;width:84px;height:64px;border-radius:10px;flex:none}
+.pro .fp div{font:600 14px Poppins}.pro .fp small{display:block;font:400 12px Inter;color:#6a756f}
+.pro .fp em{position:relative;margin-left:auto;font:700 11px 'DejaVu Sans Mono';color:#a87b1f;font-style:normal}
+
+/* etiquetas tapadas */
+.tapado{filter:blur(7px)}
+
+/* franjas iguales */
+.franja{left:70px;width:940px;height:230px;border-radius:26px;background:#fff;overflow:hidden;
+  box-shadow:0 26px 50px rgba(60,40,20,.25),0 4px 10px rgba(60,40,20,.15)}
+.franja .ag{left:28px;top:18px;font:700 18px 'DejaVu Sans Mono';letter-spacing:3px;color:#9a948a}
+.franja .ag i{display:inline-block;position:relative !important;width:150px;height:18px;border-radius:9px;background:#c9c3b8;filter:blur(3px);margin-left:10px;vertical-align:-2px}
+.franja .c{left:0;top:0;width:940px;height:230px}
+.igual{width:84px;height:84px;border-radius:50%;background:#e0442c;color:#fff;font:800 60px/80px Poppins;text-align:center;box-shadow:0 10px 24px rgba(160,40,20,.35);z-index:3}
+
+/* pestañas del móvil del dueño */
+.tabs{left:0;top:0;width:376px;height:796px;background:#25262b}
+.tab{top:150px;width:300px;height:560px}
+.tab .nom{left:0;top:-50px;width:300px;text-align:center;font:600 28px Poppins;color:#fff;white-space:nowrap}
+.tab .marco{left:0;top:0;width:300px;height:560px;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+
+/* programa */
+.crm{width:470px;height:600px;border-radius:22px;background:#fbfaf7;overflow:hidden;box-shadow:0 30px 60px rgba(60,40,20,.3),0 0 0 1px rgba(0,0,0,.06)}
+.crm .bar{left:0;top:0;width:470px;height:60px;background:#e9e6df;font:700 20px Poppins;color:#3b3a36;padding:16px 0 0 110px}
+.crm .bar i{top:24px;width:14px;height:14px;border-radius:50%}
+.crm .fila{left:22px;width:426px;height:96px;border-radius:14px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.crm .fila i{left:14px;top:14px;width:90px;height:68px;border-radius:10px}
+.crm .fila b{left:120px;top:18px;font:600 21px Poppins;color:#22211e;white-space:nowrap}
+.crm .fila s{position:absolute;left:120px;top:52px;font:400 17px Inter;color:#7b776e;text-decoration:none;white-space:nowrap}
+.crm .fila em{position:absolute;right:16px;top:34px;font:700 14px 'DejaVu Sans Mono';color:#1f9d5c;font-style:normal}
+.chip{padding:12px 24px;border-radius:40px;font:700 30px Poppins;white-space:nowrap;box-shadow:0 10px 26px rgba(40,25,10,.25)}
+.vuelo{width:300px;height:80px;border-radius:14px;background:#fff;box-shadow:0 20px 40px rgba(40,25,10,.35);z-index:30}
+.vuelo i{left:10px;top:10px;width:80px;height:60px;border-radius:8px;background:linear-gradient(160deg,#e8b88a,#b9805a)}
+.vuelo b{left:104px;top:22px;font:600 22px Poppins;color:#22211e;white-space:nowrap}
+
+/* pulgar */
+.pulgar{width:340px;height:1400px;transform-origin:170px 120px;filter:drop-shadow(-18px 30px 30px rgba(50,25,10,.45))}
+
+/* atrezo desenfocado: cuadro, taza y planta */
+.cuadroP{left:700px;top:120px;width:260px;height:200px;border:12px solid #8a6a4c;background:linear-gradient(160deg,#cfd8cf,#9fb3a6 60%,#7d9585);box-shadow:0 18px 30px rgba(60,40,20,.25);filter:blur(2px)}
+.taza{left:70px;top:1040px;width:130px;height:150px;border-radius:10px 10px 30px 30px;background:linear-gradient(90deg,#a9a49a,#f2efe8 35%,#e2ddd3 60%,#8e897f);filter:blur(2.5px);box-shadow:20px 20px 30px rgba(0,0,0,.35)}
+.taza .asa{left:118px;top:30px;width:56px;height:70px;border:16px solid #cfcac0;border-left:none;border-radius:0 36px 36px 0}
+.taza .cafe{left:8px;top:6px;width:114px;height:22px;border-radius:50%;background:#3b2414}
+.planta{left:900px;top:860px;width:200px;height:330px;filter:blur(3px)}
+.planta .maceta{left:40px;top:200px;width:130px;height:130px;border-radius:8px 8px 26px 26px;background:linear-gradient(90deg,#8c4a2f,#c8714a 40%,#7a3e26)}
+.planta .hoja{left:95px;top:20px;width:30px;height:200px;border-radius:50%;background:linear-gradient(90deg,#2f5a35,#4f8a52);transform-origin:50% 100%}

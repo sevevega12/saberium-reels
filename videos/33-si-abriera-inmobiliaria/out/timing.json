@@ -1,0 +1,944 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 8,
+ "cta_screen": "Comenta PISOS y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Si abriera una inmobiliaria, no llamaría a un solo «se vende particular». Que me llamen ellos.",
+   "start": 0.15,
+   "end": 5.952,
+   "words": [
+    {
+     "w": "Si",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.326
+    },
+    {
+     "w": "abriera",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.326,
+     "end": 0.763
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 0.763,
+     "end": 1.07
+    },
+    {
+     "w": "inmobiliaria,",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 1.07,
+     "end": 1.768
+    },
+    {
+     "w": "no",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.768,
+     "end": 1.944
+    },
+    {
+     "w": "llamaría",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.944,
+     "end": 2.511
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.511,
+     "end": 2.687
+    },
+    {
+     "w": "un",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.687,
+     "end": 2.863
+    },
+    {
+     "w": "solo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 2.863,
+     "end": 3.17
+    },
+    {
+     "w": "«se",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.17,
+     "end": 3.346
+    },
+    {
+     "w": "vende",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 3.346,
+     "end": 3.653
+    },
+    {
+     "w": "particular».",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 3.653,
+     "end": 4.22
+    },
+    {
+     "w": "Que",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 5.003,
+     "end": 5.176
+    },
+    {
+     "w": "me",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 5.176,
+     "end": 5.349
+    },
+    {
+     "w": "llamen",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 5.349,
+     "end": 5.651
+    },
+    {
+     "w": "ellos.",
+     "screen": 3,
+     "row": 1,
+     "style": "key",
+     "start": 5.651,
+     "end": 5.952
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Haría tres cosas.",
+   "start": 6.557,
+   "end": 7.477,
+   "words": [
+    {
+     "w": "Haría",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 6.557,
+     "end": 6.994
+    },
+    {
+     "w": "tres",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 6.994,
+     "end": 7.17
+    },
+    {
+     "w": "cosas.",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 7.17,
+     "end": 7.477
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Uno: una página para cada barrio. «¿Vendes tu piso en Chamberí?» El dueño deja su calle y su teléfono.",
+   "start": 8.122,
+   "end": 15.432,
+   "words": [
+    {
+     "w": "Uno:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.122,
+     "end": 8.525
+    },
+    {
+     "w": "una",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 8.525,
+     "end": 8.928
+    },
+    {
+     "w": "página",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 8.928,
+     "end": 9.502
+    },
+    {
+     "w": "para",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 9.502,
+     "end": 9.905
+    },
+    {
+     "w": "cada",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 9.905,
+     "end": 10.307
+    },
+    {
+     "w": "barrio.",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 10.307,
+     "end": 10.71
+    },
+    {
+     "w": "«¿Vendes",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 10.71,
+     "end": 11.113
+    },
+    {
+     "w": "tu",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 11.113,
+     "end": 11.344
+    },
+    {
+     "w": "piso",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 11.344,
+     "end": 11.747
+    },
+    {
+     "w": "en",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 11.747,
+     "end": 11.978
+    },
+    {
+     "w": "Chamberí?»",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 11.978,
+     "end": 12.553
+    },
+    {
+     "w": "El",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 12.553,
+     "end": 12.784
+    },
+    {
+     "w": "dueño",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 12.784,
+     "end": 13.187
+    },
+    {
+     "w": "deja",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 13.187,
+     "end": 13.59
+    },
+    {
+     "w": "su",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 13.59,
+     "end": 13.821
+    },
+    {
+     "w": "calle",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 13.821,
+     "end": 14.224
+    },
+    {
+     "w": "y",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 14.224,
+     "end": 14.455
+    },
+    {
+     "w": "su",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 14.455,
+     "end": 14.686
+    },
+    {
+     "w": "teléfono.",
+     "screen": 4,
+     "row": 0,
+     "style": "nuance",
+     "start": 14.686,
+     "end": 15.432
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Dos: a las once de la noche contesta el WhatsApp. Pregunta los metros, la planta, y me deja la llamada preparada.",
+   "start": 16.067,
+   "end": 22.007,
+   "words": [
+    {
+     "w": "Dos:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 16.067,
+     "end": 16.252
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.252,
+     "end": 16.437
+    },
+    {
+     "w": "las",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.437,
+     "end": 16.622
+    },
+    {
+     "w": "once",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.622,
+     "end": 16.944
+    },
+    {
+     "w": "de",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 16.944,
+     "end": 17.129
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.129,
+     "end": 17.314
+    },
+    {
+     "w": "noche",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.314,
+     "end": 17.636
+    },
+    {
+     "w": "contesta",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.636,
+     "end": 18.095
+    },
+    {
+     "w": "el",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 18.095,
+     "end": 18.28
+    },
+    {
+     "w": "WhatsApp.",
+     "screen": 2,
+     "row": 1,
+     "style": "key",
+     "start": 18.28,
+     "end": 18.602
+    },
+    {
+     "w": "Pregunta",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 18.602,
+     "end": 19.061
+    },
+    {
+     "w": "los",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 19.061,
+     "end": 19.246
+    },
+    {
+     "w": "metros,",
+     "screen": 3,
+     "row": 0,
+     "style": "plain",
+     "start": 19.246,
+     "end": 19.568
+    },
+    {
+     "w": "la",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 19.568,
+     "end": 19.753
+    },
+    {
+     "w": "planta,",
+     "screen": 3,
+     "row": 1,
+     "style": "plain",
+     "start": 19.753,
+     "end": 20.075
+    },
+    {
+     "w": "y",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 20.075,
+     "end": 20.26
+    },
+    {
+     "w": "me",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 20.26,
+     "end": 20.445
+    },
+    {
+     "w": "deja",
+     "screen": 4,
+     "row": 0,
+     "style": "plain",
+     "start": 20.445,
+     "end": 20.767
+    },
+    {
+     "w": "la",
+     "screen": 4,
+     "row": 1,
+     "style": "plain",
+     "start": 20.767,
+     "end": 20.952
+    },
+    {
+     "w": "llamada",
+     "screen": 4,
+     "row": 1,
+     "style": "plain",
+     "start": 20.952,
+     "end": 21.411
+    },
+    {
+     "w": "preparada.",
+     "screen": 4,
+     "row": 1,
+     "style": "nuance",
+     "start": 21.411,
+     "end": 22.007
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Tres: subo el piso una vez a mi programa. Y sale solo en la web.",
+   "start": 23.142,
+   "end": 27.902,
+   "words": [
+    {
+     "w": "Tres:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 23.142,
+     "end": 23.376
+    },
+    {
+     "w": "subo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 23.376,
+     "end": 23.782
+    },
+    {
+     "w": "el",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 23.782,
+     "end": 24.016
+    },
+    {
+     "w": "piso",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 24.016,
+     "end": 24.423
+    },
+    {
+     "w": "una",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 24.423,
+     "end": 24.83
+    },
+    {
+     "w": "vez",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 24.83,
+     "end": 25.063
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 25.063,
+     "end": 25.297
+    },
+    {
+     "w": "mi",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 25.297,
+     "end": 25.531
+    },
+    {
+     "w": "programa.",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 25.531,
+     "end": 26.111
+    },
+    {
+     "w": "Y",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 26.111,
+     "end": 26.344
+    },
+    {
+     "w": "sale",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 26.344,
+     "end": 26.751
+    },
+    {
+     "w": "solo",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 26.751,
+     "end": 27.158
+    },
+    {
+     "w": "en",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 27.158,
+     "end": 27.391
+    },
+    {
+     "w": "la",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 27.391,
+     "end": 27.625
+    },
+    {
+     "w": "web.",
+     "screen": 2,
+     "row": 1,
+     "style": "nuance",
+     "start": 27.625,
+     "end": 27.902
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "Todas las agencias llaman. Yo querría ser a la que llaman.",
+   "start": 28.767,
+   "end": 31.907,
+   "words": [
+    {
+     "w": "Todas",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 28.767,
+     "end": 29.105
+    },
+    {
+     "w": "las",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 29.105,
+     "end": 29.299
+    },
+    {
+     "w": "agencias",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 29.299,
+     "end": 29.78
+    },
+    {
+     "w": "llaman.",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 29.78,
+     "end": 30.118
+    },
+    {
+     "w": "Yo",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 30.118,
+     "end": 30.312
+    },
+    {
+     "w": "querría",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 30.312,
+     "end": 30.793
+    },
+    {
+     "w": "ser",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 30.793,
+     "end": 30.987
+    },
+    {
+     "w": "a",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.987,
+     "end": 31.181
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 31.181,
+     "end": 31.375
+    },
+    {
+     "w": "que",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 31.375,
+     "end": 31.569
+    },
+    {
+     "w": "llaman.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 31.569,
+     "end": 31.907
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "¿Tienes una inmobiliaria?",
+   "start": 32.482,
+   "end": 33.552,
+   "words": [
+    {
+     "w": "¿Tienes",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 32.482,
+     "end": 32.732
+    },
+    {
+     "w": "una",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 32.732,
+     "end": 32.982
+    },
+    {
+     "w": "inmobiliaria?",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 32.982,
+     "end": 33.552
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "text": "Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 34.127,
+   "end": 37.4,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 34.127,
+     "end": 34.632
+    },
+    {
+     "w": "PISOS,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 34.632,
+     "end": 34.987
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 35.37,
+     "end": 35.508
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 35.508,
+     "end": 35.646
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 35.646,
+     "end": 36.092
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 36.092,
+     "end": 36.333
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 36.333,
+     "end": 36.574
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 36.574,
+     "end": 37.02
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 37.02,
+     "end": 37.159
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 37.159,
+     "end": 37.4
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 35.712,
+  "segments_found": 25,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.03,
+    "src_end": 4.1,
+    "start": 0.15,
+    "end": 4.22,
+    "text": "Si abriera una inmobiliaria, no llamaría a un solo «se vende particular»."
+   },
+   {
+    "line": 1,
+    "src_start": 4.82,
+    "src_end": 5.77,
+    "start": 5.003,
+    "end": 5.952,
+    "text": "Que me llamen ellos."
+   },
+   {
+    "line": 2,
+    "src_start": 6.25,
+    "src_end": 7.17,
+    "start": 6.557,
+    "end": 7.477,
+    "text": "Haría tres cosas."
+   },
+   {
+    "line": 3,
+    "src_start": 7.49,
+    "src_end": 14.8,
+    "start": 8.122,
+    "end": 15.432,
+    "text": "Uno: una página para cada barrio. «¿Vendes tu piso en Chamberí?» El dueño deja su calle y su teléfono."
+   },
+   {
+    "line": 4,
+    "src_start": 15.11,
+    "src_end": 21.05,
+    "start": 16.067,
+    "end": 22.007,
+    "text": "Dos: a las once de la noche contesta el WhatsApp. Pregunta los metros, la planta, y me deja la llamada preparada."
+   },
+   {
+    "line": 5,
+    "src_start": 21.86,
+    "src_end": 26.62,
+    "start": 23.142,
+    "end": 27.902,
+    "text": "Tres: subo el piso una vez a mi programa. Y sale solo en la web."
+   },
+   {
+    "line": 6,
+    "src_start": 27.06,
+    "src_end": 30.2,
+    "start": 28.767,
+    "end": 31.907,
+    "text": "Todas las agencias llaman. Yo querría ser a la que llaman."
+   },
+   {
+    "line": 7,
+    "src_start": 30.65,
+    "src_end": 31.72,
+    "start": 32.482,
+    "end": 33.552,
+    "text": "¿Tienes una inmobiliaria?"
+   },
+   {
+    "line": 8,
+    "src_start": 32.17,
+    "src_end": 33.03,
+    "start": 34.127,
+    "end": 34.987,
+    "text": "Comenta PISOS,"
+   },
+   {
+    "line": 8,
+    "src_start": 33.35,
+    "src_end": 35.38,
+    "start": 35.37,
+    "end": 37.4,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 40.0
+}

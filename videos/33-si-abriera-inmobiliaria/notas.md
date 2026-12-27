@@ -38,3 +38,23 @@ Todas las agencias llaman al mismo «se vende particular». El dueño ya no coge
 *Es una historia inventada para explicar una idea.
 
 #inmobiliaria #agenteinmobiliario #captacioninmobiliaria #agenciainmobiliaria #saberium
+
+## Montaje (tarea de producción, 27-12-2026)
+
+- **Punto flojo del anterior (36) que se arregla:** de los 11 a los 16 s el móvil quedaba pequeño y quieto y lo de dentro de las webs era diminuto. Aquí, en cada idea la cámara baja hasta lo que cuenta: la página de Chamberí llena el ancho (titular a unos 75 px), el chat de WhatsApp se lee a unos 48 px y la ficha del piso crece al volar.
+- **Mejora nueva:** un solo mundo visto desde arriba, una mesa de oficina enorme, y una sola cámara que viaja por ella sin cortes: del teléfono al teclado (la tecla 3 llena el plano y la 1 abre la primera idea), al mapa del barrio, al móvil de noche (la luz cambia a lámpara), a la tablet del programa, y al final se aleja tanto que la mesa es una de nueve mesas iguales con el teléfono descolgado. Vuelve a la nuestra, que es la única que suena. El objeto del gancho (el teléfono) recibe la llamada preparada a la mitad y suena detrás del cierre.
+
+### Guion gráfico
+
+| Tiempo | Ancla | Plano |
+|---|---|---|
+| 0 – 6,4 | L1 | Mesa desde arriba. Teléfono de oficina crema, descolgado, cable cortado con el cobre a la vista y un cartel naranja «SE VENDE PARTICULAR» atado al auricular, que se balancea. En «ellos», el teléfono desenchufado suena: tiembla y la pantalla dice «Propietario». |
+| 6,4 – 8,0 | «Haría» | La cámara baja hasta el teclado: la tecla 3 llena el plano. |
+| 8,0 – 10,6 | «Uno», «barrio» | Salto a la tecla 1 y salida al mapa del barrio, donde caen cinco chinchetas con una página por barrio. |
+| 10,6 – 15,9 | «¿Vendes», «calle», «teléfono» | La cámara baja al móvil que hay sobre el mapa: «¿Vendes tu piso en Chamberí?»; se escriben la calle y el teléfono y sale «Te llamamos mañana». |
+| 15,9 – 21,0 | «Dos», «once», «metros», «planta» | Se hace de noche (lámpara). Móvil con el WhatsApp: el dueño escribe a las 23:00 y la respuesta automática pregunta metros y planta. |
+| 21,0 – 23,0 | «preparada» | La cámara se aleja: una tarjeta «Llamar el lunes a las 9:30» vuela del móvil y se pega en el teléfono. |
+| 23,1 – 28,0 | «Tres», «piso», «web» | De día. Tablet con «Tu programa»: entra una fila; la ficha vuela, crece y cae en la web del móvil con «NUEVO». |
+| 28,0 – 30,1 | «Todas» | La cámara se aleja hasta ver nueve mesas iguales con el teléfono descolgado, llamando. |
+| 30,1 – 32,4 | «Yo querría» | Vuelve a la nuestra: el único teléfono que suena. «Propietario · Chamberí». |
+| 32,4 – 40 | L7, cierre | El teléfono sigue sonando, vivo detrás del cierre. |

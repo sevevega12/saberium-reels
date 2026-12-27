@@ -8,7 +8,7 @@ Cambiado el 22 de diciembre de 2026: **solo inmobiliarias, sin 3D, y nunca lo mi
 | 2026-12-24 | Qué busca un propietario en internet antes de llamarte: cinco búsquedas y qué debería encontrar en cada una. Hecho (`2026-12-24-cinco-busquedas/`, `motor/plano-busquedas.py`: fondo papel claro, barras de búsqueda dibujadas y un trozo de web por búsqueda; Ruzafa) |
 | 2026-12-25 | Descanso: no se publica carrusel |
 | 2026-12-26 | La página de «Vende tu piso», trozo a trozo: qué va arriba, en medio y al final. Hecho (`2026-12-26-vende-tu-piso/`, `motor/plano-pagina.py`: papel crema, tinta negra y anotaciones en rojo como una página corregida a mano; plano de la página arriba a la derecha que marca el trozo de cada lámina; Triana; cierre en fondo negro) |
-| 2026-12-27 | La ficha de un piso: la que manda todo el mundo y la que hace que llamen (antes y después) |
+| 2026-12-27 | La ficha de un piso: la que manda todo el mundo y la que hace que llamen (antes y después). Hecho (`2026-12-27-la-ficha/`, `motor/plano-ficha.py`: salvia claro y verde hoja, portada y cierre en verde oscuro; cada lámina, una pieza de la ficha con ANTES tachado en gris arriba y DESPUÉS en tarjeta blanca abajo; salón y plano dibujados en SVG; cierre con la página en una ventana de navegador, no en el móvil; Ensanche. Gancho de captación: «Antes de darte su piso, el dueño mira cómo anuncias los de otros») |
 | 2026-12-28 | Lo que la web de tu agencia puede hacer y un portal no. Y al revés, con honestidad |
 | 2026-12-29 | Subes el piso una vez a tu programa: qué pasa después, paso a paso (web conectada a Inmovilla) |
 | 2026-12-30 | Seis frases que hay en todas las webs de inmobiliaria y con qué cambiarlas |

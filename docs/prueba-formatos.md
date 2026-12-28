@@ -4,7 +4,7 @@ Decidido con Seve el 22 de diciembre: un vídeo al día como mucho y formatos di
 
 | Formato | Qué es | Quién | Ya previstos |
 |---|---|---|---|
-| **A · Humor** | Lista con remate que entiende cualquiera que haya buscado piso | Claude | 37 (27-12) |
+| **A · Humor** | Lista con remate que entiende cualquiera que haya buscado piso | Claude | 37 (27-12), 38 (4-1) |
 | **B · Historia** | Una escena de una agencia o de un propietario, con giro | Claude | 34 (28-12), 35 (30-12) |
 | **C · Útil** | Una prueba o tres ideas para hacer hoy | Claude | 36 (1-1), 33 (3-1) |
 | **D · Web real** | La mano de Seve deslizando por una web de inmobiliaria | Seve, martes, jueves y sábado | Según lo que grabe |

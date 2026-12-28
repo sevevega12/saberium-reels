@@ -17,6 +17,8 @@ Son pocos vídeos, así que es una pista y no una ley. Se revisa cada domingo co
 
 **Pista del 21 de diciembre (Metricool):** el primer «Si abriera…» (26, peluquería canina) lleva 141 visitas y 8,5 s de tiempo medio en día y medio, por encima de la mediana de los automáticos del último mes (89 visitas, 6 s) y del 19 y el 20 (23 y 9 visitas). El único comentario real del mes («WEB!!!») llegó en el 22, el de la pista pintada que subió Seve (751 visitas). Los carruseles llegan a 1–4 cuentas. Nada de esto cambia las normas todavía; se mira de nuevo con el 27 y el 26 a una semana.
 
+**Pista del 28 de diciembre (Windsor; Metricool estaba desconectado):** los vídeos de inmobiliaria que cuentan una escena o un chiste aguantan más que los que explican lo que vendemos: el 37 (diccionario) lleva 137 visitas y 9,5 s de tiempo medio en un día; el 34 (nueve agencias), 121 visitas y 10,5 s en tres horas y media; el 24 («no es solo una web», que explica el servicio), 20 visitas, 2 s y un 87 % que pasa de largo. Ningún vídeo pasa de tres veces la mediana de los automáticos (unas 90 visitas). **Envíos: cero en todos los de inmobiliaria.** Es lo que hay que mover: escenas que un agente quiera mandar a otro.
+
 ## Normas que salen de ahí
 
 1. **Un solo objeto, grande y en el centro,** con mucho contraste con el fondo. Se reconoce en miniatura, sin leer nada.

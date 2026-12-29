@@ -1,0 +1,752 @@
+{
+ "fps": 30,
+ "note": "Generado por motor/timing.py. No editar a mano: cambiar guion.txt y volver a generar.",
+ "cta_line": 8,
+ "cta_screen": "Comenta PISOS y te enseñamos gratis cómo quedaría la tuya",
+ "lines": [
+  {
+   "id": 1,
+   "text": "Ser agente inmobiliario en una comida familiar.",
+   "start": 0.15,
+   "end": 2.74,
+   "words": [
+    {
+     "w": "Ser",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.15,
+     "end": 0.321
+    },
+    {
+     "w": "agente",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 0.321,
+     "end": 0.745
+    },
+    {
+     "w": "inmobiliario",
+     "screen": 0,
+     "row": 1,
+     "style": "key",
+     "start": 0.745,
+     "end": 1.423
+    },
+    {
+     "w": "en",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.423,
+     "end": 1.594
+    },
+    {
+     "w": "una",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.594,
+     "end": 1.891
+    },
+    {
+     "w": "comida",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 1.891,
+     "end": 2.316
+    },
+    {
+     "w": "familiar.",
+     "screen": 1,
+     "row": 1,
+     "style": "nuance",
+     "start": 2.316,
+     "end": 2.74
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Tu tía: «¿Me miras cuánto vale mi piso? Es por saber.»",
+   "start": 3.471,
+   "end": 7.001,
+   "words": [
+    {
+     "w": "Tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 3.471,
+     "end": 3.7
+    },
+    {
+     "w": "tía:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 3.7,
+     "end": 4.098
+    },
+    {
+     "w": "«¿Me",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 4.098,
+     "end": 4.326
+    },
+    {
+     "w": "miras",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 4.326,
+     "end": 4.724
+    },
+    {
+     "w": "cuánto",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 4.724,
+     "end": 5.122
+    },
+    {
+     "w": "vale",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 5.122,
+     "end": 5.52
+    },
+    {
+     "w": "mi",
+     "screen": 1,
+     "row": 2,
+     "style": "plain",
+     "start": 5.52,
+     "end": 5.748
+    },
+    {
+     "w": "piso?",
+     "screen": 1,
+     "row": 2,
+     "style": "key",
+     "start": 5.748,
+     "end": 6.146
+    },
+    {
+     "w": "Es",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 6.146,
+     "end": 6.375
+    },
+    {
+     "w": "por",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 6.375,
+     "end": 6.603
+    },
+    {
+     "w": "saber.»",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 6.603,
+     "end": 7.001
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Tu madre: «¿Y eso da para vivir?»",
+   "start": 7.882,
+   "end": 9.962,
+   "words": [
+    {
+     "w": "Tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 7.882,
+     "end": 8.091
+    },
+    {
+     "w": "madre:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 8.091,
+     "end": 8.455
+    },
+    {
+     "w": "«¿Y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 8.455,
+     "end": 8.663
+    },
+    {
+     "w": "eso",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 8.663,
+     "end": 9.027
+    },
+    {
+     "w": "da",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 9.027,
+     "end": 9.235
+    },
+    {
+     "w": "para",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 9.235,
+     "end": 9.599
+    },
+    {
+     "w": "vivir?»",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 9.599,
+     "end": 9.962
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "Tu cuñado: «¿Cuánto os lleváis? Porque eso lo vendo yo solo.»",
+   "start": 10.773,
+   "end": 14.493,
+   "words": [
+    {
+     "w": "Tu",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 10.773,
+     "end": 10.993
+    },
+    {
+     "w": "cuñado:",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 10.993,
+     "end": 11.538
+    },
+    {
+     "w": "«¿Cuánto",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 11.538,
+     "end": 11.921
+    },
+    {
+     "w": "os",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 11.921,
+     "end": 12.141
+    },
+    {
+     "w": "lleváis?",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 12.141,
+     "end": 12.523
+    },
+    {
+     "w": "Porque",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 12.523,
+     "end": 12.906
+    },
+    {
+     "w": "eso",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 12.906,
+     "end": 13.289
+    },
+    {
+     "w": "lo",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 13.289,
+     "end": 13.508
+    },
+    {
+     "w": "vendo",
+     "screen": 2,
+     "row": 1,
+     "style": "plain",
+     "start": 13.508,
+     "end": 13.891
+    },
+    {
+     "w": "yo",
+     "screen": 2,
+     "row": 2,
+     "style": "plain",
+     "start": 13.891,
+     "end": 14.111
+    },
+    {
+     "w": "solo.»",
+     "screen": 2,
+     "row": 2,
+     "style": "nuance",
+     "start": 14.111,
+     "end": 14.493
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "En marzo, tu cuñado vende su piso. Con otra agencia.",
+   "start": 15.744,
+   "end": 18.954,
+   "words": [
+    {
+     "w": "En",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 15.744,
+     "end": 15.946
+    },
+    {
+     "w": "marzo,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 15.946,
+     "end": 16.297
+    },
+    {
+     "w": "tu",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.297,
+     "end": 16.498
+    },
+    {
+     "w": "cuñado",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 16.498,
+     "end": 16.998
+    },
+    {
+     "w": "vende",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 16.998,
+     "end": 17.349
+    },
+    {
+     "w": "su",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.349,
+     "end": 17.551
+    },
+    {
+     "w": "piso.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 17.551,
+     "end": 17.902
+    },
+    {
+     "w": "Con",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 17.902,
+     "end": 18.103
+    },
+    {
+     "w": "otra",
+     "screen": 2,
+     "row": 0,
+     "style": "nuance",
+     "start": 18.103,
+     "end": 18.454
+    },
+    {
+     "w": "agencia.",
+     "screen": 2,
+     "row": 0,
+     "style": "plain",
+     "start": 18.454,
+     "end": 18.954
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "«Busqué “vender piso en Usera” y salió ella.»",
+   "start": 19.885,
+   "end": 22.335,
+   "words": [
+    {
+     "w": "«Busqué",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 19.885,
+     "end": 20.209
+    },
+    {
+     "w": "“vender",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.209,
+     "end": 20.532
+    },
+    {
+     "w": "piso",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 20.532,
+     "end": 20.856
+    },
+    {
+     "w": "en",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 20.856,
+     "end": 21.042
+    },
+    {
+     "w": "Usera”",
+     "screen": 0,
+     "row": 2,
+     "style": "key",
+     "start": 21.042,
+     "end": 21.503
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.503,
+     "end": 21.688
+    },
+    {
+     "w": "salió",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 21.688,
+     "end": 22.012
+    },
+    {
+     "w": "ella.»",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 22.012,
+     "end": 22.335
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "No era mejor agente que tú. Salía ella, y tú no.",
+   "start": 23.296,
+   "end": 26.356,
+   "words": [
+    {
+     "w": "No",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 23.296,
+     "end": 23.485
+    },
+    {
+     "w": "era",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 23.485,
+     "end": 23.815
+    },
+    {
+     "w": "mejor",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 23.815,
+     "end": 24.144
+    },
+    {
+     "w": "agente",
+     "screen": 0,
+     "row": 1,
+     "style": "plain",
+     "start": 24.144,
+     "end": 24.613
+    },
+    {
+     "w": "que",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 24.613,
+     "end": 24.802
+    },
+    {
+     "w": "tú.",
+     "screen": 0,
+     "row": 2,
+     "style": "plain",
+     "start": 24.802,
+     "end": 24.991
+    },
+    {
+     "w": "Salía",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 24.991,
+     "end": 25.46
+    },
+    {
+     "w": "ella,",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 25.46,
+     "end": 25.789
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 25.789,
+     "end": 25.978
+    },
+    {
+     "w": "tú",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 25.978,
+     "end": 26.167
+    },
+    {
+     "w": "no.",
+     "screen": 1,
+     "row": 1,
+     "style": "key",
+     "start": 26.167,
+     "end": 26.356
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "text": "Comenta PISOS, y te enseñamos gratis cómo quedaría la tuya.",
+   "start": 27.067,
+   "end": 30.398,
+   "words": [
+    {
+     "w": "Comenta",
+     "screen": 0,
+     "row": 0,
+     "style": "plain",
+     "start": 27.067,
+     "end": 27.579
+    },
+    {
+     "w": "PISOS,",
+     "screen": 0,
+     "row": 0,
+     "style": "key",
+     "start": 27.579,
+     "end": 27.937
+    },
+    {
+     "w": "y",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 28.288,
+     "end": 28.432
+    },
+    {
+     "w": "te",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 28.432,
+     "end": 28.575
+    },
+    {
+     "w": "enseñamos",
+     "screen": 1,
+     "row": 0,
+     "style": "plain",
+     "start": 28.575,
+     "end": 29.039
+    },
+    {
+     "w": "gratis",
+     "screen": 1,
+     "row": 0,
+     "style": "nuance",
+     "start": 29.039,
+     "end": 29.289
+    },
+    {
+     "w": "cómo",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.289,
+     "end": 29.54
+    },
+    {
+     "w": "quedaría",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 29.54,
+     "end": 30.003
+    },
+    {
+     "w": "la",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.003,
+     "end": 30.147
+    },
+    {
+     "w": "tuya.",
+     "screen": 1,
+     "row": 1,
+     "style": "plain",
+     "start": 30.147,
+     "end": 30.398
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "file": "voz.mp3",
+  "length": 28.793,
+  "segments_found": 17,
+  "phrases": [
+   {
+    "line": 1,
+    "src_start": 0.01,
+    "src_end": 2.6,
+    "start": 0.15,
+    "end": 2.74,
+    "text": "Ser agente inmobiliario en una comida familiar."
+   },
+   {
+    "line": 2,
+    "src_start": 3.09,
+    "src_end": 6.62,
+    "start": 3.471,
+    "end": 7.001,
+    "text": "Tu tía: «¿Me miras cuánto vale mi piso? Es por saber.»"
+   },
+   {
+    "line": 3,
+    "src_start": 7.26,
+    "src_end": 9.34,
+    "start": 7.882,
+    "end": 9.962,
+    "text": "Tu madre: «¿Y eso da para vivir?»"
+   },
+   {
+    "line": 4,
+    "src_start": 9.91,
+    "src_end": 13.63,
+    "start": 10.773,
+    "end": 14.493,
+    "text": "Tu cuñado: «¿Cuánto os lleváis? Porque eso lo vendo yo solo.»"
+   },
+   {
+    "line": 5,
+    "src_start": 14.44,
+    "src_end": 17.65,
+    "start": 15.744,
+    "end": 18.954,
+    "text": "En marzo, tu cuñado vende su piso. Con otra agencia."
+   },
+   {
+    "line": 6,
+    "src_start": 18.34,
+    "src_end": 20.79,
+    "start": 19.885,
+    "end": 22.335,
+    "text": "«Busqué “vender piso en Usera” y salió ella.»"
+   },
+   {
+    "line": 7,
+    "src_start": 21.41,
+    "src_end": 24.47,
+    "start": 23.296,
+    "end": 26.356,
+    "text": "No era mejor agente que tú. Salía ella, y tú no."
+   },
+   {
+    "line": 8,
+    "src_start": 25.14,
+    "src_end": 26.01,
+    "start": 27.067,
+    "end": 27.937,
+    "text": "Comenta PISOS,"
+   },
+   {
+    "line": 8,
+    "src_start": 26.34,
+    "src_end": 28.45,
+    "start": 28.288,
+    "end": 30.398,
+    "text": "y te enseñamos gratis cómo quedaría la tuya."
+   }
+  ]
+ },
+ "duration": 33.0
+}

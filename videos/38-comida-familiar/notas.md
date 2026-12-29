@@ -82,3 +82,11 @@ Mándaselo al compañero que el miércoles tiene comida de Reyes. 😅
 *Es una historia inventada para explicar una idea.
 
 #agenteinmobiliario #inmobiliaria #humorinmobiliario #captacioninmobiliaria #saberium
+
+## Montaje (tarea de producción, 29-12-2026)
+
+- **Voz:** generada esta noche con ElevenLabs (Sofia, `eleven_multilingual_v2`, una toma, 28,8 s). La transcripción dice lo mismo que el guion. Palabras con tiempos en `palabras.json`.
+- **Punto flojo del anterior (33) que se arregla:** en su plano general no se leía nada y los subtítulos rozaban el botón. Aquí no hay plano general pequeño: la cámara va de pariente en pariente a 1,22 aumentos y cada uno empuja un objeto grande hacia ti (servilleta de 640 px, plato de 780 px, móvil). La franja de subtítulos va siempre sobre una banda oscura (el borde de la mesa en sombra y, en el móvil, un oscurecido) y nada propio entra en ella.
+- **Mejora nueva:** una sola mesa como mundo y una sola cámara que viaja por ella sin cortes (tía → madre → cuñado → ventana), con personas dibujadas con volumen (luz de un lado, ojos y cejas) y la ventana que se abre a marzo con un recorte que crece desde su marco. El tenedor del gancho vuelve en «y tú no» a señalar el hueco donde no sale tu agencia. La página del cierre se queda sola 1,4 s antes de «Comenta PISOS» (aire +1,2 s antes del cierre) y la oferta NUEVO · GRATIS se ve desde que aparece la página hasta el final.
+- **Examen (sobre 40): 32.** Gancho 4, objeto 4, movimiento 4, transiciones 4, composición 4, texto 4, mensaje 4, originalidad 4.
+- **Duración:** 33,9 s. Render final en 1 min 50 s.

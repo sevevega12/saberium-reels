@@ -11,5 +11,5 @@ voz: voz.mp3
 5 +0.4 | En [marzo], | tu cuñado / vende su piso. | Con *otra* agencia.
 6 +0.2 | «Busqué / “vender piso / en [Usera]” | y salió *ella*.»
 7 +0.3 | No era / mejor agente / que tú. | Salía ella, / y tú [no].
-8 | Comenta [PISOS],
+8 +1.2 | Comenta [PISOS],
 8 | y te enseñamos *gratis* / cómo quedaría la tuya.

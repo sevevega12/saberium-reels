@@ -1,0 +1,59 @@
+/* 38 · Comida familiar: una sola mesa a la altura de los ojos, la cámara viaja de pariente en pariente */
+.rel{position:relative !important}
+.mundo{left:0;top:0;width:3240px;height:1920px;transform-origin:0 0}
+.pared{left:-400px;top:-900px;width:4040px;height:2100px;background:linear-gradient(100deg,#c9d3bf 0%,#aebda4 40%,#8fa089 100%)}
+.zocalo{left:-400px;top:880px;width:4040px;height:40px;background:linear-gradient(#e9e4d6,#cfc8b6);box-shadow:0 8px 14px rgba(30,40,20,.2)}
+.cuadro{border:16px solid #6b4a2e;box-shadow:inset 0 0 0 6px #e8dcc3,14px 20px 28px rgba(20,30,10,.3)}
+.ventana{left:1830px;top:160px;width:420px;height:560px;background:#f4efe4;border-radius:6px;box-shadow:16px 22px 34px rgba(20,30,10,.3)}
+.ventana .vista{left:20px;top:20px;width:380px;height:520px;overflow:hidden;background:linear-gradient(#9db8cf,#d6e1e6)}
+.ventana .cruz{left:20px;top:20px;width:380px;height:520px;background:linear-gradient(#f4efe4,#f4efe4) 184px 0/12px 100% no-repeat,linear-gradient(#f4efe4,#f4efe4) 0 250px/100% 12px no-repeat}
+.lampara{left:1450px;top:-900px;width:340px;height:1200px}
+.halo{left:900px;top:-200px;width:1440px;height:1500px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,226,160,.55),rgba(255,226,160,0));mix-blend-mode:soft-light}
+/* parientes */
+.pers{width:420px;height:620px;transform-origin:50% 100%}
+/* mesa */
+.mantel{left:-400px;top:1040px;width:4040px;height:120px;background:linear-gradient(#fbf8f1,#e9e2d3);box-shadow:0 -2px 0 #fff inset}
+.faldon{left:-400px;top:1160px;width:4040px;height:800px;background:linear-gradient(#e7dfcd,#b9ae98 30%,#3b3125 60%,#1d1812)}
+.pliegues{left:-400px;top:1160px;width:4040px;height:500px;background:repeating-linear-gradient(90deg,rgba(0,0,0,0) 0 70px,rgba(0,0,0,.08) 90px,rgba(0,0,0,0) 110px 180px);opacity:.8}
+.sombra{left:-200px;top:1180px;width:1480px;height:800px;background:linear-gradient(rgba(14,12,9,0),rgba(14,12,9,.82) 28%,rgba(14,12,9,.95))}
+.plato-f{border-radius:50%;background:radial-gradient(ellipse at 45% 40%,#fff 0 55%,#ece6da 60%,#fff 66%,#d9d1c1 100%);box-shadow:0 14px 22px rgba(40,30,15,.25)}
+.copa{width:60px;height:170px}
+/* etiquetas de pariente */
+.tag{left:0;width:1080px;top:430px;text-align:center}
+.tag span{display:inline-block;font:700 66px/1 Poppins;letter-spacing:-1px;color:#fff;background:#1d2a20;padding:18px 34px 20px;border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.tag span em{font:italic 500 66px Lora;color:#FFD84D}
+/* gancho */
+.gancho{left:0;width:1080px;top:410px;text-align:center}
+.gancho .a{display:inline-block;font:800 92px/1 Poppins;letter-spacing:-3px;color:#111;background:#FFD84D;padding:20px 30px 24px;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.35);transform:rotate(-2deg)}
+.gancho .b{display:inline-block;margin-top:30px;font:600 60px/1.1 Poppins;color:#fff;background:#1d2a20;padding:14px 30px 18px;border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.gancho .b em{font:italic 500 70px Lora;color:#FFD84D}
+/* servilleta */
+.servi{width:640px;height:640px;background:#fbfaf6;box-shadow:0 30px 60px rgba(0,0,0,.35);
+  background-image:repeating-linear-gradient(0deg,rgba(0,0,0,0) 0 30px,rgba(0,0,0,.025) 30px 31px),radial-gradient(circle at 30% 20%,#fff,#efece3)}
+.servi .borde{left:24px;top:24px;right:24px;bottom:24px;border:3px dashed rgba(120,120,110,.25)}
+/* croquetas */
+.croq{width:150px;height:86px;border-radius:44px;background:radial-gradient(ellipse at 35% 30%,#e9a85a,#b8692b 55%,#7a3f17);box-shadow:inset -8px -10px 16px rgba(60,25,5,.45),0 10px 12px rgba(40,20,5,.35)}
+.croq:after{content:"";position:absolute;inset:0;border-radius:44px;background:radial-gradient(circle,rgba(255,230,180,.55) 1.5px,transparent 2px) 0 0/14px 12px;opacity:.6}
+/* móvil */
+.movil{width:600px;height:1180px;border-radius:78px;background:#121418;padding:18px;box-shadow:0 40px 80px rgba(0,0,0,.5),inset 0 0 0 3px #3a3d44;transform-origin:50% 50%}
+.movil .scr{left:18px;top:18px;width:564px;height:1144px;border-radius:62px;overflow:hidden;background:#fff}
+.movil .isla{left:222px;top:36px;width:156px;height:44px;border-radius:22px;background:#000;z-index:5}
+.app{left:0;top:0;width:564px;height:1144px;font-family:Inter;color:#1c1c1e}
+.sello{font:800 74px/1 Poppins;letter-spacing:4px;color:#d23c2a;border:8px solid #d23c2a;border-radius:16px;padding:10px 26px;background:rgba(255,255,255,.75)}
+/* marzo */
+.marzo{left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+.fachada{left:-100px;top:-100px;width:1280px;height:2200px;background:linear-gradient(100deg,#e9c9a3,#d8ae82 60%,#c3956b)}
+.cartel{width:520px;height:300px;transform-origin:50% 0}
+/* buscador */
+.res{left:30px;width:504px;border-radius:22px;padding:22px 26px;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.hueco{left:30px;width:504px;height:170px;border-radius:22px;border:5px dashed #c7c7cc}
+/* tenedor */
+.tenedor{width:900px;height:900px;transform-origin:85% 85%}
+/* cierre */
+.pagina{left:0;top:0;width:1080px;height:1920px;background:#f7f3ea;overflow:hidden}
+.oferta{left:60px;right:60px;top:430px;text-align:center;font:600 42px/1.3 Poppins;color:#fff}
+.oferta b{color:#111;background:#FFD84D;padding:2px 14px;border-radius:8px}
+.res > div{position:relative !important}
+.flexr > *{position:relative !important}
+.sombra2{left:0;top:1200px;width:1080px;height:720px;background:linear-gradient(rgba(14,12,9,0),rgba(14,12,9,.9) 22%,rgba(14,12,9,.96))}
+.oferta{font-size:46px}
